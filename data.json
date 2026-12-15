@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-14",
- "asOfText": "Dec 14, 2026, 08:10 Kaunas time",
+ "asOf": "2026-12-15",
+ "asOfText": "Dec 15, 2026, 22:15 Kaunas time",
  "page": "https://claude.ai/artifact/PbF56D2cJgdKjwZThUSVxA",
  "stores": [
   {
@@ -12,25 +12,40 @@
     "oldnavy.com"
    ],
    "status": "going",
-   "change": "No change: 50–60% off almost everything and $15 / $9 Wow Jeans. Coupert adds SALEDAY15 (members, ends Dec 14); LUXE ends Dec 15; DealNews adds cardholder 14DAYPASS to Dec 31",
+   "change": "Same site offers (homepage copy Dec 15, 15:11 UTC): 70% Off Winter Steals (today-only link), 50–60% off almost everything; extra 10% in the app ends tomorrow . Coupert: LUXE now dated Dec 17 (was Dec 16), new verified JEANS25 (25% off), TREAT now 25% off and verified",
    "offers": [
     {
+     "t": "70% Off Winter Steals",
+     "d": "New on the homepage (12:10 check); links to a “today-only deal” page; no end time, code or terms shown. Coupert also lists 70% off Winter Steals, undated",
+     "end": "2026-12-15",
+     "et": "Dec 15, 2026 (today only)"
+    },
+    {
      "t": "50–60% off almost everything",
-     "d": "Sitewide markdown, no code; “limited time”",
+     "d": "Sitewide markdown, no code; Today’s Deals banner now says “Hurry! 50–60% off ends soon”; Rakuten’s undated copy says “ends tomorrow”",
      "end": "2026-12-22",
-     "et": "Dec 22 (Marie Claire)"
+     "et": "Dec 22, 2026 (Marie Claire)"
+    },
+    {
+     "t": "Extra 10% off in the app",
+     "d": "On top of 50–60% off; app only; exclusions apply. Marie Claire lists “up to 60% off plus extra 10%” with a code (code not shown)",
+     "end": "2026-12-16",
+     "et": "Dec 16, 2026 (tomorrow, Marie Claire)"
     },
     {
      "t": "$15 Wow Jeans (adults) · $9 Wow Jeans (kids)",
-     "d": "Select styles, while supplies last"
+     "d": "Select styles, while supplies last; still on the Dec 14, 22:49 UTC copy",
+     "et": "Not published"
     },
     {
      "t": "50–70% off toddler outerwear · deals from $6 · women’s jeans from $26 · gifts from $5 · $20-and-under steals · Disney from $3",
-     "d": "Select styles, while supplies last"
+     "d": "Select styles, while supplies last",
+     "et": "Not published"
     },
     {
-     "t": "70% off pajamas",
-     "d": "DealNews: Big Jingle Jammie Sale up to 73% off"
+     "t": "Holiday pajama sale",
+     "d": "Shown only in an image on the homepage; DealNews: Big Jingle Jammie Sale up to 73% off",
+     "et": "Not published"
     },
     {
      "t": "Free shipping on $50+",
@@ -39,66 +54,74 @@
     },
     {
      "t": "Clearance 65–80% off",
-     "d": "Coupert deal listing"
+     "d": "Coupert deal listing; no end date",
+     "et": "Not published"
     },
     {
      "t": "20% off bras, bralettes and underwear",
      "end": "2026-12-31",
+     "et": "Dec 31, 2026",
      "code": "YOURS"
     },
     {
      "t": "Extra 20% off sitewide",
      "d": "Old Navy store credit cardholders only",
      "end": "2026-12-31",
+     "et": "Dec 31, 2026",
      "code": "DEALS"
     },
     {
      "t": "30% off with a Gap Inc. credit card",
      "d": "Cardholders only",
      "end": "2026-12-31",
+     "et": "Dec 31, 2026",
      "code": "SUPER"
     },
     {
      "t": "20% off with a Gap Inc. credit card",
-     "d": "Cardholders only",
+     "d": "Cardholders only, within 14 days of opening the account",
      "end": "2026-12-31",
+     "et": "Dec 31, 2026",
      "code": "14DAYPASS"
     }
    ],
    "codes": [
     {
-     "c": "SALEDAY15",
-     "d": "15% off, members",
-     "n": "Coupert verified",
-     "end": "2026-12-14"
-    },
-    {
      "c": "LUXE",
      "d": "Free shipping with Old Navy card",
-     "n": "Not verified",
-     "end": "2026-12-15"
+     "n": "Coupert: expires Dec 17 (moved from Dec 16 on the 22:15 check); not verified, used 2 h before. Coupert also dates member free shipping on $50+ to Dec 15 (today)",
+     "end": "2026-12-17"
+    },
+    {
+     "c": "KYLIE10",
+     "d": "10% off, no minimum",
+     "n": "Coupert verified, used 50 min before the 22:15 check"
+    },
+    {
+     "c": "JEANS25",
+     "d": "25% off, new and returning shoppers",
+     "n": "New on the 22:15 check; Coupert verified, used 2 h before"
+    },
+    {
+     "c": "TREAT",
+     "d": "25% off (Coupert also says 35% off + free shipping)",
+     "n": "Coupert verified, used 16 h before the 22:15 check"
     },
     {
      "c": "EXTRA",
      "d": "Coupert says extra 20% off, online",
-     "n": "$100 minimum, card only; Old Navy’s own EXTRA ended Dec 10",
+     "n": "Coupert checkout screenshot 3 days ago, $100 minimum, card only, “expires soon”; Old Navy’s own EXTRA ended Dec 10",
      "soon": true
-    },
-    {
-     "c": "TREAT",
-     "d": "Discount not stated",
-     "n": "Coupert verified, auto-tested"
     },
     {
      "c": "MP19RW4G9195",
      "d": "$20 off $50+, members",
-     "n": "Not verified; may be single-use"
+     "n": "Super Cash; not verified; may be single-use"
     },
     {
      "c": "BONUS",
      "d": "Up to 40% off",
-     "n": "Not verified",
-     "soon": true
+     "n": "Not verified; used 11 h before the check"
     },
     {
      "c": "ZETI",
@@ -107,7 +130,7 @@
     },
     {
      "c": "FIFTY",
-     "d": "40% off; 50% for cardholders",
+     "d": "50% off eligible orders",
      "n": "Social-media code, not verified"
     },
     {
@@ -118,44 +141,44 @@
     {
      "c": "Breanna05",
      "d": "5% off (stackable per Coupert)",
-     "n": "Not verified"
+     "n": "Not verified; expires soon",
+     "soon": true
     },
     {
      "c": "FREESHIP",
      "d": "Free shipping",
-     "n": "Not verified",
+     "n": "Not verified; expires soon",
      "soon": true
     },
     {
      "c": "ITSJUSTMAHEEN",
      "d": "Discount not stated",
-     "n": "Social-media code, not verified",
-     "soon": true
+     "n": "Social-media code, not verified"
     },
     {
      "c": "NEWCARD20",
      "d": "20% off storewide",
-     "n": "Knoji health 92%"
+     "n": "SimplyCodes 20% storewide at 92% (Dec 10 data; page didn’t load again Dec 15); not verified since"
     },
     {
      "c": "MORE",
      "d": "Up to 75% off sitewide",
-     "n": "Honey verified"
+     "n": "Honey verified (Dec 10 check)"
     },
     {
      "c": "CYBER",
      "d": "40% off everything, Old Navy store cardmembers",
-     "n": "Honey: 206 uses; cardholders only"
+     "n": "Honey: 206 uses (Dec 10 check); cardholders only"
     },
     {
      "c": "GREAT",
-     "d": "Coupert: 10% off sitewide · Honey: 35% off, Gap Inc. cardholders",
-     "n": "Coupert and Honey verified"
+     "d": "Honey: 35% off, Gap Inc. cardholders (Coupert had 10% off sitewide)",
+     "n": "No longer on Coupert (Dec 15); Honey verified (Dec 10 check)"
     },
     {
      "c": "SALEDAY20",
      "d": "Discount not stated",
-     "n": "Honey: 101 uses"
+     "n": "Honey: 101 uses (Dec 10 check)"
     }
    ]
   },
@@ -168,76 +191,79 @@
     "tommy.com"
    ],
    "status": "going",
-   "change": "No change: up to 50% off + Club extra 15–20% through Dec 16 · 11:59 pm PT. Coupert marks only TEN4U verified. Student/military 15% ends Dec 14",
+   "change": "No change on the site: up to 50% off + Club extra 15–20% and $5 shipping under $100 end tomorrow (Dec 16 · 11:59 pm PT). Coupert unchanged (TEN4U, SAVE)",
    "offers": [
     {
      "t": "Up to 50% off sitewide",
      "d": "Online only; some styles excluded",
      "end": "2026-12-16",
-     "et": "Dec 16 · 11:59 pm PT"
+     "et": "Dec 16 · 11:59 pm PT (tomorrow)"
     },
     {
      "t": "Extra 20% off $200+ or 15% off $125+",
      "d": "Hilfiger Club members (free); applied in cart when signed in",
      "end": "2026-12-16",
-     "et": "Dec 16 · 11:59 pm PT"
+     "et": "Dec 16 · 11:59 pm PT (tomorrow)"
     },
     {
      "t": "$5 shipping on orders under $100",
-     "d": "Free shipping over $100",
+     "d": "Free shipping over $100 (ongoing)",
      "end": "2026-12-16",
-     "et": "Dec 16 · 11:59 pm PT"
+     "et": "Dec 16 · 11:59 pm PT (tomorrow)"
     },
     {
-     "t": "Sale styles up to 70% off"
+     "t": "Sale styles up to 70% off",
+     "et": "Not published"
     },
     {
-     "t": "15% off for students, teachers, first responders and military",
-     "d": "Coupert: in-store only, ID verification",
-     "end": "2026-12-14"
+     "t": "15% off for students and military (also teachers, first responders)",
+     "d": "Coupert now dates the student and military listings Dec 17 (was Dec 14); in-store only per Coupert, can’t be combined; ID verification; not on Tommy’s site",
+     "end": "2026-12-17",
+     "et": "Dec 17, 2026"
     },
     {
-     "t": "25% off $200+ · up to 40% off women’s clothing",
-     "d": "Coupert listings, not verified; code not shown"
+     "t": "25% off $200+ · 30% off regular-priced items",
+     "d": "Coupert deal listings, “expires soon”, not verified",
+     "et": "Not published"
     }
    ],
    "codes": [
     {
-     "c": "SAVE",
-     "d": "20% off $200+",
-     "n": "No longer marked verified on Coupert"
+     "c": "TEN4U",
+     "d": "Coupert: 50% off (earlier $10 off $50)",
+     "n": "Coupert Top Pick, checkout-verified Dec 13, “expires soon”; SimplyCodes has a verified $10 off at 100% (text hidden)",
+     "soon": true
     },
     {
-     "c": "TEN4U",
-     "d": "Coupert: 50% off $50+ (earlier $10 off $50)",
-     "n": "Coupert’s only verified code"
+     "c": "SAVE",
+     "d": "20% off $200+ (was $150+)",
+     "n": "Coupert checkout-verified, used 3 days before the 14:10 check; Knoji health 100% (older check)"
     },
     {
      "c": "SHOPEARLY",
      "d": "10% off $250+",
-     "n": "SimplyCodes health 100%"
+     "n": "SimplyCodes 10% off $250 at 100% (text hidden; matched by discount)"
     },
     {
      "c": "TAKE50",
      "d": "$50 off when you buy 2",
-     "n": "SimplyCodes health 75%"
+     "n": "SimplyCodes: $50 off 2 items at 75% (community code, last used 6 days before its copy)"
     },
     {
      "c": "VIP",
-     "d": "20% off",
+     "d": "20% off storewide (members)",
      "n": "Not verified"
     },
     {
      "c": "HLLWN2026E",
      "d": "31% off + free shipping",
-     "n": "Not verified; likely old",
+     "n": "Not verified; Halloween-named, likely old; Coupert: expires Dec 21",
      "end": "2026-12-21"
     },
     {
      "c": "MAY30",
      "d": "Up to 30% off",
-     "n": "Not verified, looks old",
-     "soon": true
+     "n": "Not verified, looks old"
     }
    ]
   },
@@ -249,24 +275,57 @@
     "adidas.com"
    ],
    "status": "going",
-   "change": "No change: up to 50% off, no code. Member Appreciation Weekend still undated. DN15’s Dec 13 end date has passed",
+   "change": "Homepage unchanged (Dec 15, 18:54 UTC copy): up to 50% off, $100 gift card for $75, order by Dec 17 for Christmas. Coupert served an October copy, so codes and dates are carried; ADICLUB ends tomorrow",
    "offers": [
     {
      "t": "End of Year Holiday Sale, up to 50% off",
-     "d": "Shoes, apparel, accessories; no code",
-     "end": "2026-12-18",
-     "et": "Dec 18 or Dec 31 (sources differ)"
+     "d": "Shoes, apparel, accessories; “no code needed”",
+     "end": "2027-01-01",
+     "et": "Not published on the site (DealNews: Jan 1, 2027; others Dec 18 or Dec 31)"
+    },
+    {
+     "t": "$100 gift card for $75",
+     "d": "New homepage banner “for the holidays”; no terms or end date shown. Homepage also says order by Dec 17 · 11:59 pm PT for delivery by Dec 24, free standard shipping for adiClub members",
+     "et": "Not published"
     },
     {
      "t": "adiClub Member Appreciation Weekend",
-     "d": "“Limited-time rewards”; details not posted; members (free to join)"
+     "d": "“Limited-time rewards”; details still not posted",
+     "et": "Not published"
     },
     {
-     "t": "Gifts $80 and under · kids’ shoes $60 and under · sale under $50 / $100"
+     "t": "Gifts $80 and under · kids’ shoes $60 and under · sale under $50 / $100",
+     "et": "Not published"
+    },
+    {
+     "t": "Free gift on purchases over $150",
+     "d": "Coupert deal listing; gift not described; Coupert’s 15:19 copy moved the end from Dec 15 to Dec 18",
+     "end": "2026-12-18",
+     "et": "Dec 18, 2026 (Coupert)"
+    },
+    {
+     "t": "50% off holiday gifting + free shipping",
+     "d": "Coupert deal listing; no code; Coupert’s 15:19 copy moved the end from Dec 15 to Dec 17",
+     "end": "2026-12-17",
+     "et": "Dec 17, 2026 (Coupert)"
+    },
+    {
+     "t": "30% off for military, medical workers and first responders",
+     "d": "Coupert deal listing; ID verification. Coupert also lists 15% off + free shipping for students to Dec 17",
+     "end": "2026-12-16",
+     "et": "Dec 16, 2026 (tomorrow, Coupert)"
+    },
+    {
+     "t": "Free shipping for adiClub members",
+     "d": "Coupert deal listing; the homepage also offers adiClub free standard shipping with order-by Dec 17 for Christmas",
+     "end": "2026-12-16",
+     "et": "Dec 16, 2026 (tomorrow, Coupert)"
     },
     {
      "t": "30% off any purchase",
-     "d": "adiClub members (free to join); not re-checked",
+     "d": "adiClub members (free to join); Coupert’s table now dates it Dec 16",
+     "end": "2026-12-16",
+     "et": "Dec 16, 2026 (tomorrow, Coupert)",
      "code": "ADICLUB"
     }
    ],
@@ -274,35 +333,46 @@
     {
      "c": "FC15",
      "d": "15% off + free shipping",
-     "n": "Coupert verified Top Pick; Knoji 99%",
-     "soon": true
-    },
-    {
-     "c": "DN15",
-     "d": "15% off storewide",
-     "n": "DealNews end date (Dec 13) passed; test in cart"
+     "n": "Coupert verified, checkout Dec 15 (listed as cf15); Knoji 15% storewide at 99%, used 38 min before the Dec 14 copy"
     },
     {
      "c": "SD15",
      "d": "15% off + free shipping",
-     "n": "Coupert verified",
-     "soon": true
+     "n": "Coupert verified Top Pick, used 9 min before the 15:19 check; Knoji 15% storewide at 87% (Dec 14 copy)"
     },
     {
      "c": "OFF15",
      "d": "15% off select items",
-     "n": "Knoji 87–94%"
+     "n": "Coupert verified, checkout Dec 15, “expires soon”; Knoji 15% select-item codes at 86–94% (Dec 14 copy)",
+     "soon": true
+    },
+    {
+     "c": "GORRAS10",
+     "d": "10% off, stackable per Coupert",
+     "n": "Coupert verified, used 20 h before the 15:19 check; “expires soon”",
+     "soon": true
     },
     {
      "c": "ADP22GCHS",
      "d": "25% off select full-price items",
-     "n": "Coupert verified"
+     "n": "Coupert verified, checkout Dec 15; expires soon",
+     "soon": true
     },
     {
-     "c": "Bd15",
-     "d": "5% off",
-     "n": "Coupert verified",
+     "c": "FY9042",
+     "d": "35% off",
+     "n": "New; Coupert verified, used 7 h before the 15:19 check; “expires soon”",
      "soon": true
+    },
+    {
+     "c": "DM15",
+     "d": "15% off select items",
+     "n": "Not on Coupert’s Dec 15 copy; carried from Dec 14 check (verified then)"
+    },
+    {
+     "c": "RMN15",
+     "d": "15% off sale items, app orders, no minimum",
+     "n": "Not on Coupert’s Dec 15 copy; carried from Dec 14 check (verified then)"
     }
    ]
   },
@@ -314,115 +384,149 @@
     "victoriassecret.com"
    ],
    "status": "changed",
-   "change": "Rakuten marks 40% off everything, 50% off gift sets and 7/$35 panties as ending Dec 15. VCSHIP50 ends Dec 14",
+   "change": "Rakuten swapped its labels: PINK panty packs from $21 now “ends today” , VS panty packs and VS sleep $35 and under “ends tomorrow”. Coupert: DELIVER200 verified again and dated Dec 18; PCSHIP50 no longer dated; COZY125 still “expires soon” (DealNews: Dec 16) . Homepage copy unchanged (Dec 15, 04:21 UTC)",
    "offers": [
     {
-     "t": "40% off almost everything + 50% off gift sets",
-     "d": "Gifting, bras, panties, sleep, beauty, lingerie, clothing, activewear, accessories, new arrivals; Panty Party 7/$35",
-     "end": "2026-12-15",
-     "et": "Dec 15 (Rakuten)"
+     "t": "Other current deals",
+     "d": "5/$35 mists & lotions · 60% off home fragrance · 7/$35 panties · $39.95-and-under sleep · $29.95 cozy robes · $25 slippers · sale up to 50% off",
+     "et": "Not published"
+    },
+    {
+     "t": "Free shipping on $50+",
+     "d": "Rewards members; order by Dec 17 for standard holiday delivery",
+     "et": "Ongoing"
     },
     {
      "t": "Bra Event: buy 2, get 1 free",
-     "d": "Lowest-priced bra free; excludes clearance",
+     "d": "Lowest-priced bra free; excludes clearance. Homepage shows 40% off bras instead",
      "end": "2026-12-17",
      "et": "Dec 17 · 11:59 pm PT"
+    },
+    {
+     "t": "VS sleep $35 and under",
+     "d": "Rakuten holiday page, new on the 14:10 check, labelled “ends tomorrow”",
+     "end": "2026-12-16",
+     "et": "Dec 16, 2026 (tomorrow, Rakuten)"
+    },
+    {
+     "t": "VS panty packs from $21",
+     "d": "Rakuten holiday page; “ends today” at 15:19, back to “ends tomorrow” on the 22:15 check",
+     "end": "2026-12-16",
+     "et": "Dec 16, 2026 (tomorrow, Rakuten)"
+    },
+    {
+     "t": "PINK panty packs from $21",
+     "d": "Rakuten holiday page; “ends tomorrow” at 15:19, now labelled “ends today” (22:15 check)",
+     "end": "2026-12-15",
+     "et": "Dec 15, 2026 (today, Rakuten)"
+    },
+    {
+     "t": "40% off select PINK accessories",
+     "d": "Rakuten holiday page at 12:10, no end label (not re-confirmed at 14:10); also $7 mists & lotions when you buy 5+, PINK sleep from $15, bags from $30, PINK seamless leggings $25",
+     "et": "Not published"
     },
     {
      "t": "Free Cozy-Fleece Blanket with $125+",
      "d": "While supplies last; one per order",
      "end": "2026-12-16",
-     "et": "Dec 16 · 11:59 pm PT",
+     "et": "Dec 16, 2026 · 11:59 pm PT (tomorrow)",
      "code": "COZY125"
-    },
-    {
-     "t": "Other deals",
-     "d": "5/$35 mists & lotions · 60% off home fragrance · $39.95-and-under sleep · $29.95 robes · $25 slippers · sale up to 50% off"
-    },
-    {
-     "t": "Free shipping on $50+",
-     "d": "Members; order by Dec 17 for holiday delivery",
-     "et": "Ongoing"
     }
    ],
    "codes": [
     {
-     "c": "VCSHIP50",
-     "d": "Free shipping $50+, VS credit cardholders",
-     "n": "Coupert verified",
-     "end": "2026-12-14"
-    },
-    {
      "c": "COZY125",
      "d": "Free cozy-fleece blanket with $125+",
-     "n": "Coupert verified; DealNews: through Dec 16",
+     "n": "Coupert verified, checkout Dec 15, used 46 min before the 15:19 check, now only “expires soon”; DealNews: expires Dec 16 (tomorrow)",
      "end": "2026-12-16"
-    },
-    {
-     "c": "RWPINKBLANKET",
-     "d": "Free gift",
-     "n": "Not verified"
     },
     {
      "c": "SNUGGLE125",
      "d": "Free cozy-fleece blanket with $125+",
-     "n": "Coupert verified",
+     "n": "Coupert verified, used 2 h before the Dec 14 copy"
+    },
+    {
+     "c": "VCSHIP50",
+     "d": "Free shipping $50+, VS credit cardholders",
+     "n": "Coupert auto-tested, verified, used 1 day before the check; now “expires soon” (no date)",
      "soon": true
+    },
+    {
+     "c": "PCSHIP50",
+     "d": "Free shipping $50+, PINK credit card",
+     "n": "Coupert verified, auto-tested, used 44 min before the 22:15 check; no date shown now (was Dec 17)"
+    },
+    {
+     "c": "SAVENOW",
+     "d": "$50 off $175+, online only (Coupert headline earlier said $20 off)",
+     "n": "Coupert checkout-verified Dec 15; expires soon",
+     "soon": true
+    },
+    {
+     "c": "VCPANTY35",
+     "d": "$7 off panties, members ($35 minimum per Knoji)",
+     "n": "New; not verified; Coupert: expires Dec 17",
+     "end": "2026-12-17"
+    },
+    {
+     "c": "RUNWAY125",
+     "d": "Free gift at PINK",
+     "n": "Not verified; Coupert: expires Dec 15, ends today",
+     "end": "2026-12-15"
     },
     {
      "c": "MEMBER25",
-     "d": "Up to 25% off, VS & PINK Rewards members (log in)",
-     "n": "Coupert verified",
+     "d": "25% off, VS & PINK Rewards members (log in)",
+     "n": "Marked verified again, used 6 h before the 14:10 check; expires soon",
      "soon": true
     },
     {
-     "c": "VSBABESONTREND",
-     "d": "20% off $25+ + free shipping",
-     "n": "Coupert verified; Honey 5,146 uses"
-    },
-    {
-     "c": "DELIVER200",
-     "d": "Free shipping on select items, $200 minimum",
-     "n": "Coupert verified"
-    },
-    {
-     "c": "RCE1201114EPRTKHFC5",
-     "d": "5% off",
-     "n": "Coupert verified; may be single-use"
-    },
-    {
-     "c": "VSTOTE100",
-     "d": "Coupert: $25 off $125+ (likely tote gift)",
-     "n": "Not verified"
-    },
-    {
-     "c": "EXTRA15",
-     "d": "15% off eligible orders",
-     "n": "No longer marked verified"
+     "c": "VS20SAVE",
+     "d": "20% off, $125 minimum",
+     "n": "Not verified; used 20 h before the check"
     },
     {
      "c": "GIFT125",
      "d": "Free quilted duffle with $125+",
-     "n": "No longer marked verified",
+     "n": "Not verified (also GIFT100, free duffle $100+, expires soon)",
      "soon": true
     },
     {
-     "c": "vsassociate",
-     "d": "10% off storewide",
-     "n": "Name suggests VS associates only",
-     "soon": true
+     "c": "DELIVER200",
+     "d": "Free shipping on select items, $200 minimum",
+     "n": "Coupert verified again (auto-tested), used 2 h before the 22:15 check; Coupert’s table: expires Dec 18",
+     "end": "2026-12-18"
     },
     {
-     "c": "VSDUO150",
-     "d": "Free tote + blanket on $150+",
-     "n": "No longer marked verified (also PINKGIFT150)",
+     "c": "DELIVER150",
+     "d": "Free delivery on $150+",
+     "n": "Not verified; expires soon",
      "soon": true
     },
     {
      "c": "SPARKLE125",
      "d": "Free shipping, $125 minimum",
-     "n": "No longer marked verified",
-     "soon": true
+     "n": "Not verified"
+    },
+    {
+     "c": "ORDERNOW",
+     "d": "Up to $50 off, $75 minimum",
+     "n": "New; not verified"
+    },
+    {
+     "c": "VSTOTE100",
+     "d": "Coupert: $25 off $125+, select items (likely tote gift)",
+     "n": "Not verified (also TOTE100 and PINK100, free tote $100+)"
+    },
+    {
+     "c": "VSDUO150",
+     "d": "Free tote + blanket on $150+ (Coupert now says “$150 off”)",
+     "n": "Not verified"
+    },
+    {
+     "c": "RWPINKBLANKET",
+     "d": "Free gift, online orders",
+     "n": "Not verified; no longer dated (was Dec 14)"
     },
     {
      "c": "MEMBER30",
@@ -430,37 +534,14 @@
      "n": "Not verified"
     },
     {
-     "c": "Save40VS",
-     "d": "40% off (stackable per Coupert)",
-     "n": "Treat with caution",
-     "soon": true
+     "c": "FLASH40",
+     "d": "40% off storewide at PINK",
+     "n": "Not verified (also 30VS150 $30 off $150+ at PINK, 25NYEDEAL $15 off at PINK)"
     },
     {
-     "c": "ORDERNOW",
-     "d": "Up to $50 off $75+",
+     "c": "BLING100",
+     "d": "Up to 55% off $100+",
      "n": "Not verified"
-    },
-    {
-     "c": "SLEEP20",
-     "d": "20% off (stackable per Coupert)",
-     "n": "Not verified",
-     "soon": true
-    },
-    {
-     "c": "SAVENOW",
-     "d": "$50 off $175+",
-     "n": "Not verified"
-    },
-    {
-     "c": "UNICORNJOY26",
-     "d": "“Mystery” discount",
-     "n": "Coupert checkout screenshot"
-    },
-    {
-     "c": "VC10FOR40",
-     "d": "$40 off panties",
-     "n": "Not verified",
-     "soon": true
     }
    ]
   },
@@ -471,122 +552,131 @@
    "hosts": [
     "macys.com"
    ],
-   "status": "changed",
-   "change": "One Day Sale ended Dec 13. Up to 60% off thousands of deals and the UGG throw end Dec 14; Clarins gift Dec 15; Macy’s Money to Dec 17",
+   "status": "going",
+   "change": "Homepage copy Dec 15, 17:20 UTC: jewelry & watches 50–70% off still “today” ; Great Gift Sale to Dec 20; shoes now shown as up to 50% off. Coupert served an October copy (codes carried); Clinique 15% off ends tomorrow",
    "offers": [
     {
-     "t": "Free UGG throw with $100 UGG purchase",
-     "d": "Stores and online, while supplies last",
-     "end": "2026-12-14"
+     "t": "Great Gift Sale: 30–60% off select styles",
+     "d": "New homepage hero, “ends 12/20”; up to 60% off overall. Rakuten lists sweaters 30–60% off ($50 and under), cashmere from $59.99, gold jewelry 40–70% off and KitchenAid mixer savings under the same sale",
+     "end": "2026-12-20",
+     "et": "Dec 20, 2026"
     },
     {
-     "t": "Up to 60% off thousands of deals",
-     "d": "Comforters from $19.99 · 50% off women’s blazers (Rakuten)",
-     "end": "2026-12-14"
+     "t": "Flash sale: 50–70% off jewelry & watches",
+     "d": "New on the 15:19 check: “Today! … Online, today only!”; the countdown shows no time",
+     "end": "2026-12-15",
+     "et": "Dec 15, 2026 (today only)"
     },
     {
-     "t": "Clarins: 15% off + free gift with $85+",
-     "d": "Code required (not shown on Rakuten)",
-     "end": "2026-12-15"
+     "t": "Buy a gift, get a gift card",
+     "d": "On the homepage Dec 14; full terms not readable, not re-seen on the Dec 15 copy",
+     "end": "2026-12-24",
+     "et": "Dec 24, 2026"
+    },
+    {
+     "t": "Great Gifts up to 60% off · jewelry & watches up to 70% · watches 15–40% off · holiday decor 70% off",
+     "d": "Also buy more & save up to 30% on UGG, $89 Lancôme set ($616 value) with purchase, 20% off Tonies, coats 30–65% off, men’s suits 50–70% off, bedding 50% off",
+     "et": "Not published"
     },
     {
      "t": "Macy’s Money: get up to $40 back",
-     "end": "2026-12-17"
+     "d": "Details page did not load (redirect only)",
+     "end": "2026-12-17",
+     "et": "Dec 17, 2026"
+    },
+    {
+     "t": "Best deals: jewelry up to 75% · fragrance 20–40% · beauty gifts up to 50%",
+     "d": "Furniture closeouts up to 70% · winter accessories and handbag gifts up to 40% · Ninja appliances from $79.99 · PJs from $12.99 · gifts under $25",
+     "et": "Not published"
     },
     {
      "t": "Free shipping on $25+",
-     "d": "No minimum for Gold/Platinum cardholders; free returns to Jan 31",
-     "end": "2026-12-21"
+     "d": "Order by Dec 21, 5 pm ET for Christmas delivery; no minimum for Gold/Platinum Macy’s cardholders; free returns to Jan 31",
+     "end": "2026-12-21",
+     "et": "Dec 21, 2026"
     },
     {
      "t": "Price adjustment guarantee",
-     "end": "2026-12-24"
+     "end": "2026-12-24",
+     "et": "Dec 24, 2026"
     },
     {
      "t": "Beauty Haul-a-Days: daily gift-with-purchase",
-     "d": "New offer each day",
-     "end": "2026-12-25"
+     "d": "New offer each day (today: free Elizabeth Arden tote with any $79 Elizabeth Arden fragrance); Glam Giveaways GWPs from MAC, Shiseido, COACH and more while supplies last",
+     "end": "2026-12-25",
+     "et": "Dec 25, 2026"
     },
     {
-     "t": "Buy More, Save More home: 20–60% off",
-     "d": "Furniture, mattresses, rugs"
+     "t": "Clarins: 15% off + free 6-piece gift with $85+",
+     "d": "Code required (not shown on Rakuten); Rakuten has labelled it “ends today” since Dec 14",
+     "end": "2026-12-15",
+     "et": "Dec 15, 2026 (today, Rakuten)"
     },
     {
-     "t": "Jewelry up to 75% · fragrance up to 30% · beauty gift sets up to 30%",
-     "d": "Bedding from $14.99 · PJs under $19.99 · boots from $19.99"
+     "t": "Clinique: 15% off + free gift with purchase",
+     "d": "Coupert’s December copy dates it Dec 16; Rakuten had no end label",
+     "end": "2026-12-16",
+     "et": "Dec 16, 2026 (tomorrow, Coupert)"
+    },
+    {
+     "t": "Lab-grown diamond studs ($250 value) with any $25 purchase",
+     "d": "New on Rakuten; while supplies last, no end date",
+     "et": "Not published"
+    },
+    {
+     "t": "Up to 60% off last-minute gifts",
+     "d": "Rakuten, no end label (Dec 14 check)",
+     "et": "Not published"
     },
     {
      "t": "$20 off $100 in the Macy’s app",
+     "et": "Not published",
      "code": "APPFINDS"
     }
    ],
    "codes": [
     {
-     "c": "SAVE",
-     "d": "Up to 20% off + free shipping on $25",
-     "n": "Not verified",
-     "end": "2026-12-15"
-    },
-    {
      "c": "MERRIER35",
      "d": "35% off eligible orders",
-     "n": "Coupert verified"
-    },
-    {
-     "c": "WINTER$495",
-     "d": "20% off order",
-     "n": "Coupert verified",
+     "n": "Coupert verified, saved 18 h before the 15:19 check; expires soon",
      "soon": true
     },
     {
      "c": "FRIEND",
      "d": "30% off",
-     "n": "Friends & Family ended Dec 10; test in cart"
-    },
-    {
-     "c": "XMAS26",
-     "d": "Amount not stated",
-     "n": "Coupert verified",
-     "soon": true
-    },
-    {
-     "c": "UVRXPXD",
-     "d": "Amount not stated",
-     "n": "Coupert verified; may be single-use",
+     "n": "Coupert Top Pick, checkout-verified Dec 15 (used 2 h before the 15:19 check); expires soon. Macy’s Friends & Family ended Dec 10, so test in cart (items labeled FRIEND)",
      "soon": true
     },
     {
      "c": "SGHHOLIDAY2026",
-     "d": "$50 off Sunglass Hut at Macy’s",
-     "n": "Coupert verified"
-    },
-    {
-     "c": "MXSALE1",
-     "d": "Up to 10% off",
-     "n": "Coupert verified",
-     "soon": true
-    },
-    {
-     "c": "ZSDNSSN9Y3D7",
-     "d": "25% off, open to all",
-     "n": "Coupert verified; may be single-use",
-     "soon": true
-    },
-    {
-     "c": "MEMDAY",
-     "d": "Amount not stated",
-     "n": "Coupert verified"
+     "d": "Up to $75 off Sunglass Hut sunglasses, $300 minimum (Coupert; was $50 off $200+)",
+     "n": "Coupert auto-tested and verified, saved 3 days before the 15:19 check. SimplyCodes lists $50 off $200 Sunglass Hut, verified but health only 38%, used 1 day ago"
     },
     {
      "c": "MAGIC",
      "d": "Amount not stated (next order)",
-     "n": "Checkout-verified",
+     "n": "Coupert checkout-verified, saved 3 days before the 15:19 check"
+    },
+    {
+     "c": "SHAKIRA20",
+     "d": "20% off eligible orders",
+     "n": "Coupert verified, auto-tested, saved 1 day before the 15:19 check; expires soon",
      "soon": true
     },
     {
-     "c": "PREVIEW",
-     "d": "40% off (stackable per Coupert)",
-     "n": "Social-media code, not verified",
+     "c": "SAVE10",
+     "d": "10% off, no minimum",
+     "n": "Not on Coupert’s Dec 15 copy; carried from Dec 14 check"
+    },
+    {
+     "c": "BFCM",
+     "d": "25% off select items",
+     "n": "Not on Coupert’s Dec 15 copy; carried from Dec 14 check (Black Friday name, test in cart)"
+    },
+    {
+     "c": "AMEXGNS_",
+     "d": "5% off",
+     "n": "Coupert verified, auto-tested, saved 1 day before the 15:19 check; expires soon; name suggests an Amex offer",
      "soon": true
     }
    ]
@@ -599,61 +689,78 @@
     "nordstromrack.com"
    ],
    "status": "going",
-   "change": "No change: TUMI flash ends Dec 14; SPANX still up. Coupert COOL now to Dec 16",
+   "change": "No change: Cinq à Sept up to 60% off to Dec 21; Nordy Club up to 60% off select brands ends tomorrow ; Coupert codes unchanged (EMPLOYEE saved 17 h before)",
    "offers": [
     {
-     "t": "TUMI up to 40% off",
-     "d": "Flash event",
-     "end": "2026-12-14"
+     "t": "Cinq à Sept up to 60% off",
+     "d": "Flash event; homepage shows “Event end December 21st”",
+     "end": "2026-12-21",
+     "et": "Dec 21, 2026"
     },
     {
-     "t": "SPANX up to 60% off",
-     "d": "Flash event",
-     "end": "2026-12-14"
-    },
-    {
-     "t": "Up to 70% off Christmas gifts",
-     "end": "2026-12-27",
-     "et": "Dec 27 (Who What Wear)"
-    },
-    {
-     "t": "Clear the Rack: extra 25% off clearance",
-     "d": "Not announced yet; forecast; auto-applied",
-     "et": "Expected ~Dec 18–22"
-    },
-    {
-     "t": "Flash events: UGG, MCM, L’AGENCE & Simkhai from Dec 14",
-     "d": "Not confirmed on the site"
+     "t": "Flash events: L’AGENCE & Simkhai up to 60% · cold-weather gear (UGG) up to 40% · Just Landed: MCM & more",
+     "d": "Discounts now shown on the homepage (MCM none); end dates not posted",
+     "et": "Not published"
     },
     {
      "t": "Holiday markdowns",
-     "d": "Occasion and sleepwear up to 65% · cold weather up to 60% · cashmere from $40"
+     "d": "Occasion and sleepwear up to 65% · cold weather and cozy up to 60% · New Year’s sparkle up to 60% · men’s New Year’s up to 55% · resort up to 60% · cashmere from $40 · bags under $100",
+     "et": "Not published"
     },
     {
      "t": "Top brands up to 65% off",
-     "d": "rag & bone, AllSaints, Marc Jacobs, Sam Edelman, Madewell, Theory"
+     "d": "rag & bone 65%; AllSaints, Marc Jacobs, Sam Edelman, Madewell, Theory 60%; Pendleton, NEST 50%; adidas from $50; Free People from $30",
+     "et": "Not published"
+    },
+    {
+     "t": "Women’s new markdowns up to 70% off",
+     "d": "Vince, T Tahari, Zella; beauty up to 60%, fragrance up to 50%, Barefoot Dreams; clearance under $25",
+     "et": "Not published"
     },
     {
      "t": "Extra 25% off select jewelry and watches",
-     "d": "Clearance"
+     "d": "Clearance; Coupert also lists extra 25% off clearance mirrors and tech accessories",
+     "et": "Not published"
     },
     {
-     "t": "Nordstrom credit card: 5% off + free shipping",
-     "d": "Cardmembers",
+     "t": "Nordstrom credit card: 5% off every purchase + free shipping",
      "et": "Ongoing"
+    },
+    {
+     "t": "Nordy Club: up to 60% off select brands",
+     "d": "Coupert deal listing; members (free to join)",
+     "end": "2026-12-16",
+     "et": "Dec 16, 2026 (tomorrow, Coupert)"
+    },
+    {
+     "t": "Up to 70% off Christmas gifts",
+     "d": "Rakuten also lists up to 70% off gifts (no date)",
+     "end": "2026-12-27",
+     "et": "Dec 27, 2026"
+    },
+    {
+     "t": "Clear the Rack: extra 25% off clearance",
+     "d": "Not yet announced (not on the Dec 15 homepage); Nordy Club gets a day of early access",
+     "end": "2026-12-22",
+     "et": "Expected ~Dec 22"
     }
    ],
    "codes": [
     {
-     "c": "COOL",
-     "d": "Free gift with $39.50 Lancôme purchase",
-     "n": "Not verified",
-     "end": "2026-12-16"
-    },
-    {
      "c": "EMPLOYEE",
      "d": "20% off",
-     "n": "Not verified; name suggests staff only"
+     "n": "Now Coupert Top Pick and verified, saved 11 h before the check (avg $83.79). Name suggests staff only"
+    },
+    {
+     "c": "COOL",
+     "d": "Free gift with $39.50 Lancôme purchase",
+     "n": "Not verified; Coupert: expires Dec 17 (was Dec 16)",
+     "end": "2026-12-17"
+    },
+    {
+     "c": "MOBILE15",
+     "d": "15% off, no minimum (app orders)",
+     "n": "New; not verified; app only"
     },
     {
      "c": "SCREEN15",
@@ -663,13 +770,13 @@
     {
      "c": "AMPYD",
      "d": "25% off eligible orders",
-     "n": "Not verified",
-     "soon": true
+     "n": "Not verified"
     },
     {
      "c": "XMAS26",
      "d": "Amount not stated",
-     "n": "Not verified"
+     "n": "Not verified; expires soon (XMAS also listed)",
+     "soon": true
     },
     {
      "c": "GET11OFF",
@@ -683,15 +790,18 @@
     },
     {
      "c": "GRLFRND",
-     "d": "25% off eligible orders",
-     "n": "Not verified",
-     "soon": true
+     "d": "55% off Aquatalia men’s styles (was listed as 25% off)",
+     "n": "Not verified"
+    },
+    {
+     "c": "GUTIERREZ",
+     "d": "20% off two or more pieces",
+     "n": "New; not verified"
     },
     {
      "c": "VENERE8CJ",
      "d": "8% off clothing, shoes, accessories",
-     "n": "Not verified",
-     "soon": true
+     "n": "Not verified"
     },
     {
      "c": "SHIPFREE",
@@ -701,18 +811,37 @@
     {
      "c": "TFFREESHIP50",
      "d": "Free shipping on Too Faced $50+",
-     "soon": true
+     "n": "Not verified"
     },
     {
      "c": "NORDSTROM40",
      "d": "$40 off with Nordstrom credit card approval",
-     "n": "Needs card approval",
-     "soon": true
+     "n": "Not verified; needs card approval (also on the Rack homepage)"
+    },
+    {
+     "c": "FORME40",
+     "d": "40% off sale items",
+     "n": "Not verified"
+    },
+    {
+     "c": "CROOKED",
+     "d": "10% off your order",
+     "n": "Not verified"
+    },
+    {
+     "c": "ONTHELIST",
+     "d": "Up to 5% off",
+     "n": "New; not verified"
+    },
+    {
+     "c": "FEB10OFF",
+     "d": "$10 off",
+     "n": "Not verified (February name, test in cart)"
     },
     {
      "c": "RZUGYMR",
-     "d": "Discount shown at checkout",
-     "n": "Capital One Shopping: 2,936 uses"
+     "d": "Discount not stated (shown at checkout)",
+     "n": "2,936 uses (Dec 10 check); not re-checked"
     }
    ]
   },
@@ -724,7 +853,7 @@
     "uspoloassn.com"
    ],
    "status": "going",
-   "change": "No change: GIFT20 / GIFT25 / GIFT30 and clearance up to 75%. Coupert re-verifies USPA35",
+   "change": "No change on the site (copy Dec 15, 15:44 UTC): GIFT20 / GIFT25 / GIFT30, clearance up to 75%. Coupert: 16DEAL now listed as up to 20% off; BEANS10-3695 used 1 h before",
    "offers": [
     {
      "t": "Extra 20% off orders $125+",
@@ -746,7 +875,8 @@
     },
     {
      "t": "Clearance up to 75% off",
-     "d": "Men, women, kids and accessories"
+     "d": "Men, women, kids and accessories",
+     "et": "Not published"
     },
     {
      "t": "Free shipping on $100+",
@@ -756,74 +886,88 @@
    ],
    "codes": [
     {
+     "c": "A20-5EKLPC",
+     "d": "20% off",
+     "n": "Coupert Top Pick, verified, used 1 h before the 15:19 check"
+    },
+    {
      "c": "uspa35",
      "d": "35% off $125+",
-     "n": "Coupert verified; Knoji 100%"
+     "n": "Coupert “Best Verified Code” (checkout 3 days ago); Knoji 35% off $125+ at 100%, used 2 h before the copy, 6.6K uses"
     },
     {
      "c": "GIFT20",
      "d": "Extra 20% off $125+",
-     "n": "Coupert Top Pick, verified; on USPA homepage",
-     "soon": true
+     "n": "Coupert verified, used 23 h before the 14:10 check; Knoji 100%; matches USPA homepage"
     },
     {
      "c": "GIFT25",
      "d": "25% off orders $175+",
-     "n": "Coupert verified; on USPA homepage",
-     "soon": true
+     "n": "Coupert verified, used 23 h before the 14:10 check; Knoji 25% off $175+ at 100%; matches USPA homepage"
     },
     {
      "c": "GIFT30",
      "d": "30% off orders $225+",
-     "n": "Coupert verified; on USPA homepage",
-     "soon": true
+     "n": "Not marked verified on Coupert (used 4 days before the check); matches USPA homepage"
     },
     {
      "c": "PERK26",
      "d": "26% off storewide",
-     "n": "Knoji 100%; Coupert checkout-verified",
-     "soon": true
-    },
-    {
-     "c": "A20-5EKLPC",
-     "d": "20% off",
-     "n": "Coupert checkout-verified"
-    },
-    {
-     "c": "A20-UOPCBM",
-     "d": "20% off weekend flash deals",
-     "n": "Coupert verified"
+     "n": "Knoji health 100%, used 2 h before the copy; Coupert checkout screenshot 3 days ago (no verified label)"
     },
     {
      "c": "WNKND-USPA15",
      "d": "15% off",
-     "n": "Coupert checkout-verified"
+     "n": "Coupert checkout-verified Dec 15"
+    },
+    {
+     "c": "BEANS10-3695",
+     "d": "10% off",
+     "n": "Coupert verified, used 1 h before the 22:15 check; expires soon",
+     "soon": true
+    },
+    {
+     "c": "16DEAL",
+     "d": "Up to 20% off (earlier listed as free next-day delivery)",
+     "n": "Coupert verified, used 3 h before the 22:15 check; now listed as up to 20% off (was free next-day delivery)"
+    },
+    {
+     "c": "bq3446",
+     "d": "20% off sitewide + free shipping",
+     "n": "Not verified; expires soon",
+     "soon": true
+    },
+    {
+     "c": "83RGMB",
+     "d": "15% off sitewide, “today only”, no stacking",
+     "n": "Not verified; no date given"
+    },
+    {
+     "c": "FALL30",
+     "d": "30% off eligible orders",
+     "n": "Not verified (FALL20 also listed again)"
     },
     {
      "c": "FAMILY25",
      "d": "25% off storewide",
-     "n": "Knoji 100%"
+     "n": "Knoji 25% storewide at 100% (text hidden; matched by discount)"
     },
     {
      "c": "USPA15",
      "d": "15% off $100+",
-     "n": "Knoji 100%"
-    },
-    {
-     "c": "FALL20",
-     "d": "20% off $125+",
-     "n": "Not verified"
+     "n": "Knoji 15% off $100+ at 100% (matched by discount)"
     },
     {
      "c": "AH57KH",
      "d": "$15 off solid polo shirts + free shipping",
-     "n": "Not verified",
+     "n": "Not verified; expires soon",
      "soon": true
     },
     {
      "c": "FREESHIP",
      "d": "Free shipping on the order",
-     "n": "Not verified"
+     "n": "Not verified; expires soon (Coupert also lists unverified free-shipping codes REFUND and 6RT9J9)",
+     "soon": true
     }
    ]
   },
@@ -835,44 +979,45 @@
     "dkny.com"
    ],
    "status": "going",
-   "change": "No change: Holiday Sale 30–60% off, order by Dec 18 for Christmas. Coupert adds P25 (verified) and VIP30",
+   "change": "No change (site copy Dec 15, 08:11 UTC): Holiday Sale 30–60% off, order by Dec 18. Coupert: EMP40 re-verified Dec 15; EXTRA10 still Top Pick",
    "offers": [
     {
      "t": "Holiday Sale: 30–60% off",
-     "d": "Sitewide markdowns, no code"
-    },
-    {
-     "t": "Up to 75% off select sale items",
-     "d": "Rakuten"
+     "d": "Sitewide markdowns; many items shown at 60% off",
+     "et": "Not published"
     },
     {
      "t": "Free shipping on $75+",
-     "d": "Order by Dec 18 for Christmas delivery",
+     "d": "Order by Fri Dec 18 for delivery by Dec 24",
      "et": "Ongoing"
+    },
+    {
+     "t": "Up to 75% off select sale items",
+     "d": "Rakuten store page; cash back back to 2% on the 15:19 check",
+     "et": "Not published"
     }
    ],
    "codes": [
     {
      "c": "EXTRA10-DKNYBKATJH",
      "d": "Extra 10% off",
-     "n": "Coupert checkout-verified",
-     "soon": true
-    },
-    {
-     "c": "EMP40",
-     "d": "40% off storewide",
-     "n": "Coupert verified",
-     "soon": true
-    },
-    {
-     "c": "P25",
-     "d": "20% off",
-     "n": "Coupert verified"
+     "n": "Top Pick; Coupert verified, checkout Dec 15, used 2 h before the 15:19 check"
     },
     {
      "c": "TAKE50",
      "d": "50% off, $99 minimum",
-     "n": "No longer on Coupert; Knoji 100%"
+     "n": "Back on Coupert, verified, last saved 3 days before; SimplyCodes 50% storewide at 100%, used 7 h before its Dec 14 copy (text hidden; matched by discount)"
+    },
+    {
+     "c": "P25",
+     "d": "20% off",
+     "n": "Coupert verified, last saved 1 day before the check"
+    },
+    {
+     "c": "EMP40",
+     "d": "40% off storewide",
+     "n": "Coupert verified again Dec 15 (22:15 check); “expires soon” earlier",
+     "soon": true
     },
     {
      "c": "VIP30",
@@ -880,19 +1025,9 @@
      "n": "Not verified"
     },
     {
-     "c": "VIP20",
-     "d": "20% off; online only, excludes final sale",
-     "n": "Honey verified"
-    },
-    {
      "c": "DKNYGIFT",
-     "d": "Up to 60% off",
-     "n": "Not verified"
-    },
-    {
-     "c": "DKNY30",
-     "d": "30% off",
-     "n": "Not verified"
+     "d": "Up to 60% off (Coupert headline says 70%)",
+     "n": "Not verified; no end date"
     },
     {
      "c": "OFF15053ZTDP5V",
@@ -902,46 +1037,52 @@
     {
      "c": "AA99",
      "d": "Amount not stated",
-     "n": "Social-media code, not verified",
-     "soon": true
+     "n": "Social-media code, not verified"
     },
     {
      "c": "SPARK40",
      "d": "40% off sale items",
-     "n": "Knoji 78%"
+     "n": "SimplyCodes 40% off sale items at 78%, last used months ago (text hidden; matched by discount)"
+    },
+    {
+     "c": "VIP20",
+     "d": "20% off; online only, excludes final sale",
+     "n": "Honey verified (Dec 10 check, not rechecked); email-exclusive offer"
     }
    ]
   },
   {
    "id": "karl",
-   "name": "Karl Lagerfeld",
+   "name": "Karl Lagerfeld US",
    "url": "https://www.karllagerfeld.com/en-us",
    "hosts": [
     "karllagerfeld.com",
     "karllagerfeldparis.com"
    ],
    "status": "going",
-   "change": "No change: US Flash Sale up to 50% + extra 15%; order by Dec 15 for Christmas. Paris site Holiday Sale 30–60% off",
+   "change": "No change: Flash Sale up to 50% + extra 15%; the Dec 15 Christmas order-by date is passing. Paris site unchanged: 30–60% off, order by Dec 18",
    "offers": [
     {
-     "t": "US site Flash Sale: up to 50% off + extra 15% off",
-     "d": "Selected styles, applied automatically; free shipping $199+; order by Dec 15 for Christmas"
+     "t": "Flash Sale: up to 50% off + extra 15% off",
+     "d": "Selected styles, applied automatically; free shipping $199+; order by Dec 15 for Christmas. Reconfirmed on the Dec 15 check",
+     "et": "Not published"
     },
     {
-     "t": "Karl Lagerfeld Paris site: Holiday Sale 30–60% off",
-     "d": "Free shipping $99+; order by Dec 18 for Christmas"
+     "t": "Karl Lagerfeld Paris: Holiday Sale 30–60% off",
+     "d": "Separate US brand site; free shipping $99+; order by Dec 18 for Christmas. Reconfirmed on the Dec 15, 12:00 UTC copy",
+     "et": "Not published"
     }
    ],
    "codes": [
     {
      "c": "FRIEND40",
      "d": "Paris site: 40% off",
-     "n": "Capital One Shopping, 96 uses; not re-confirmed"
+     "n": "96 uses (Dec 10 check); not re-confirmed"
     },
     {
      "c": "KARL30",
      "d": "Paris site: 30% off sitewide",
-     "n": "Honey, not verified"
+     "n": "Not verified (Dec 10 check)"
     }
    ]
   },
@@ -953,35 +1094,35 @@
     "columbia.com"
    ],
    "status": "going",
-   "change": "No change: End of Season Sale up to 50% off; members’ $50 off $200 to Dec 18",
+   "change": "No change: site still undated (up to 50% off); $50 off $200 to Dec 18 and holiday deals to Dec 25 per DealNews",
    "offers": [
     {
      "t": "$50 off $200",
-     "d": "Greater Rewards members (free to join); exclusions apply",
+     "d": "No code; Rakuten says “on all orders” (earlier listed as Greater Rewards members only); exclusions apply",
      "end": "2026-12-18",
-     "et": "Dec 18 (DealNews)"
+     "et": "Dec 18, 2026 (DealNews)"
     },
     {
      "t": "Holiday deals up to 50% off",
-     "d": "Site: “End of Season Sale, up to 50% off essential gear”",
+     "d": "Site copy reads “End of Season Sale, up to 50% off essential gear”",
      "end": "2026-12-25",
-     "et": "Dec 25 (DealNews)"
-    },
-    {
-     "t": "Up to 40% off select styles",
-     "d": "Rakuten"
+     "et": "Dec 25, 2026 (DealNews)"
     },
     {
      "t": "Members: free shipping",
-     "d": "Also “unlock up to $20 off $100+”",
+     "d": "Greater Rewards (free to join); earlier copy also said “unlock up to $20 off $100+”",
      "et": "Ongoing"
+    },
+    {
+     "t": "Up to 40% off select styles",
+     "et": "Not published"
     }
    ],
    "codes": [
     {
      "c": "SAVE5",
      "d": "5% off select items",
-     "n": "Knoji 100%; an older report says not working"
+     "n": "Knoji health 100% (code text hidden; matched by discount), used 1 day before the Dec 13 copy; latest dated report (Oct 19) says not working. Knoji’s other codes (20% members, $40 off $200, etc.) show no health score"
     }
    ]
   },
@@ -993,96 +1134,76 @@
     "michaelkors.com"
    ],
    "status": "going",
-   "change": "No change: extra 40% off sale to Jan 4, outlet extra 20% to Dec 26. KORSVIP sneaker shipping ends Dec 14",
+   "change": "No change: extra 40% off sale (to Jan 4), outlet extra 20% (to Dec 26); GETREADY ends tomorrow ; STAYWARM dated Dec 17 on Coupert",
    "offers": [
     {
      "t": "The Big Winter Sale: extra 40% off sale styles",
-     "d": "Items tagged “Extra 40% off, prices as marked”; not outlet",
+     "d": "Items tagged “Extra 40% off, prices as marked”; not outlet, Collection or full price; can’t be combined",
      "end": "2027-01-04",
-     "et": "Jan 4 · 5:29 am ET"
+     "et": "Jan 4, 2027 · 5:29 am ET"
     },
     {
      "t": "Outlet: extra 20% off already-reduced styles",
-     "d": "Items labeled “Extra 20% off outlet”",
+     "d": "Items labeled “Extra 20% off outlet, prices as marked”; outlet stores and outlet site, US and Canada; homepage “Beat the Chill” banner",
      "end": "2026-12-26",
      "et": "Dec 26 · 5:29 am ET"
     },
     {
-     "t": "Free gift wrapping",
-     "d": "KORSVIP Backstage tier and above (Coupert)",
-     "end": "2026-12-14"
+     "t": "10% off for students (UNiDAYS)",
+     "d": "One eligible purchase; US students 18+; not Collection or fragrance; verification required. Official terms give no end date",
+     "end": "2026-12-17",
+     "et": "Dec 17, 2026 (Coupert)"
     },
     {
      "t": "Up to 75% off handbags on sale · BOGO 50% off charm bracelets",
-     "d": "Coupert listings"
+     "d": "Coupert deal listings (“expires soon”), not on the official terms; also up to 40% off select women’s apparel, 30% off signature scarves",
+     "et": "Not published"
+    },
+    {
+     "t": "Free gift wrapping",
+     "d": "KORSVIP Backstage tier and above; Coupert deal listing (was Dec 14)",
+     "end": "2026-12-17",
+     "et": "Dec 17, 2026 (Coupert)"
     }
    ],
    "codes": [
     {
-     "c": "KORSVIP",
-     "d": "Free shipping on sneakers",
-     "n": "Not verified",
-     "end": "2026-12-14"
+     "c": "DOUBLESDAY",
+     "d": "Extra 12% off tagged outlet items (online outlet), stacks with extra 20%",
+     "n": "Official end was Dec 14 · 5:29 am ET (passed); still Coupert’s verified Top Pick, saved 1 day before the copy, “expires soon” — test in cart",
+     "soon": true
     },
     {
      "c": "GETREADY",
      "d": "30% off select full price, KORSVIP members",
-     "n": "Not verified",
+     "n": "Not verified; Coupert: expires Dec 16 (tomorrow)",
      "end": "2026-12-16"
     },
     {
-     "c": "DOUBLESDAY",
-     "d": "Extra 12% off tagged outlet items",
-     "n": "Removed from the site Dec 13; Coupert re-verified it; test in cart"
-    },
-    {
-     "c": "STAYWARM",
-     "d": "Free ground shipping on all orders",
-     "n": "Not verified; official free shipping ended Dec 12"
+     "c": "CYBER15",
+     "d": "Extra 15% off full-price items (Cyber Monday exclusives)",
+     "n": "Coupert checkout-verified, used 3 days before the copy; Cyber Monday name, so test in cart"
     },
     {
      "c": "MERRY",
      "d": "25% off full-price items",
-     "n": "Coupert Top Pick; not verified",
-     "soon": true
-    },
-    {
-     "c": "EXTRA15",
-     "d": "15% off $100+, KORSVIP",
-     "n": "Not verified"
-    },
-    {
-     "c": "MSM26",
-     "d": "Coupert claims 72% off",
-     "n": "Treat with caution",
-     "soon": true
+     "n": "Not verified; no date shown"
     },
     {
      "c": "SCORE",
      "d": "10% off select outlet styles",
-     "n": "Not verified",
-     "soon": true
+     "n": "Not verified; added 18 h before the copy"
     },
     {
-     "c": "HAPPYFALL",
-     "d": "20% off",
-     "n": "Not verified"
+     "c": "STAYWARM",
+     "d": "Free ground shipping on all orders",
+     "n": "Not verified; Coupert now: expires Dec 17; the official free-shipping offer ended Dec 12 · 5:29 am ET",
+     "end": "2026-12-17"
     },
     {
-     "c": "CYBER15",
-     "d": "15% off",
-     "n": "Not verified"
-    },
-    {
-     "c": "SAVENOW5",
-     "d": "5% off",
-     "n": "Not verified"
-    },
-    {
-     "c": "CYBERSHIP",
-     "d": "Discount not stated (likely free shipping)",
-     "n": "Not verified",
-     "soon": true
+     "c": "MSM26",
+     "d": "Coupert claims 72% off",
+     "n": "Not verified; unusually high (same code is listed for Macy’s bedding), treat with caution"
     },
     {
      "c": "RINE6CAT",
@@ -1099,105 +1220,110 @@
     "gapfactory.com"
    ],
    "status": "going",
-   "change": "No change: Winter Surprise Sale 60% off + extra 10% and extra 65% off clearance. Coupert adds GFBIG; GFMORE ends Dec 14",
+   "change": "No change on the site (Dec 15, 14:44 UTC copy): 60% off + extra 10%, extra 65% off clearance, eGift bonus to Dec 23. Coupert still dates GFMORE to today ; GFWINTER used 1 h before",
    "offers": [
     {
      "t": "Winter Surprise Sale: 60% off everything + extra 10% off",
-     "d": "Including new arrivals; applied at checkout; exclusions apply"
+     "d": "Including new arrivals and clearance; applied at checkout; exclusions apply",
+     "et": "Not published"
     },
     {
-     "t": "Extra 65% off clearance"
+     "t": "Extra 65% off clearance",
+     "d": "Applied at checkout; exclusions apply",
+     "et": "Not published"
     },
     {
      "t": "Bonus $10 eGift card with $100+ in eGift cards",
-     "d": "Online only",
-     "end": "2026-12-23"
-    },
-    {
-     "t": "Extra 15% off",
-     "d": "Code ends in “QCQ” (full code hidden; everysaving)",
-     "end": "2027-01-04"
+     "d": "Online only, Gap and Gap Factory",
+     "end": "2026-12-23",
+     "et": "Dec 23, 2026"
     },
     {
      "t": "Free shipping $50+ for members",
+     "d": "Encore members; “order today to get your gifts by 12/24”",
      "et": "Ongoing"
+    },
+    {
+     "t": "Extra 15% off",
+     "d": "Code ends in “QCQ” (full code hidden); carried from Dec 14 check",
+     "end": "2027-01-04",
+     "et": "Jan 4, 2027"
+    },
+    {
+     "t": "10% off in store for military",
+     "d": "Coupert deal listing; in-store only",
+     "end": "2026-12-17",
+     "et": "Dec 17, 2026"
     }
    ],
    "codes": [
     {
      "c": "GFMORE",
-     "d": "Coupert now: 10% off + free shipping",
-     "n": "Not verified",
-     "end": "2026-12-14"
+     "d": "10% off + free shipping",
+     "n": "Not verified, used 1 day before the 15:19 check; Coupert dates it Dec 15 (today) again"
     },
     {
      "c": "GFWINTER",
-     "d": "15% off",
-     "n": "Coupert verified"
+     "d": "Extra 15% off",
+     "n": "Coupert verified, used 1 h before the check; expires soon",
+     "soon": true
+    },
+    {
+     "c": "GFSALE",
+     "d": "15% off storewide",
+     "n": "Coupert verified, auto-tested, used 57 min before the check"
     },
     {
      "c": "ALLFORYOU",
      "d": "15% off storewide",
-     "n": "Coupert checkout-verified; Knoji 94%"
+     "n": "Coupert verified, auto-tested, checkout Dec 14; Knoji health 94% (Dec 13 copy)"
     },
     {
-     "c": "GFGIFTS",
-     "d": "Extra 15% off; excludes special items",
-     "n": "Coupert checkout-verified",
-     "soon": true
+     "c": "gapgoodnow",
+     "d": "20% off select items, credit card only",
+     "n": "New; Coupert verified, auto-tested, used Dec 13"
     },
     {
-     "c": "ALLYOURS",
-     "d": "Extra 20% off; not with GapCash",
-     "n": "Gone from the homepage; Coupert lists it for clearance",
+     "c": "BRCARDVIP",
+     "d": "25% off (name suggests cardholders)",
+     "n": "Coupert verified, used 22 h before the check; expires soon",
      "soon": true
     },
     {
      "c": "GF37TCH94",
      "d": "GapCash: $20 off $50 · $40 off $100 · $60 off $150",
-     "n": "May be single-use",
-     "soon": true
+     "n": "Coupert: not verified, used 1 day before the check; Knoji $20 off $50 at 88%; may be single-use"
+    },
+    {
+     "c": "LUXE",
+     "d": "Free shipping with a Banana Republic / Gap card",
+     "n": "Not verified; Coupert no longer shows a date (was Dec 14)"
     },
     {
      "c": "GFBIG",
      "d": "60% off (likely the auto-applied sale)",
-     "n": "Coupert checkout screenshot"
-    },
-    {
-     "c": "GFSAVE",
-     "d": "5% off",
-     "n": "Coupert verified",
-     "soon": true
-    },
-    {
-     "c": "GGRBONUS",
-     "d": "10% off $75+, Gap Good Rewards members",
-     "n": "Not verified"
-    },
-    {
-     "c": "CASH",
-     "d": "$20 off every $50 (GapCash)",
-     "n": "Not verified"
+     "n": "Coupert checkout screenshot 3 days before the check"
     },
     {
      "c": "PBHRRHBHRYVG",
-     "d": "35% off",
-     "n": "Coupert verified; likely single-use"
-    },
-    {
-     "c": "LZWV88V8PN2J",
-     "d": "$34.48 off",
-     "n": "Coupert verified; likely single-use"
-    },
-    {
-     "c": "D99WR18Z18DW",
-     "d": "$8.10 off",
-     "n": "Coupert verified; likely single-use"
+     "d": "Coupert now shows $4.80 saved (was listed as 35% off)",
+     "n": "Coupert verified, used 22 h before the check; likely single-use"
     },
     {
      "c": "N2NHBPX37W63",
+     "d": "$7 off",
+     "n": "Coupert verified, used 2 days before the check; likely single-use"
+    },
+    {
+     "c": "LZWV88V8PN2J",
      "d": "Amount not stated",
-     "n": "Coupert verified; likely single-use"
+     "n": "New; Coupert verified, used 2 days before the check; expires soon; likely single-use",
+     "soon": true
+    },
+    {
+     "c": "GFGOOD",
+     "d": "16% off $75+",
+     "n": "Not verified (Knoji’s 16% off $75 entry is at 42%)"
     },
     {
      "c": "FREESHIP",
@@ -1205,24 +1331,14 @@
      "n": "Not verified"
     },
     {
-     "c": "FRIDAYS",
-     "d": "Amount not stated",
-     "n": "Not verified"
-    },
-    {
      "c": "THELMA70",
      "d": "Coupert claims 70% off",
-     "n": "Treat with caution"
-    },
-    {
-     "c": "CARD60",
-     "d": "Coupert claims 60% off",
-     "n": "Treat with caution"
+     "n": "Not verified; treat with caution"
     },
     {
      "c": "SALEDAY15",
      "d": "Discount not stated",
-     "n": "Honey: 6,495 uses"
+     "n": "Honey: 6,495 uses (Dec 10 check); not verified since"
     }
    ]
   },
@@ -1233,25 +1349,34 @@
    "hosts": [
     "calvinklein.us"
    ],
-   "status": "changed",
-   "change": "Extra 20% off ended Dec 13. Extra 30% off $150+ ends Dec 15 · 11:59 pm PT",
+   "status": "going",
+   "change": "No change: extra 30% off $150+ ends tonight , Dec 15 · 11:59 pm PT (Rakuten: “ends today”, 4%); extra 20% off $100+ to Dec 18",
    "offers": [
     {
      "t": "Extra 30% off orders $150+",
-     "d": "Everyone; taken in cart; excludes CK Collection and gift cards",
+     "d": "Everyone; taken in cart; excludes CK Collection and gift cards; can’t be combined. Coupons page offer box says Dec 15 · 8:59 pm PT",
      "end": "2026-12-15",
-     "et": "Dec 15 · 11:59 pm PT"
+     "et": "Dec 15 · 11:59 pm PT (today)"
     },
     {
-     "t": "30% off underwear",
-     "d": "2x points for My Calvin Rewards members"
+     "t": "Extra 20% off orders $100+",
+     "d": "Second tier of the current offer; taken in cart; excludes CK Collection and gift cards",
+     "end": "2026-12-18",
+     "et": "Dec 18 · 11:59 pm PT"
     },
     {
-     "t": "Sale up to 70% off"
+     "t": "2x points on underwear and bras",
+     "d": "My Calvin Rewards members; no terms posted (the 30% off underwear line wasn’t on this copy)",
+     "et": "Not published"
+    },
+    {
+     "t": "Sale up to 70% off",
+     "et": "Not published"
     },
     {
      "t": "Mix + Match underwear: 3 for $13 each (women’s), 3 for $18 each (men’s)",
-     "d": "Can’t be combined"
+     "d": "Can’t be combined; men’s excludes sale",
+     "et": "Not published"
     },
     {
      "t": "Free ground shipping on $75+",
@@ -1262,6 +1387,11 @@
      "t": "Extra 10% off for first responders",
      "d": "ID.me verification",
      "et": "Ongoing"
+    },
+    {
+     "t": "4% cash back (was 10%)",
+     "d": "Rakuten holiday store page (15:19 check); also lists 30–50% off sitewide plus extra 20% off $100, 50% off select underwear and free shipping over $75",
+     "et": "Not published"
     }
    ],
    "codes": []
@@ -1274,21 +1404,24 @@
     "shop.simon.com",
     "shopsimon.com"
    ],
-   "status": "changed",
-   "change": "New store added Dec 14. No sitewide code on the site; brand codes MCM20–MCM60 and ADIDAS50 on coupon sites",
+   "status": "going",
+   "change": "Homepage re-read (Dec 15, 13:54 UTC copy): still no sitewide code. Coupon sites carried: ADIDAS50 expires Dec 16 per Coupons.com , MCM codes to about Jan 1",
    "offers": [
     {
      "t": "Sale, Today’s Deals, Clearance and Final Sale sections",
-     "d": "Ongoing markdowns; no sitewide code"
+     "d": "Ongoing markdowns; no extra-off banner or code on the homepage",
+     "et": "Not published"
     },
     {
      "t": "Extra 15% off your next order after an app purchase",
-     "d": "Select shoppers; one-time emailed code, 48 hours"
+     "d": "Select shoppers; unique emailed code, one use within 48 hours; excludes gift cards",
+     "et": "Not published"
     },
     {
      "t": "Extra 50% off adidas",
+     "d": "CouponFollow listing, verified 1 h before the check; Coupons.com says ends in 2 days",
      "end": "2027-01-15",
-     "et": "Jan 15 (CouponFollow)",
+     "et": "Jan 15, 2027 (CouponFollow)",
      "code": "ADIDAS50"
     }
    ],
@@ -1296,50 +1429,50 @@
     {
      "c": "ADIDAS50",
      "d": "Extra 50% off adidas",
-     "n": "Coupons.com: worked 5 days ago",
+     "n": "Coupons.com: worked 6 days ago, “ends in 2 days” – expires Dec 16 (expires soon); CouponFollow says Jan 15",
      "end": "2026-12-16"
     },
     {
      "c": "MCM40",
      "d": "Extra 40% off select MCM",
-     "n": "Coupons.com: worked 9 days ago (RetailCoupons: Dec 31)",
+     "n": "Coupons.com: worked 9 days ago, “ends in 3 days” – expires Dec 17; RetailCoupons says Jan 1",
      "end": "2026-12-17"
     },
     {
      "c": "MCM60",
      "d": "Extra 60% off select MCM",
-     "n": "Coupons.com editor-tested",
+     "n": "Coupons.com editor-tested, worked 33 days ago; expires Dec 31 (RetailCoupons: Jan 1)",
      "end": "2026-12-31"
     },
     {
      "c": "MCM50",
      "d": "Extra 50% off MCM",
-     "n": "RetailMeNot shows it verified (text hidden)",
-     "end": "2026-12-31"
+     "n": "Not verified; expires Jan 1",
+     "end": "2027-01-01"
     },
     {
      "c": "MCM30",
      "d": "Extra 30% off MCM",
-     "n": "Not verified",
-     "end": "2026-12-31"
+     "n": "Not verified; expires Jan 1",
+     "end": "2027-01-01"
     },
     {
      "c": "MCM20",
      "d": "Extra 20% off select MCM",
-     "n": "Coupons.com: worked 20 days ago",
+     "n": "Coupons.com editor-tested, worked 20 days ago; expires Dec 31 (RetailCoupons: Jan 1)",
      "end": "2026-12-31"
     },
     {
      "c": "BAG15",
      "d": "15% off Mulberry",
-     "n": "Not verified",
-     "end": "2026-12-31"
+     "n": "Not verified; expires Jan 1",
+     "end": "2027-01-01"
     },
     {
      "c": "BLING30",
-     "d": "30% off Martha Stewart, Bruno Magli, Jaclyn Smith jewelry",
-     "n": "Not verified",
-     "end": "2026-12-31"
+     "d": "30% off Martha Stewart, Bruno Magli and Jaclyn Smith jewelry",
+     "n": "Not verified; expires Jan 1",
+     "end": "2027-01-01"
     }
    ]
   },
@@ -1350,49 +1483,56 @@
    "hosts": [
     "timberland.com"
    ],
-   "status": "changed",
-   "change": "New store added Dec 14. Winter Sale 30% off $200+, no code; order by Dec 15 for Christmas. No full codes readable on coupon sites",
+   "status": "going",
+   "change": "Homepage re-read (Dec 15, 08:12 UTC copy): Winter Sale 30% off $200+, Holiday Exclusives up to 50% off, no code, no end dates",
    "offers": [
     {
      "t": "Winter Sale: spend $200, get 30% off",
-     "d": "Winter Sale styles; exclusions apply; no code"
+     "d": "Winter Sale styles; exclusions apply; prices as marked",
+     "et": "Not published"
     },
     {
      "t": "Holiday Exclusives: up to 50% off",
-     "d": "Select styles from $29.99"
-    },
-    {
-     "t": "Up to 50% off classic footwear",
-     "d": "DontPayFull",
-     "end": "2026-12-19"
-    },
-    {
-     "t": "Up to 65% off kids’ footwear",
-     "d": "DontPayFull",
-     "end": "2026-12-19"
-    },
-    {
-     "t": "Up to 50% off bags",
-     "d": "DontPayFull",
-     "end": "2026-12-19"
-    },
-    {
-     "t": "Up to $100 off men’s work gear",
-     "d": "DontPayFull",
-     "end": "2026-12-20"
-    },
-    {
-     "t": "Up to 45% off hats · up to 70% off Timberland PRO",
-     "d": "DontPayFull",
-     "end": "2026-12-21"
+     "d": "Select styles from $29.99",
+     "et": "Not published"
     },
     {
      "t": "Free standard shipping on $75+",
-     "d": "Community members (free); order by Dec 15 · 11:59 pm ET for Christmas",
+     "d": "Timberland Community members (free); $5 under $75, $7 for non-members; order by Dec 15 · 11:59 pm ET for delivery by Dec 24 (carried from Dec 14 check)",
      "et": "Ongoing"
     },
     {
-     "t": "10–20% off for students, teachers, first responders, health workers, military",
+     "t": "Up to 50% off classic footwear",
+     "d": "Staff-verified 3–5 days before the Dec 14 check; carried from Dec 14 check",
+     "end": "2026-12-19",
+     "et": "Dec 19, 2026"
+    },
+    {
+     "t": "Up to 65% off kids’ footwear",
+     "d": "Carried from Dec 14 check",
+     "end": "2026-12-19",
+     "et": "Dec 19, 2026"
+    },
+    {
+     "t": "Up to 50% off bags",
+     "d": "Carried from Dec 14 check",
+     "end": "2026-12-19",
+     "et": "Dec 19, 2026"
+    },
+    {
+     "t": "Up to $100 off men’s work gear",
+     "d": "Carried from Dec 14 check",
+     "end": "2026-12-20",
+     "et": "Dec 20, 2026"
+    },
+    {
+     "t": "Up to 45% off hats · up to 70% off Timberland PRO",
+     "d": "Carried from Dec 14 check",
+     "end": "2026-12-21",
+     "et": "Dec 21, 2026"
+    },
+    {
+     "t": "10–20% off for students, teachers, first responders, health workers and military",
      "d": "ID verification",
      "et": "Ongoing"
     }
@@ -1406,8 +1546,8 @@
    "hosts": [
     "joesnewbalanceoutlet.com"
    ],
-   "status": "changed",
-   "change": "New store added Dec 14. Extra 40% off select shoes and extra 50% off clothing in bag, free shipping; standard shipping for Christmas by Dec 15 · 11 am ET",
+   "status": "going",
+   "change": "Re-read live: extra 40% off select shoes and extra 50% off clothing still applied in bag; the standard Christmas cutoff (Dec 15 · 11 am ET) has passed, 2-day by Dec 18",
    "offers": [
     {
      "t": "Extra 40% off select shoes",
@@ -1422,16 +1562,24 @@
      "et": "Dec 20 (DontPayFull)"
     },
     {
-     "t": "Extended holiday returns",
-     "d": "Purchases Nov 3–Dec 24 returnable within 60 days",
-     "end": "2026-12-24"
-    },
-    {
      "t": "Free shipping on all orders",
-     "d": "Standard by Dec 15 · 11 am ET for Christmas"
+     "d": "UPS Ground / USPS; standard by Dec 15 · 11 am ET for Christmas; UPS 2-Day by Dec 18 · 11:59 pm ET",
+     "et": "Not published"
     },
     {
-     "t": "10% off + free shipping for teachers, military, first responders, medical, government, 60+",
+     "t": "Extended holiday returns",
+     "d": "Purchases Nov 3–Dec 24 returnable within 60 days of shipment",
+     "end": "2026-12-24",
+     "et": "Dec 24, 2026"
+    },
+    {
+     "t": "Up to 60% off clearance · up to 70% off women’s shoes and clothing",
+     "d": "DontPayFull listings; no code",
+     "end": "2026-12-23",
+     "et": "Dec 23, 2026"
+    },
+    {
+     "t": "10% off + free shipping for teachers, military, first responders, medical workers, government employees and 60+",
      "d": "ID.me verification",
      "et": "Ongoing"
     }
@@ -1440,52 +1588,52 @@
     {
      "c": "LIFEBALANCE",
      "d": "20% off $50+ + free shipping",
-     "n": "Used 2 h before the check; not verified"
+     "n": "Used 7 h before the Dec 15 check; not verified"
     },
     {
      "c": "NEWYEAR",
      "d": "Extra 20% off + free shipping on $50+",
-     "n": "Not verified",
+     "n": "Used 12 h before the check; not verified; expires Jan 12",
      "end": "2027-01-12"
     },
     {
      "c": "AFCJSAVINGSTAKE20",
      "d": "20% off order",
-     "n": "Looks like a partner code",
+     "n": "Used 12 h before the check; looks like a partner code; expires Jan 12",
      "end": "2027-01-12"
     },
     {
      "c": "NYPOSTSPRING",
      "d": "20% off orders",
-     "n": "Not verified",
+     "n": "Used 2 days before the check; not verified; expires Jan 12",
      "end": "2027-01-12"
     },
     {
      "c": "SAVE10",
      "d": "$10 off",
-     "n": "Used 2 h before the check; not verified"
+     "n": "Used 5 h before the check; not verified"
     },
     {
      "c": "RC30SALE",
      "d": "Extra $10 off shoes",
-     "n": "Not verified",
+     "n": "Used 12 h before the check; not verified; expires Jan 9",
      "end": "2027-01-09"
     },
     {
      "c": "RUN10",
      "d": "$10 off",
-     "n": "Not verified"
+     "n": "Used 13 h before the check; not verified"
     },
     {
      "c": "SPRINGTIME",
      "d": "10% off $65+",
-     "n": "Not verified",
+     "n": "Used 2 days before the check; not verified; expires Jan 9",
      "end": "2027-01-09"
     },
     {
      "c": "EXTRA25",
      "d": "25% off + free delivery",
-     "n": "Added in October; low confidence"
+     "n": "Added in October; no recent use shown; low confidence"
     }
    ]
   },
@@ -1497,95 +1645,98 @@
     "guess.com",
     "shop.guess.com"
    ],
-   "status": "changed",
-   "change": "New store added Dec 15. 30% off across the site, automatic, no end date; extended returns to Jan 10",
+   "status": "going",
+   "change": "Still 30% off across the site, automatic; the page description now also mentions extra 40% off sale items (not on the banner); returns to Jan 10",
    "offers": [
     {
      "t": "30% off across the site",
-     "d": "Applied automatically, including an extra 30% off sale prices; no end date published"
+     "d": "Applied automatically, including an extra 30% off sale prices. Reconfirmed on the 22:15 check; the page description also mentions “extra 40% off sale items” (not on the banner)",
+     "et": "Not published"
     },
     {
      "t": "Extended returns",
-     "end": "2027-01-10"
+     "d": "Banner on the site",
+     "end": "2027-01-10",
+     "et": "Jan 10, 2027"
     }
    ],
    "codes": [
     {
      "c": "WINBACK20",
      "d": "20% off storewide",
-     "n": "DontPayFull verified; may target lapsed customers",
+     "n": "DontPayFull verified a week ago; CouponFollow’s most-used code; may target lapsed customers; expires Dec 29",
      "end": "2026-12-29"
     },
     {
      "c": "G20OFF",
      "d": "20% off orders",
-     "n": "Used 7 h before the check",
+     "n": "Used 7 h before the check; expires Jan 5",
      "end": "2027-01-05"
     },
     {
      "c": "GUESSLISTF",
      "d": "20% off all orders (likely GUESS List members)",
-     "n": "Used 6 h before the check",
+     "n": "Used 6 h before the check; expires Jan 13",
      "end": "2027-01-13"
     },
     {
      "c": "GET20OFFG",
      "d": "20% off $175+",
-     "n": "Used 1 day before the check",
+     "n": "Used 1 day before the check; RetailMeNot and Offers.com list 20% off $175+ (text hidden); expires Jan 14",
      "end": "2027-01-14"
     },
     {
      "c": "GUESS20",
      "d": "20% off select orders",
-     "n": "Used 1 day before the check",
+     "n": "Used 1 day before the check; expires Jan 9",
      "end": "2027-01-09"
     },
     {
      "c": "GET20OFFCA",
      "d": "20% off $200+",
-     "n": "“CA” may mean Canada",
+     "n": "Used 1 day before the check; “CA” may mean Canada; expires Jan 9",
      "end": "2027-01-09"
     },
     {
      "c": "25OFF",
      "d": "DontPayFull title says 30% off storewide",
-     "n": "Likely overlaps the automatic 30%",
+     "n": "Used 5 h before the check; likely overlaps the automatic 30%; expires Jan 9",
      "end": "2027-01-09"
     },
     {
      "c": "FESTYLE20",
      "d": "$20 off $60+",
-     "n": "Used a week before the check",
+     "n": "Used a week before the check; expires Jan 9",
      "end": "2027-01-09"
     },
     {
      "c": "FAC10OFF",
      "d": "10% off $125+",
-     "n": "Used 8 h before the check",
+     "n": "Used 8 h before the check; expires Jan 9",
      "end": "2027-01-09"
     },
     {
      "c": "WECARE10",
      "d": "10% off select items",
-     "n": "Verified 4 days before the check",
+     "n": "Verified 4 days before the check; expires Jan 2",
      "end": "2027-01-02"
     },
     {
      "c": "HAPPY5",
      "d": "5% off select items",
-     "n": "Verified 2 days before the check",
+     "n": "Verified 2 days before the check; expires Jan 14",
      "end": "2027-01-14"
     },
     {
      "c": "GUESSBACK5",
      "d": "5% off storewide",
-     "n": "Verified 5 days before the check",
+     "n": "Verified 5 days before the check; expires Jan 14",
      "end": "2027-01-14"
     },
     {
      "c": "GUESSEXCLUSIVE25",
      "d": "5% off, members",
-     "n": "RetailMeNot: expiring soon",
+     "n": "RetailMeNot: members 5% off, expires soon",
      "soon": true
     }
    ]
@@ -1597,24 +1748,25 @@
    "hosts": [
     "guessfactory.com"
    ],
-   "status": "changed",
-   "change": "New store added Dec 15. guessfactory.com now redirects to Guess’s sale section, so online offers match Guess US",
+   "status": "going",
+   "change": "No change: guessfactory.com redirects to guess.com sale; same 30% off as Guess US",
    "offers": [
     {
-     "t": "30% off across the site (now at guess.com)",
-     "d": "guessfactory.com redirects to the guess.com sale section; automatic"
+     "t": "30% off across the site (online, now at guess.com)",
+     "d": "guessfactory.com redirects to guess.com sale; applied automatically",
+     "et": "Not published"
     }
    ],
    "codes": [
     {
      "c": "GF20US",
      "d": "20% off $200+",
-     "n": "Former Factory code; no recent use shown"
+     "n": "Former Factory code; no recent use shown; try at guess.com"
     },
     {
      "c": "FAC10OFF",
      "d": "10% off $125+",
-     "n": "Used 8 h before the check at guess.com",
+     "n": "Used 8 h before the check at guess.com; expires Jan 9",
      "end": "2027-01-09"
     }
    ]
@@ -1626,27 +1778,23 @@
    "hosts": [
     "nike.com"
    ],
-   "status": "changed",
-   "change": "New store added Dec 15. FINISH: extra 25% off select styles to Dec 26 · 9 pm PT; extra 40% off select Jordan styles",
+   "status": "going",
+   "change": "No change: FINISH extra 25% off select styles to Dec 26 · 9 pm PT (Honey: worked 23 min before its copy); extra 40% off select Jordan",
    "offers": [
     {
      "t": "Finish Strong: extra 25% off select styles",
-     "d": "Nike.com and Nike App; excludes Nike By You, gift cards, select launches",
+     "d": "Nike.com and Nike App, US; first $5,000; excludes Nike By You, gift cards, select launches",
      "end": "2026-12-26",
      "et": "Dec 26 · 9 pm PT",
      "code": "FINISH"
     },
     {
      "t": "Extra 40% off select Jordan styles",
-     "d": "No code shown"
+     "d": "About 9 products; no code shown",
+     "et": "Not published"
     },
     {
-     "t": "Gift deadline: order by Dec 19 · 9 am PT for Christmas",
-     "end": "2026-12-19",
-     "et": "Dec 19 · 9 am PT"
-    },
-    {
-     "t": "10% off for students, military, teachers, first responders, medical workers",
+     "t": "10% off for students, military, teachers, first responders and medical workers",
      "d": "Verification required",
      "et": "Ongoing"
     }
@@ -1655,26 +1803,24 @@
     {
      "c": "FINISH",
      "d": "Extra 25% off select styles",
-     "n": "Official; Honey: 964 uses",
-     "end": "2026-12-26",
-     "et": "Dec 26 · 9 pm PT"
+     "n": "Official; Honey (Dec 15, 17:33 UTC copy): worked 23 min before its copy, 894–964 uses across copies; ends Dec 26 · 9 pm PT"
     },
     {
      "c": "GEARUP",
      "d": "20% off",
-     "n": "Not confirmed by Nike",
+     "n": "Not confirmed by Nike; used 12 h before the check; expires Dec 29",
      "end": "2026-12-29"
     },
     {
      "c": "FLASH",
      "d": "30% off",
-     "n": "Not confirmed by Nike; won’t stack with FINISH",
+     "n": "Not confirmed by Nike; used 6 h before the check; one per person; won’t stack with FINISH; expires Jan 13",
      "end": "2027-01-13"
     },
     {
      "c": "BTS23",
      "d": "15% off",
-     "n": "Looks like an old back-to-school code; low confidence"
+     "n": "Added Dec 14; name suggests an old back-to-school code; low confidence"
     }
    ]
   },
@@ -1686,28 +1832,34 @@
     "puma.com"
    ],
    "status": "changed",
-   "change": "New store added Dec 15. No sitewide code or dated sale; free shipping over $75 ($50 for PUMA RED members)",
+   "change": "Puma’s promo terms show a 50% off select styles sale that ran Dec 10 to Dec 15 · 3 am ET (now ended); the homepage still shows a “Last-minute gifts” 50% off sale banner. Free shipping over $75 ($50 members)",
    "offers": [
     {
      "t": "Sale section",
-     "d": "New to Sale, Winter Essentials, Tee Deals, Final Sale"
+     "d": "New to Sale, Winter Essentials, Tee Deals, Final Sale; e.g. sneakers from $29.99",
+     "et": "Not published"
     },
     {
      "t": "Free standard shipping over $75",
-     "d": "$50 for PUMA RED members (free)",
-     "et": "Ongoing"
+     "d": "$50 for PUMA RED members (free); a search result says through Dec 31 (not confirmed)",
+     "et": "Not published"
+    },
+    {
+     "t": "Holiday Advent countdown and gift guides",
+     "d": "No discount stated",
+     "et": "Not published"
     },
     {
      "t": "Student discount via StudentBeans",
-     "d": "Reportedly 25% off (not confirmed)",
+     "d": "A third-party site says 25% off until Jan 14 (not confirmed)",
      "et": "Ongoing"
     }
    ],
    "codes": [
     {
      "c": "EXTRA",
-     "d": "Extra 20% off sale (30% for PUMA RED)",
-     "n": "Seen only on Puma’s Canada page; probably not valid in the US"
+     "d": "Extra 20% off sale (30% for PUMA RED members)",
+     "n": "Seen only on Puma’s Canada page, undated; probably not valid in the US; test in cart"
     }
    ]
   },
@@ -1718,12 +1870,13 @@
    "hosts": [
     "converse.com"
    ],
-   "status": "changed",
-   "change": "New store added Dec 15. Sale up to 75% off, no code; holiday promo teased but not live",
+   "status": "going",
+   "change": "No change: sale up to 75% off, no code; no holiday promo live. Coupert: DEAL50 and NYLIVE25 still listed",
    "offers": [
     {
      "t": "Sale: up to 75% off",
-     "d": "About 600 styles; no code"
+     "d": "About 600 styles",
+     "et": "Not published"
     },
     {
      "t": "Free shipping for members",
@@ -1731,8 +1884,8 @@
      "et": "Ongoing"
     },
     {
-     "t": "15% off for students, military, healthcare workers, teachers, first responders",
-     "d": "SheerID verification",
+     "t": "15% off for students, military, healthcare workers, teachers and first responders",
+     "d": "SheerID; excludes gift cards, launches, limited editions, NBA",
      "et": "Ongoing"
     }
    ],
@@ -1740,13 +1893,13 @@
     {
      "c": "DEAL50",
      "d": "50% off select sale styles",
-     "n": "Coupert; not confirmed by Converse",
+     "n": "Used a day before the check; another site says it expires Dec 15; not confirmed by Converse",
      "end": "2026-12-15"
     },
     {
      "c": "NYLIVE25",
      "d": "25% off (stackable per Coupert)",
-     "n": "Coupert; not confirmed by Converse"
+     "n": "Used 6 h before the check; not confirmed by Converse"
     }
    ]
   },
@@ -1758,28 +1911,32 @@
     "jcrew.com"
    ],
    "status": "changed",
-   "change": "New store added Dec 15. Up to 40% off select styles incl. cashmere ends Dec 16 · 11:59 pm ET; 50% off almost all pajamas",
+   "change": "New on the homepage: extra 60% off sale styles (no end date) and up to 40% off everyday styles. Up to 40% off select styles incl. cashmere ends tomorrow , Dec 16 · 11:59 pm ET",
    "offers": [
     {
      "t": "Up to 40% off select styles, including cashmere",
-     "d": "Prices as marked; online only; can’t be combined",
+     "d": "Prices as marked; online only; not at J.Crew Factory; can’t be combined",
      "end": "2026-12-16",
      "et": "Dec 16 · 11:59 pm ET"
     },
     {
-     "t": "50% off almost all pajamas"
+     "t": "Extra 60% off sale styles",
+     "d": "New on the homepage (22:15 check): women’s sale and girls’ swim sale; also up to 40% off everyday styles (women’s)",
+     "et": "Not published"
     },
     {
-     "t": "Order by Dec 20 · 11:59 pm ET for delivery by Dec 24",
-     "end": "2026-12-20",
-     "et": "Dec 20 · 11:59 pm ET"
+     "t": "50% off almost all pajamas",
+     "et": "Not published"
     },
     {
-     "t": "Donate a coat in store, get $25 off $125+"
+     "t": "Donate a coat, get $25 off $125+",
+     "d": "In J.Crew stores; for One Warm Coat",
+     "et": "Not published"
     },
     {
      "t": "Kids’ trade-in: get 20% off",
-     "d": "Through J.Crew’s resale program"
+     "d": "Through J.Crew’s resale program",
+     "et": "Not published"
     }
    ],
    "codes": []
@@ -1791,43 +1948,44 @@
    "hosts": [
     "factory.jcrew.com"
    ],
-   "status": "changed",
-   "change": "New store added Dec 15. 50% off everything and FROSTY70 end Dec 15 · 11:59 pm ET; cardmember 20MORE to Dec 20",
+   "status": "going",
+   "change": "No change: homepage says “Last day! Ends tonight!” — FROSTY70 and 50% off everything end today, Dec 15 · 11:59 pm ET ; 20MORE to Dec 20",
    "offers": [
     {
      "t": "50% off everything",
-     "d": "Prices as marked; in stores and online",
+     "d": "Prices as marked; in stores and online; not on J.Crew styles or gift cards",
      "end": "2026-12-15",
-     "et": "Dec 15 · 11:59 pm ET"
+     "et": "Dec 15 · 11:59 pm ET (today)"
     },
     {
      "t": "Extra 70% off clearance",
-     "d": "Final sale; excludes gift cards",
+     "d": "In stores and online; final sale; excludes gift cards",
      "end": "2026-12-15",
-     "et": "Dec 15 · 11:59 pm ET",
+     "et": "Dec 15 · 11:59 pm ET (today)",
      "code": "FROSTY70"
     },
     {
      "t": "The Real Deal from $9.95",
-     "d": "Prices as marked",
+     "d": "Prices as marked, e.g. $34.95 sweaters, $49.95 men’s quarter-zips",
      "end": "2026-12-15",
-     "et": "Dec 15 · 11:59 pm ET"
+     "et": "Dec 15 · 11:59 pm ET (today)"
     },
     {
      "t": "Extra 20% off one item",
-     "d": "Existing J.Crew credit cardmembers; card must be the only payment",
+     "d": "Existing J.Crew credit cardmembers; card must be the only payment; highest-priced item",
      "end": "2026-12-20",
      "et": "Dec 20 · 11:59 pm ET",
      "code": "20MORE"
     },
     {
      "t": "Extra 20% off for publishing 3+ reviews",
-     "d": "J.Crew Passport members (free); choose at checkout",
+     "d": "J.Crew Passport members (free); choose it at checkout",
      "end": "2026-12-31",
      "et": "Dec 31 · 11:59 pm ET"
     },
     {
      "t": "Free shipping on $99+",
+     "d": "Applied automatically; online only",
      "et": "Ongoing"
     }
    ],
@@ -1835,16 +1993,12 @@
     {
      "c": "FROSTY70",
      "d": "Extra 70% off clearance",
-     "n": "Official",
-     "end": "2026-12-15",
-     "et": "Dec 15 · 11:59 pm ET"
+     "n": "Official; CouponFollow: verified working 9 h before the check; ends today, Dec 15 · 11:59 pm ET"
     },
     {
      "c": "20MORE",
      "d": "Extra 20% off one item, J.Crew credit cardmembers",
-     "n": "Official; card only",
-     "end": "2026-12-20",
-     "et": "Dec 20 · 11:59 pm ET"
+     "n": "Official; ends Dec 20 · 11:59 pm ET; card only"
     }
    ]
   }
