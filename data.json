@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-18",
- "asOfText": "Dec 18, 2026, 12:10 Kaunas time",
+ "asOfText": "Dec 18, 2026, 14:10 Kaunas time",
  "page": "https://claude.ai/artifact/PbF56D2cJgdKjwZThUSVxA",
  "stores": [
   {
@@ -11,8 +11,8 @@
     "oldnavy.gap.com",
     "oldnavy.com"
    ],
-   "status": "changed",
-   "change": "Rakuten now also lists 50% off all activewear; DontPayFull member code MPVR8R9CZ13N ($20 off $50+, to Jan 5) added; site, Honey and Coupert unchanged. Ending today: Performance Fleece, dresses, bras, extra 20% (Marie Claire), LUXE, BONUS; ending tomorrow: clearance, activewear/jeans/gifts, women’s and men’s deals",
+   "status": "going",
+   "change": "No change: homepage (10:58 UTC copy) still shows last-minute gifts up to 75% off, gifts from $2; Honey deals and codes unchanged (its 15FORYOU stays out as a first-order code). Ending today: Performance Fleece, dresses, bras, extra 20% (Marie Claire), LUXE, BONUS; ending tomorrow: clearance, activewear/jeans/gifts, women’s and men’s deals",
    "offers": [
     {
      "t": "50–60% off almost everything (“Let It Sale”)",
@@ -242,8 +242,8 @@
     "usa.tommy.com",
     "tommy.com"
    ],
-   "status": "changed",
-   "change": "Site unchanged (50% off almost everything to Dec 25). Added two DontPayFull Club-style codes: HCW-MQ5U-H4II-PV4S-39BZ (15%, to Dec 23) and HCW-4GBX-T7UY-G9NS-4TOA (20%). HLLWN2026E ends today; student/military 15% ends tomorrow",
+   "status": "going",
+   "change": "No change: live site still 50% off almost everything to Dec 25, 11:59 pm PT; Coupert unchanged. HLLWN2026E ends today; student/military 15% ends tomorrow",
    "offers": [
     {
      "t": "50% off almost everything",
@@ -393,7 +393,7 @@
     "adidas.com"
    ],
    "status": "going",
-   "change": "No change: up to 50% off (no code) and $100 gift card for $75 on the homepage; DontPayFull and Marie Claire unchanged (HOLIDAY 30% to Dec 23); Coupert served an old copy, Dec 18 listings carried. Japan shoes 60%, student 30% and military 30% end Dec 19 .",
+   "change": "No change (12:10 data carried). Japan shoes 60%, student 30% and military 30% end Dec 19 .",
    "offers": [
     {
      "t": "End of Year Holiday Sale, up to 50% off",
@@ -587,7 +587,7 @@
     "victoriassecret.com"
    ],
    "status": "going",
-   "change": "No change: 40% off most categories and 50% off gift sets (undated); Coupert and DontPayFull codes unchanged. VSBABESONTREND ends today; student code ends Dec 19 ; VSICON100, VSDUO150, PINKGIFT150, COZY125, MEMBER25 to Dec 20.",
+   "change": "No change (12:10 data carried). VSBABESONTREND ends today; student code ends Dec 19 ; VSICON100, VSDUO150, PINKGIFT150, COZY125, MEMBER25 to Dec 20.",
    "offers": [
     {
      "t": "40% off gifting, bras, panties, sleep, lingerie, clothing, swim, activewear, accessories and all beauty",
@@ -800,8 +800,8 @@
    "hosts": [
     "macys.com"
    ],
-   "status": "changed",
-   "change": "DontPayFull loaded (Dec 18): codes GOTIME (15%), AESOP15, EARLY, ZCL62F8GYMB5 added, FRIEND now listed to Dec 28, sale & clearance up to 75% to Dec 22 added; GLAM10 removed (expired Dec 15). “Today!” winter tiles still up (Dec 18 copy); Great Gift Sale to Dec 20. “Today!” deals end today; GREATSKIN, Clinique gift and last-minute gifts end Dec 19 .",
+   "status": "going",
+   "change": "No change: homepage (07:53 UTC copy) still shows the “Today!” winter deals; Great Gift Sale to Dec 20. “Today!” deals end today; GREATSKIN, Clinique gift and last-minute gifts end Dec 19 .",
    "offers": [
     {
      "t": "Great Gift Sale: 30–60% off select styles",
@@ -978,7 +978,7 @@
     "nordstromrack.com"
    ],
    "status": "going",
-   "change": "No change: Clear the Rack extra 25% off clearance (up to 75% total), no end date; cold-weather accessories extra 20% and flash events to Dec 21; Christmas cutoff (11 am local) and cardmember extra 5% end Dec 19 .",
+   "change": "No change (12:10 data carried): Clear the Rack extra 25% off clearance, no end date; flash events to Dec 21; Christmas cutoff (11 am local) and cardmember extra 5% end Dec 19 .",
    "offers": [
     {
      "t": "Clear the Rack: extra 25% off clearance",
@@ -1159,7 +1159,7 @@
     "uspoloassn.com"
    ],
    "status": "going",
-   "change": "No change: GIFT20/25/30 still on homepage (“limited time”); clearance up to 75% ends today (DontPayFull), 16DEAL expires today, polos 75% end Dec 19 .",
+   "change": "No change: GIFT20/25/30 still on the homepage (“limited time”); clearance up to 75% ends today (DontPayFull), 16DEAL expires today, polos 75% end Dec 19 .",
    "offers": [
     {
      "t": "Extra 20% off orders $125+",
@@ -1330,7 +1330,7 @@
     "dkny.com"
    ],
    "status": "going",
-   "change": "No change: Holiday Sale 30–60% (~Dec 29 per Capital One); order by today (Dec 18) for Dec 24 delivery; TAKE50 (50% off $99+) ends within 24 hours (Coupert); coats up to 70% end tomorrow (Dec 19) .",
+   "change": "No change: Holiday Sale 30–60% on the homepage; Coupert unchanged; order by today (Dec 18) for Dec 24 delivery; TAKE50 ends within 24 hours (Coupert); coats up to 70% end tomorrow (Dec 19) .",
    "offers": [
     {
      "t": "Holiday Sale: 30–60% off",
@@ -1457,7 +1457,7 @@
     "karllagerfeldparis.com"
    ],
    "status": "going",
-   "change": "No change: US Flash Sale up to 50% + extra 15% (no end date); Paris Holiday Sale 30–60%, order by today (Dec 18) for Dec 24 ; KARL30 and BFCM50 (to Dec 24) still listed; Coupert still fails.",
+   "change": "No change (12:10 data carried): US Flash Sale up to 50% + extra 15%; Paris Holiday Sale 30–60%, order by today (Dec 18) for Dec 24 ; BFCM50 to Dec 24.",
    "offers": [
     {
      "t": "Flash Sale: up to 50% off + extra 15% off",
@@ -1533,7 +1533,7 @@
     "columbia.com"
    ],
    "status": "going",
-   "change": "No change: $50 off $200 ends today (Dec 18) (Rakuten, 2%); up to 50% off, women’s up to 55%, up to 40% off new arrivals and THIRSTY15 end tomorrow (Dec 19) per DontPayFull; EXTRA20 still on the sale page; Coupert still fails.",
+   "change": "No change: Rakuten still marks $50 off $200 “ends today” (Dec 18) ; up to 50% off, women’s up to 55%, up to 40% off new arrivals and THIRSTY15 end tomorrow (Dec 19) per DontPayFull.",
    "offers": [
     {
      "t": "$50 off $200",
@@ -1627,7 +1627,7 @@
     "michaelkors.com"
    ],
    "status": "going",
-   "change": "No change: official extra 40% off sale (to Jan 4) and outlet extra 20% (to Dec 26); GETREADY, KORSVIP, DOUBLEDAY and free gift wrap to Dec 20; crossbodies up to 75% end tomorrow (Dec 19) .",
+   "change": "No change (12:10 data carried): extra 40% off sale (to Jan 4) and outlet extra 20% (to Dec 26); crossbodies up to 75% end tomorrow (Dec 19) .",
    "offers": [
     {
      "t": "The Big Winter Sale: extra 40% off sale styles",
@@ -1765,8 +1765,8 @@
    "hosts": [
     "gapfactory.com"
    ],
-   "status": "changed",
-   "change": "Rakuten now labels 60% + extra 10%, extra 65% clearance and the extra 15%/10% codes “ends today”: sale and clearance may end tonight (Dec 18), DontPayFull still says tomorrow (Dec 19) ; GGRBONUS expires today ; codes otherwise unchanged.",
+   "status": "going",
+   "change": "No change on the site (60% + extra 10%, extra 65% clearance, no end date). Rakuten’s page came back empty, so its “ends today” labels are carried; DontPayFull still says Dec 19. Sale and clearance may end tonight (Dec 18); GGRBONUS expires today .",
    "offers": [
     {
      "t": "Winter Surprise Sale: 60% off everything + extra 10% off",
@@ -1980,7 +1980,7 @@
     "calvinklein.us"
    ],
    "status": "going",
-   "change": "No change: 60% off the Logo Shop and up to 50% off + extra 20% off $100+ end tonight (Dec 18, 11:59 pm PT) , no code; 50% off select underwear ends tomorrow (Rakuten, Capital One); no codes found.",
+   "change": "No change (live site): 60% off the Logo Shop and extra 20% off $100+ end tonight (Dec 18, 11:59 pm PT) , no code; 50% off select underwear ends tomorrow (Rakuten).",
    "offers": [
     {
      "t": "60% off the Logo Shop",
@@ -2041,8 +2041,8 @@
     "shop.simon.com",
     "shopsimon.com"
    ],
-   "status": "changed",
-   "change": "Coupons.com’s fresh Dec 18 copy relists extra 40% off MCM (MCM40, ~Dec 25); Valentino 30% (LUXE30) ~Dec 21–22, BEBE25 ~Dec 20 ; no sitewide code.",
+   "status": "going",
+   "change": "No change (12:10 data carried): no sitewide code; MCM40 ~Dec 25, LUXE30 ~Dec 21–22, BEBE25 ~Dec 20 .",
    "offers": [
     {
      "t": "Sale, Today’s Deals, Clearance and Final Sale sections",
@@ -2162,7 +2162,7 @@
     "timberland.com"
    ],
    "status": "going",
-   "change": "No change: 30% off sitewide taken in cart, no code; classic footwear, logo apparel, bags and kids’ footwear deals end tomorrow (Dec 19) ; DontPayFull codes unchanged.",
+   "change": "No change (12:10 data carried): 30% off sitewide in cart, no code; classic footwear, logo apparel, bags and kids’ footwear deals end tomorrow (Dec 19) .",
    "offers": [
     {
      "t": "30% off sitewide, taken in cart",
@@ -2246,7 +2246,7 @@
     "joesnewbalanceoutlet.com"
    ],
    "status": "going",
-   "change": "No change: extra 40% off shoes and 50% off clothing in bag to Dec 20; DontPayFull codes unchanged. UPS 2-Day for Dec 24 must be ordered today (Dec 18, 11:59 pm ET) .",
+   "change": "No change (12:10 data carried): extra 40% off shoes and 50% off clothing in bag to Dec 20. UPS 2-Day for Dec 24 must be ordered today (Dec 18, 11:59 pm ET) .",
    "offers": [
     {
      "t": "Extra 40% off select shoes",
@@ -2357,7 +2357,7 @@
     "shop.guess.com"
    ],
    "status": "going",
-   "change": "No change: automatic 30% off sitewide and returns to Jan 10 reconfirmed; DontPayFull same Dec 17 copy; GUESSELITE10 (10%) expires tomorrow, Dec 19 ; WINBACK20 to Dec 29.",
+   "change": "No change (12:10 data carried): automatic 30% off sitewide, returns to Jan 10; GUESSELITE10 (10%) expires tomorrow, Dec 19 ; WINBACK20 to Dec 29.",
    "offers": [
     {
      "t": "30% off across the site",
@@ -2498,7 +2498,7 @@
     "guessfactory.com"
    ],
    "status": "going",
-   "change": "No change: follows guess.com (automatic 30% off, returns to Jan 10); GF20US and FAC10OFF still listed on DontPayFull to Jan 9.",
+   "change": "No change: follows guess.com (automatic 30% off, returns to Jan 10); GF20US and FAC10OFF to Jan 9.",
    "offers": [
     {
      "t": "30% off across the site (online, now at guess.com)",
@@ -2544,8 +2544,8 @@
    "hosts": [
     "nike.com"
    ],
-   "status": "changed",
-   "change": "Nike unchanged (FINISH extra 25% to Dec 26, 9 pm PT). DontPayFull’s new Dec 18 copy dates FINISH Dec 25 and BFRIDAY Jan 16, adds 45% off select men’s shoes (Dec 25) and $75 off latest men’s styles (Dec 22), drops women’s clothing 40%. Christmas order deadline tomorrow, Dec 19, 9 am PT (carried).",
+   "status": "going",
+   "change": "No change: Nike’s promo terms still show FINISH extra 25% to Dec 26, 9 pm PT. Christmas order deadline tomorrow, Dec 19, 9 am PT (carried).",
    "offers": [
     {
      "t": "Finish Strong: extra 25% off select styles",
@@ -2605,8 +2605,8 @@
    "hosts": [
     "puma.com"
    ],
-   "status": "changed",
-   "change": "Puma’s site unchanged (sale section, free shipping over $75, no code). New: Rakuten shows an “Extra 30% off orders” coupon (code hidden, no date; DontPayFull marks EXTRA30 expired Dec 15). DontPayFull codes (DEAL40, HURRY, FOREVER30 etc., unconfirmed) unchanged; nothing ends by Dec 19.",
+   "status": "going",
+   "change": "No change (12:10 data carried): sale section, free shipping over $75, no code; nothing ends by Dec 19.",
    "offers": [
     {
      "t": "Sale section",
@@ -2717,8 +2717,8 @@
    "hosts": [
     "converse.com"
    ],
-   "status": "changed",
-   "change": "Sale count now 748 (was 737); DontPayFull’s new Dec 18 copy drops AUGUST40 (removed); free expedited shipping on $100+ continues; DEAL50 ends tomorrow, Dec 19, per DontPayFull .",
+   "status": "going",
+   "change": "No change: still 748 sale styles up to 75% off and free expedited shipping on $100+; DEAL50 ends tomorrow, Dec 19, per DontPayFull .",
    "offers": [
     {
      "t": "Sale: up to 75% off",
@@ -2810,7 +2810,7 @@
     "jcrew.com"
    ],
    "status": "going",
-   "change": "No material change: official offers carried (site not readable live); DontPayFull still dates up to 40% off everyday styles to tomorrow, Dec 19 ; Capital One Shopping no longer lists CARDLOVE.",
+   "change": "No change: J.Crew’s site still returns only an October copy, so official offers are carried; up to 40% off everyday styles ends tomorrow, Dec 19 (DontPayFull).",
    "offers": [
     {
      "t": "Up to 40% off winter favorites and select cashmere · up to 50% off winter accessories",
@@ -2868,7 +2868,7 @@
     "factory.jcrew.com"
    ],
    "status": "going",
-   "change": "No change: free shipping on all orders still today only (Dec 18) ; NEW4YOU extra 20% off $125+; 20MORE (cardmembers) to Dec 20; coupon sites unchanged.",
+   "change": "No change: free shipping on all orders today only (Dec 18) ; NEW4YOU extra 20% off $125+; 20MORE (cardmembers) to Dec 20.",
    "offers": [
     {
      "t": "Free shipping on all orders, today only",
