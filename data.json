@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-19",
- "asOfText": "Dec 19, 2026, 14:10 Kaunas time",
+ "asOf": "2026-12-20",
+ "asOfText": "Dec 20, 2026, 08:10 Kaunas time",
  "page": "https://claude.ai/artifact/PbF56D2cJgdKjwZThUSVxA",
  "stores": [
   {
@@ -12,27 +12,27 @@
     "oldnavy.com"
    ],
    "status": "changed",
-   "change": "Rakuten moved its “ends tomorrow” label from up to 75% off storewide (now dated Dec 25 per Honey) to 50% off activewear; other sources unchanged. Activewear 50%, extra 20% off $100+, 50% off everything (Marie Claire) and LUXE end Dec 20",
+   "change": "Marie Claire\u2019s Dec 20 copy moves activewear from $9, jeans from $19 and gifts from $5 to Dec 21 and clearance to Dec 22; Coupert moved LUXE to Dec 22, dated BONUS Dec 20 and dropped TEN; Capital One Shopping now also lists SALEDAY15. 50% off activewear, extra 20% off $100+, 50% off everything and BONUS end today; $9 activewear, $19 jeans and $5 gifts end Dec 21",
    "offers": [
     {
-     "t": "50–60% off almost everything (“Let It Sale”)",
-     "d": "Sitewide markdown, no code. No longer on the homepage hero; Today’s Deals (10:12 UTC copy) shows “Hurry! 50–60% off ends soon”; Marie Claire (Dec 19): “3 days left”; DontPayFull dates the Let It Sale to Jan 4, 2027",
+     "t": "50\u201360% off almost everything (\u201cLet It Sale\u201d)",
+     "d": "Sitewide markdown, no code. No longer on the homepage hero; Today\u2019s Deals (10:12 UTC copy) shows \u201cHurry! 50\u201360% off ends soon\u201d; Marie Claire (Dec 19): \u201c3 days left\u201d; DontPayFull dates the Let It Sale to Jan 4, 2027",
      "end": "2026-12-22",
      "et": "Dec 22, 2026 per Marie Claire; Jan 4, 2027 per DontPayFull"
     },
     {
-     "t": "Last-minute gifts up to 75% off · gifts from $2",
-     "d": "Homepage hero (Dec 19, 08:48 UTC copy); no code, no end date on the site; Honey dates the same deals Dec 16–25; Rakuten no longer labels “up to 75% off storewide + gifts from $2” “ends tomorrow” (14:10 check)",
+     "t": "Last-minute gifts up to 75% off \u00b7 gifts from $2",
+     "d": "Homepage hero (Dec 20, 04:17 UTC copy); no code, no end date on the site; Honey dates the same deals Dec 16\u201325; Rakuten shows it undated",
      "end": "2026-12-25",
      "et": "Dec 25, 2026 (Honey)"
     },
     {
-     "t": "$15 Wow Jeans (adults) · $9 Wow Jeans (kids)",
-     "d": "Select styles, while supplies last; still on Today’s Deals, which now also shows 50–70% off all outerwear and jeans from $26",
+     "t": "$15 Wow Jeans (adults) \u00b7 $9 Wow Jeans (kids)",
+     "d": "Select styles, while supplies last; still on Today\u2019s Deals, which now also shows 50\u201370% off all outerwear and jeans from $26",
      "et": "Not published"
     },
     {
-     "t": "50–70% off toddler outerwear · deals from $6 · women’s jeans from $26 · gifts from $5 · $20-and-under steals · Disney from $3 · new arrivals from $15",
+     "t": "50\u201370% off toddler outerwear \u00b7 deals from $6 \u00b7 women\u2019s jeans from $26 \u00b7 gifts from $5 \u00b7 $20-and-under steals \u00b7 Disney from $3 \u00b7 new arrivals from $15",
      "d": "Select styles, while supplies last",
      "et": "Not published"
     },
@@ -43,60 +43,60 @@
     },
     {
      "t": "Free shipping on $50+",
-     "d": "Rewards members (free to join); Today’s Deals says order today to get it by Dec 24; Coupert now dates its listing Dec 21",
+     "d": "Rewards members (free to join); Today\u2019s Deals says order today to get it by Dec 24; Coupert lists it undated",
      "et": "Ongoing"
     },
     {
      "t": "50% off all activewear for the family",
-     "d": "In the homepage Deals menu (no date); Honey deal listing valid 12/18–12/20; Rakuten now labels it “ends tomorrow”; Marie Claire’s Dec 19 copy dates it to Dec 25; no code",
+     "d": "In the homepage Deals menu (no date); Honey deal listing valid 12/18\u201312/20; Rakuten labels it \u201cends tomorrow\u201d (Dec 20); Marie Claire\u2019s Dec 20 copy: \u201conly 5 days left\u201d (Dec 25); no code",
      "end": "2026-12-20",
      "et": "Dec 20, 2026 (Honey, Rakuten); Dec 25 (Marie Claire)"
     },
     {
-     "t": "Clearance 50–85% off",
-     "d": "Marie Claire (Dec 19 copy): 50% or more off clearance; its card says “1 day left” but its table now dates it Dec 21; Coupert: up to 70% off clearance, “expires soon”; DontPayFull (Dec 19): clearance up to 85% off to Dec 22, baby clearance up to 90% to Dec 23, bras & underwear up to 70% to Dec 26",
+     "t": "Clearance 50\u201385% off",
+     "d": "Marie Claire (Dec 20 copy): 50% or more off clearance, \u201c1 day left\u201d, table dates it Dec 22; Coupert: up to 70% off clearance, \u201cexpires soon\u201d; DontPayFull (Dec 19): clearance up to 85% off to Dec 22, baby clearance up to 90% to Dec 23, bras & underwear up to 70% to Dec 26",
+     "end": "2026-12-22",
+     "et": "Dec 22, 2026 (Marie Claire, DontPayFull)"
+    },
+    {
+     "t": "Activewear from $9 \u00b7 jeans from $19 \u00b7 gifts from $5",
+     "d": "Marie Claire listings: \u201c1 day left\u201d again on its Dec 20 copy; no code",
      "end": "2026-12-21",
-     "et": "Dec 21, 2026 (Marie Claire); Dec 22 (DontPayFull)"
+     "et": "Dec 21, 2026 (Marie Claire)"
     },
     {
-     "t": "Activewear from $9 · jeans from $19 · gifts from $5",
-     "d": "Marie Claire listings (Dec 19 copy), “1 day left”; no code",
-     "end": "2026-12-20",
-     "et": "Dec 20, 2026 (Marie Claire)"
-    },
-    {
-     "t": "Performance Fleece $14 (adults) · $9 (kids)",
-     "d": "Marie Claire’s Dec 19 copy: “only 5 days left”; Honey (Dec 18 copy) still dated it Dec 17–18; not shown as a deal on Old Navy’s pages",
+     "t": "Performance Fleece $14 (adults) \u00b7 $9 (kids)",
+     "d": "Marie Claire\u2019s Dec 20 copy: \u201conly 4 days left\u201d; Honey (Dec 18 copy) still dated it Dec 17\u201318; not shown as a deal on Old Navy\u2019s pages",
      "end": "2026-12-24",
      "et": "Dec 24, 2026 (Marie Claire)"
     },
     {
-     "t": "Category deals: dresses & jumpsuits up to 75% · women’s up to 60% · men’s up to 66% · women’s sweaters up to 85%",
-     "d": "DontPayFull listings (Dec 19 copy): sweaters end Dec 24, dresses Dec 26, women’s and men’s Dec 27; no code",
+     "t": "Category deals: dresses & jumpsuits up to 75% \u00b7 women\u2019s up to 60% \u00b7 men\u2019s up to 66% \u00b7 women\u2019s sweaters up to 85%",
+     "d": "DontPayFull listings (Dec 19 copy): sweaters end Dec 24, dresses Dec 26, women\u2019s and men\u2019s Dec 27; no code",
      "end": "2026-12-24",
-     "et": "Dec 24–27, 2026 (DontPayFull)"
+     "et": "Dec 24\u201327, 2026 (DontPayFull)"
     },
     {
      "t": "Extra 20% off when you spend $100+",
-     "d": "Honey deal listing (“online exclusive”), valid 12/15–12/20; Rakuten now labels it “ends tomorrow”; no code shown; not seen on Old Navy’s site (Coupert’s EXTRA code for the same discount is card-only)",
+     "d": "Honey deal listing (\u201conline exclusive\u201d), valid 12/15\u201312/20; Rakuten labels it \u201cends tomorrow\u201d (Dec 20); no code shown; not seen on Old Navy\u2019s site (Coupert\u2019s EXTRA code for the same discount is card-only)",
      "end": "2026-12-20",
      "et": "Dec 20, 2026 (Honey, Rakuten)"
     },
     {
      "t": "Extra 20% off purchases",
-     "d": "Marie Claire listing, re-dated on its Dec 19 copy (“only 5 days left”; was “expires today”); code text hidden; not seen on Old Navy’s site",
+     "d": "Marie Claire listing (Dec 20 copy: \u201conly 4 days left\u201d); code text hidden; not seen on Old Navy\u2019s site",
      "end": "2026-12-24",
      "et": "Dec 24, 2026 (Marie Claire)"
     },
     {
      "t": "Extra 10% off sitewide",
-     "d": "New Marie Claire code listing (Dec 19 copy), “Ends Dec 25, 2026”; code text hidden; not seen on Old Navy’s site",
+     "d": "Marie Claire code listing (Dec 20 copy), \u201conly 5 days left\u201d, table 12/25/2026; code text hidden; not seen on Old Navy\u2019s site",
      "end": "2026-12-25",
      "et": "Dec 25, 2026 (Marie Claire)"
     },
     {
      "t": "50% off everything",
-     "d": "Marie Claire listing (Dec 19 copy), “1 day left”; shown without a code",
+     "d": "Marie Claire listing: \u201cexpires today\u201d on its Dec 20 copy; shown without a code",
      "end": "2026-12-20",
      "et": "Dec 20, 2026 (Marie Claire)"
     },
@@ -131,7 +131,7 @@
    "codes": [
     {
      "c": "TREAT",
-     "d": "Capital One Shopping: extra 40% off women’s deals; DontPayFull: 20% off $125+",
+     "d": "Capital One Shopping: extra 40% off women\u2019s deals; DontPayFull: 20% off $125+",
      "n": "Coupert verified (auto-tested), used 8 h before its copy; Honey verified, 93 uses, worked 2 h before its Dec 19 copy; DontPayFull (Dec 19): community-verified 2 days before, used Dec 17, valid through Jan 9, 2027",
      "end": "2027-01-09"
     },
@@ -148,35 +148,30 @@
     {
      "c": "SALEDAY15",
      "d": "Discount not stated (last saved $110.57)",
-     "n": "New on Honey: verified, 8 uses, worked 2 h before its Dec 19 copy; DontPayFull marks the Gap Factory SALEDAY15 promo ended Dec 10, so test in cart"
+     "n": "Honey: verified, 8 uses, worked 2 h before its Dec 19 copy; now also on Capital One Shopping (no details); DontPayFull marks the Gap Factory SALEDAY15 promo ended Dec 10, so test in cart"
     },
     {
      "c": "LUXE",
      "d": "Free shipping with Old Navy card",
-     "n": "Coupert re-dated it: now expires Dec 20; DontPayFull: used 1 week before, no expiry; card only",
-     "end": "2026-12-20"
+     "n": "Coupert re-dated it again: now expires Dec 22; DontPayFull: used 1 week before, no expiry; card only",
+     "end": "2026-12-22"
     },
     {
      "c": "EXTRA",
      "d": "Coupert: 10% off sitewide (credit card only); Capital One Shopping: extra 40% off clearance",
-     "n": "Coupert Top Pick, verified, used 1 day before; Honey verified, 3 uses, worked 7 h before; now also on Capital One Shopping (no details); Gap/Encore card only; DontPayFull: 30% off store brand, to Dec 31; Old Navy’s own EXTRA promo ended Dec 10, so test in cart",
+     "n": "Coupert Top Pick, verified, saved 2 days before; Honey verified, 3 uses, worked 7 h before; now also on Capital One Shopping (no details); Gap/Encore card only; DontPayFull: 30% off store brand, to Dec 31; Old Navy\u2019s own EXTRA promo ended Dec 10, so test in cart",
      "end": "2026-12-31"
-    },
-    {
-     "c": "TEN",
-     "d": "10% off e-gift cards",
-     "n": "New on Coupert’s Dec 19 copy; not verified, no date"
     },
     {
      "c": "MP19RW4G9195",
      "d": "$20 off $50+, members",
-     "n": "Super Cash; not verified; may be single-use; DontPayFull’s matching listing runs to Jan 9, 2027",
+     "n": "Super Cash; not verified; may be single-use; DontPayFull\u2019s matching listing runs to Jan 9, 2027",
      "end": "2027-01-09"
     },
     {
      "c": "BONUS",
      "d": "Coupert: extra cash rewards for Encore members (earlier up to 40% off)",
-     "n": "Not verified; Coupert no longer shows a date (used 3 days before); DontPayFull marks it ended Sep 24, so test in cart"
+     "n": "Not verified; Coupert now dates it Dec 20 (saved 4 days before); DontPayFull marks it ended Sep 24, so test in cart"
     },
     {
      "c": "ZETI",
@@ -186,13 +181,13 @@
     {
      "c": "FIFTY",
      "d": "50% off for cardholders (Coupert headline says 40%)",
-     "n": "Not verified; used 2 days before Coupert’s Dec 19 copy; “expires soon”",
+     "n": "Not verified; used 2 days before Coupert\u2019s Dec 19 copy; \u201cexpires soon\u201d",
      "soon": true
     },
     {
      "c": "Breanna05",
      "d": "5% off (stackable per Coupert)",
-     "n": "Not verified; used 4 days before Coupert’s copy; expires soon",
+     "n": "Not verified; used 4 days before Coupert\u2019s copy; expires soon",
      "soon": true
     },
     {
@@ -209,7 +204,7 @@
     {
      "c": "FRESH",
      "d": "50% off (DontPayFull)",
-     "n": "DontPayFull (Dec 19): used 7 h before, one per person, expires Jan 9, 2027; not on Old Navy’s site, test in cart",
+     "n": "DontPayFull (Dec 19): used 7 h before, one per person, expires Jan 9, 2027; not on Old Navy\u2019s site, test in cart",
      "end": "2027-01-09"
     },
     {
@@ -227,7 +222,7 @@
     {
      "c": "EXTRA10",
      "d": "10% off Athleta items (DontPayFull)",
-     "n": "DontPayFull (Dec 17): Athleta only, last used Feb 2026; expires Jan 12, 2027; likely won’t apply at Old Navy",
+     "n": "DontPayFull (Dec 17): Athleta only, last used Feb 2026; expires Jan 12, 2027; likely won\u2019t apply at Old Navy",
      "end": "2027-01-12"
     },
     {
@@ -251,14 +246,14 @@
     "usa.tommy.com",
     "tommy.com"
    ],
-   "status": "going",
-   "change": "No change: 50% off almost everything to Dec 25 (11:59 pm PT), sale up to 70%; codes unchanged. Student/military 15% ends today; standard shipping for Dec 23 delivery by Dec 20",
+   "status": "changed",
+   "change": "Coupert moved the student/military 15% to Dec 22, added SHOPEARLY and dropped VIP25; SimplyCodes now shows 20% off $200+ and 10% off $250+ at 100%. 50% off almost everything still runs to Dec 25. Standard shipping for Dec 23 delivery must be ordered today",
    "offers": [
     {
      "t": "50% off almost everything",
-     "d": "Homepage banner. Valid online only at usa.tommy.com; excludes select styles, the Winter Collection, previous purchases, shipping, gift boxes and taxes. Coupert lists it as “Holiday Countdown, up to 50% off sitewide” dated Dec 20 (Tommy says Dec 25)",
+     "d": "Homepage banner. Valid online only at usa.tommy.com; excludes select styles, the Winter Collection, previous purchases, shipping, gift boxes and taxes. Coupert lists it as \u201cHoliday Countdown, up to 50% off sitewide\u201d dated Dec 20 (Tommy says Dec 25)",
      "end": "2026-12-25",
-     "et": "Dec 25 · 11:59 pm PT"
+     "et": "Dec 25 \u00b7 11:59 pm PT"
     },
     {
      "t": "Sale styles up to 70% off",
@@ -267,12 +262,12 @@
     },
     {
      "t": "15% off for students and military (also teachers, first responders)",
-     "d": "Coupert still dates the student and military listings Dec 19 (teachers and first responders “expires soon”); regional/in-store restrictions per Coupert; ID verification; not on Tommy’s site",
-     "end": "2026-12-19",
-     "et": "Dec 19, 2026 (Coupert)"
+     "d": "Coupert re-dated the student and military listings to Dec 22 (teachers and first responders undated); regional/in-store restrictions per Coupert; ID verification; not on Tommy\u2019s site",
+     "end": "2026-12-22",
+     "et": "Dec 22, 2026 (Coupert)"
     },
     {
-     "t": "Men’s sale up to 65% · men’s loungewear up to 50% · boys’ up to 60%",
+     "t": "Men\u2019s sale up to 65% \u00b7 men\u2019s loungewear up to 50% \u00b7 boys\u2019 up to 60%",
      "d": "DontPayFull deal listings, now dated Dec 26 (Dec 18 copy; was Dec 18); no code",
      "end": "2026-12-26",
      "et": "Dec 26, 2026 (DontPayFull)"
@@ -284,14 +279,14 @@
      "et": "Dec 22, 2026 (DontPayFull)"
     },
     {
-     "t": "Up to 65% off everything · dresses & skirts $80 off · women’s outerwear up to 55% · men’s shoes & accessories up to 60% · men’s shoe collection up to 50%",
-     "d": "DontPayFull deal listings (Dec 18 copy; 65% off everything and men’s shoe collection are new); no code",
+     "t": "Up to 65% off everything \u00b7 dresses & skirts $80 off \u00b7 women\u2019s outerwear up to 55% \u00b7 men\u2019s shoes & accessories up to 60% \u00b7 men\u2019s shoe collection up to 50%",
+     "d": "DontPayFull deal listings (Dec 18 copy; 65% off everything and men\u2019s shoe collection are new); no code",
      "end": "2026-12-25",
      "et": "Dec 25, 2026 (DontPayFull)"
     },
     {
      "t": "New arrivals up to 20% off",
-     "d": "New DontPayFull deal listing (Dec 18 copy); no code; not on Tommy’s site",
+     "d": "New DontPayFull deal listing (Dec 18 copy); no code; not on Tommy\u2019s site",
      "end": "2026-12-27",
      "et": "Dec 27, 2026 (DontPayFull)"
     }
@@ -300,18 +295,13 @@
     {
      "c": "TEN4U",
      "d": "Coupert: 50% off (DontPayFull: 50% at $50+)",
-     "n": "Coupert Top Pick, verified, used 2 h before its Dec 19 copy (saved Dec 18); DontPayFull community-verified (94 verifications, latest proof Dec 1); the matching SimplyCodes $10-off code is at 40% health (Dec 17)"
+     "n": "Coupert verified, saved Dec 18; DontPayFull community-verified (94 verifications, latest proof Dec 1); the matching SimplyCodes $10-off code is at 40% health (Dec 17)"
     },
     {
      "c": "HLLWN2026E",
      "d": "31% off + free shipping",
-     "n": "Coupert’s Dec 19 copy re-dates it to expire Dec 25 (was today-ending); no longer marked verified, used 3 days before",
+     "n": "Coupert: expires Dec 25; not marked verified, saved 4 days before",
      "end": "2026-12-25"
-    },
-    {
-     "c": "VIP25",
-     "d": "25% off storewide, members, $175+",
-     "n": "Not verified; SimplyCodes shows a verified 25% off $175 code at only 49% health (text hidden)"
     },
     {
      "c": "HCW-TCEQ-WAVX-GMQP-527R",
@@ -321,7 +311,7 @@
     {
      "c": "HCW-MQ5U-H4II-PV4S-39BZ",
      "d": "15% off sitewide",
-     "n": "New; DontPayFull activity log Dec 18 (“new code available”, full code in page source), valid through Dec 23; not verified, looks like a single-use reward code",
+     "n": "New; DontPayFull activity log Dec 18 (\u201cnew code available\u201d, full code in page source), valid through Dec 23; not verified, looks like a single-use reward code",
      "end": "2026-12-23"
     },
     {
@@ -332,24 +322,24 @@
     {
      "c": "TH40",
      "d": "40% off winter sale items",
-     "n": "Not verified, used 17 h before DontPayFull’s Dec 19 copy; ends Dec 24",
+     "n": "Not verified, used 17 h before DontPayFull\u2019s Dec 19 copy; ends Dec 24",
      "end": "2026-12-24"
     },
     {
      "c": "GIFT",
      "d": "Extra 20% off $150+ / 30% off $200+ / 40% off $250+",
-     "n": "DontPayFull community-verified (10 verifications, latest proof Dec 10); now ends Dec 25 (was Dec 24); Tommy’s own GIFT promo ended Dec 9, so test in cart",
+     "n": "DontPayFull community-verified (10 verifications, latest proof Dec 10); now ends Dec 25 (was Dec 24); Tommy\u2019s own GIFT promo ended Dec 9, so test in cart",
      "end": "2026-12-25"
     },
     {
      "c": "SAVE",
      "d": "20% off all orders (Coupert)",
-     "n": "Coupert: not marked verified, used 3 days before; DontPayFull: up to 40% off $150+ (9 verifications, latest proof Sep 24); SimplyCodes up to 40% off $150 at 100% (Dec 17, text hidden; matched by discount)"
+     "n": "Coupert: checkout-verified, saved 3 days before; DontPayFull: up to 40% off $150+ (9 verifications, latest proof Sep 24); SimplyCodes no longer shows an up-to-40%-off-$150 code at 60%+"
     },
     {
      "c": "SHOPEARLY",
-     "d": "10% off $250+",
-     "n": "Not on Coupert; DontPayFull (listed as EARLY, proofs show SHOPEARLY): 16 verifications, latest proof Nov 1; SimplyCodes 10% off $250 at 100%, used 2 h before its Dec 17 check (text hidden; matched by discount)"
+     "d": "10% off $250+ (Coupert: up to 40% off $250+)",
+     "n": "New on Coupert: checkout-verified, saved 3 days before; DontPayFull (listed as EARLY, proofs show SHOPEARLY): 16 verifications, latest proof Nov 1; SimplyCodes 10% off $250 at 100%, used 16 h before its Dec 17 check (text hidden; matched by discount)"
     },
     {
      "c": "NEWYEAR",
@@ -364,22 +354,22 @@
     {
      "c": "TAKE50",
      "d": "$50 off when you buy 2",
-     "n": "SimplyCodes: $50 off 2 items at 75% (community, last used 1 week before its Dec 17 check); back on DontPayFull’s Dec 19 copy (proof text, 3 verifications, latest proof Nov 7)"
+     "n": "SimplyCodes: $50 off 2 items at 75% (community, last used 1 week before its Dec 17 check, still listed); back on DontPayFull\u2019s Dec 19 copy (proof text, 3 verifications, latest proof Nov 7)"
     },
     {
      "c": "CYBER",
      "d": "50% off everything (DontPayFull)",
-     "n": "Not verified, used 18 h before DontPayFull’s Dec 19 copy; no date; test in cart"
+     "n": "Not verified, used 18 h before DontPayFull\u2019s Dec 19 copy; no date; test in cart"
     },
     {
      "c": "VIP",
      "d": "20% off $200+",
-     "n": "Community-verified (24 verifications), details inconsistent; may be the Club tier that ended Dec 16"
+     "n": "Community-verified (24 verifications), details inconsistent; may be the Club tier that ended Dec 16; SimplyCodes shows a verified 20% off $200 code at 100% (text hidden; matched by discount)"
     },
     {
      "c": "MAY30",
      "d": "Up to 30% off",
-     "n": "Not verified, looks old; Coupert now says “expires soon”",
+     "n": "Not verified, looks old; Coupert now says \u201cexpires soon\u201d",
      "soon": true
     }
    ]
@@ -392,26 +382,27 @@
     "adidas.com"
    ],
    "status": "changed",
-   "change": "Coupert adds SRU7M ($5), EXTRA (30% select), CAROL10 and MEDIA15, drops FY9042, HAC20, said10, ADIDAS45 and its $150 free-gift and seniors deals; site unchanged (up to 50% off, $100 gift card for $75). Japan shoes 60%, up to 40% off, Stella McCartney 30% and Coupert’s gifting/student deals end Dec 20; students 30% Dec 21",
+   "change": "Rakuten cash back up to 6% (was 2\u20134%); site and other sources unchanged (Coupert and Marie Claire data carried). Stella McCartney 30%, Japan shoes 60%, up to 40% off and Coupert\u2019s gifting deal end today; adiClub/student deals and students 30% Dec 21",
    "offers": [
     {
      "t": "End of Year Holiday Sale, up to 50% off",
-     "d": "Shoes, apparel, accessories; “no code needed”",
+     "d": "Shoes, apparel, accessories; \u201cno code needed\u201d",
+     "end": "2026-12-31",
      "et": "Not published on the site (DealNews and DontPayFull: Jan 1, 2027; Marie Claire Dec 31)"
     },
     {
      "t": "$100 gift card for $75",
-     "d": "Homepage banner “for the holidays”; no terms or end date on the site; Marie Claire (Dec 19): “3 days left”",
+     "d": "Homepage banner \u201cfor the holidays\u201d; no terms or end date on the site; Marie Claire (Dec 19): \u201c3 days left\u201d",
      "end": "2026-12-22",
      "et": "Dec 22, 2026 (Marie Claire)"
     },
     {
-     "t": "Gifts $80 and under · shoes under $80 · kids’ shoes $60 and under · sale under $50 / $100",
+     "t": "Gifts $80 and under \u00b7 shoes under $80 \u00b7 kids\u2019 shoes $60 and under \u00b7 sale under $50 / $100",
      "et": "Not published"
     },
     {
-     "t": "60% off women’s Japan shoes",
-     "d": "Marie Claire listing (Dec 19 copy), “only 1 day left”",
+     "t": "60% off women\u2019s Japan shoes",
+     "d": "Marie Claire listing (Dec 19 copy), \u201conly 1 day left\u201d",
      "end": "2026-12-20",
      "et": "Dec 20, 2026 (Marie Claire)"
     },
@@ -423,12 +414,12 @@
     },
     {
      "t": "Up to 40% off clothing and shoes",
-     "d": "Marie Claire (Dec 19 copy), “only 1 day left”; no code",
+     "d": "Marie Claire (Dec 19 copy), \u201conly 1 day left\u201d; no code",
      "end": "2026-12-20",
      "et": "Dec 20, 2026 (Marie Claire)"
     },
     {
-     "t": "Up to 50% off essential accessories · up to 50% off footwear in the Holiday sale",
+     "t": "Up to 50% off essential accessories \u00b7 up to 50% off footwear in the Holiday sale",
      "d": "Marie Claire listings (Dec 19 copy); no code",
      "end": "2026-12-31",
      "et": "Dec 31, 2026 (Marie Claire)"
@@ -439,8 +430,8 @@
      "et": "Not published (DontPayFull)"
     },
     {
-     "t": "50% off holiday gifting + free shipping · adiClub free shipping · students 15% off + free shipping",
-     "d": "Coupert deals, “expires soon”; its table dates them Dec 20–21; student verification for the student offer",
+     "t": "50% off holiday gifting + free shipping \u00b7 adiClub free shipping \u00b7 students 15% off + free shipping",
+     "d": "Coupert deals, \u201cexpires soon\u201d; its table dates them Dec 20\u201321; student verification for the student offer",
      "end": "2026-12-20",
      "et": "Dec 20, 2026 (Coupert)"
     },
@@ -450,13 +441,13 @@
      "et": "Not published"
     },
     {
-     "t": "Stella McCartney up to 30% off · women’s sale up to 60% off · Samba 50% off · Ultraboost 30% off · women’s running shoes up to 35% off · $80 off sale styles",
-     "d": "DontPayFull deal listings (Dec 19 08:14 UTC copy): Stella McCartney ends Dec 20 (“ends tomorrow”), women’s sale Dec 22, Samba, Ultraboost, running and $80 off Dec 23",
+     "t": "Stella McCartney up to 30% off \u00b7 women\u2019s sale up to 60% off \u00b7 Samba 50% off \u00b7 Ultraboost 30% off \u00b7 women\u2019s running shoes up to 35% off \u00b7 $80 off sale styles",
+     "d": "DontPayFull deal listings (Dec 19 08:14 UTC copy): Stella McCartney ends Dec 20 (\u201cends tomorrow\u201d), women\u2019s sale Dec 22, Samba, Ultraboost, running and $80 off Dec 23",
      "end": "2026-12-20",
-     "et": "Dec 20–23, 2026 (DontPayFull)"
+     "et": "Dec 20\u201323, 2026 (DontPayFull)"
     },
     {
-     "t": "Men’s clothes and shoes up to 70% off · women’s Samba up to 55% off · women’s clothes up to $60 off",
+     "t": "Men\u2019s clothes and shoes up to 70% off \u00b7 women\u2019s Samba up to 55% off \u00b7 women\u2019s clothes up to $60 off",
      "d": "DontPayFull deal listings, staff-verified a week ago",
      "end": "2026-12-25",
      "et": "Dec 25, 2026 (DontPayFull)"
@@ -468,20 +459,20 @@
      "et": "Dec 27, 2026 (DontPayFull)"
     },
     {
-     "t": "Up to 50% off sneakers, tees and tracksuits · up to 50% off school styles",
+     "t": "Up to 50% off sneakers, tees and tracksuits \u00b7 up to 50% off school styles",
      "d": "New on this check; DontPayFull deal listings, staff-verified 6 h before its Dec 19 copy, no date; no code",
      "et": "Not published (DontPayFull)"
     },
     {
      "t": "30% off orders with a code",
-     "d": "Marie Claire listing (Dec 19 copy, “3 days left”); code text hidden there; Honey shows the 30% code as HOLIDAY (to Dec 23 per DontPayFull); not seen on the adidas site",
+     "d": "Marie Claire listing (Dec 19 copy, \u201c3 days left\u201d); code text hidden there; Honey shows the 30% code as HOLIDAY (to Dec 23 per DontPayFull); not seen on the adidas site",
      "end": "2026-12-22",
      "et": "Dec 22, 2026 (Marie Claire)",
      "code": "HOLIDAY"
     },
     {
      "t": "Up to 50% off holiday gift picks",
-     "d": "Marie Claire listing (Dec 19 copy, “4 days left”); no code",
+     "d": "Marie Claire listing (Dec 19 copy, \u201c4 days left\u201d); no code",
      "end": "2026-12-23",
      "et": "Dec 23, 2026 (Marie Claire)"
     }
@@ -490,13 +481,13 @@
     {
      "c": "HOLIDAY",
      "d": "30% off (flash sale)",
-     "n": "Honey: 513 uses, worked 34 min before its Dec 19 copy; Coupert: 30% flash code, not labeled verified, “expires soon”; DontPayFull (Dec 19, 08:14 UTC copy): 30% off, expires Dec 23, community-verified 9 h before",
+     "n": "Honey: 513 uses, worked 34 min before its Dec 19 copy; Coupert: 30% flash code, not labeled verified, \u201cexpires soon\u201d; DontPayFull (Dec 19, 08:14 UTC copy): 30% off, expires Dec 23, community-verified 9 h before",
      "end": "2026-12-23"
     },
     {
      "c": "SD15",
      "d": "15% off select items",
-     "n": "Coupert checkout-verified Dec 18; DontPayFull: community-verified 5 days before, expires Jan 14, 2027; SimplyCodes 15% codes at 89–99% (text hidden)",
+     "n": "Coupert checkout-verified Dec 18; DontPayFull: community-verified 5 days before, expires Jan 14, 2027; SimplyCodes 15% codes at 89\u201399% (text hidden)",
      "end": "2027-01-14"
     },
     {
@@ -530,25 +521,25 @@
     {
      "c": "ADP22GCHS",
      "d": "25% off select full-price items (Coupert)",
-     "n": "Coupert checkout-verified Dec 18, “expires soon”; DontPayFull lists it as expired Dec 4 (15%), so test in cart",
+     "n": "Coupert checkout-verified Dec 18, \u201cexpires soon\u201d; DontPayFull lists it as expired Dec 4 (15%), so test in cart",
      "soon": true
     },
     {
      "c": "SRU7M",
      "d": "$5 off",
-     "n": "New; Coupert auto-tested, “expires soon”",
+     "n": "New; Coupert auto-tested, \u201cexpires soon\u201d",
      "soon": true
     },
     {
      "c": "EXTRA",
      "d": "30% off selected items",
-     "n": "New; Coupert, not verified, “expires soon”",
+     "n": "New; Coupert, not verified, \u201cexpires soon\u201d",
      "soon": true
     },
     {
      "c": "CAROL10",
      "d": "10% off",
-     "n": "New; Coupert, not verified, “expires soon”",
+     "n": "New; Coupert, not verified, \u201cexpires soon\u201d",
      "soon": true
     },
     {
@@ -559,7 +550,7 @@
     {
      "c": "ADI20",
      "d": "20% off",
-     "n": "Coupert, not verified, “expires soon”",
+     "n": "Coupert, not verified, \u201cexpires soon\u201d",
      "soon": true
     },
     {
@@ -570,32 +561,32 @@
     {
      "c": "CYBER",
      "d": "40% off",
-     "n": "Coupert, not verified, “expires soon”; not on DontPayFull",
+     "n": "Coupert, not verified, \u201cexpires soon\u201d; not on DontPayFull",
      "soon": true
     },
     {
      "c": "DEC50",
      "d": "Extra 50% off select styles",
-     "n": "Coupert, not verified, “expires soon”; test in cart",
+     "n": "Coupert, not verified, \u201cexpires soon\u201d; test in cart",
      "soon": true
     },
     {
      "c": "RAN117",
      "d": "Coupert claims 80% off",
-     "n": "Not labeled verified, “expires soon”; discount looks implausible, treat with caution",
+     "n": "Not labeled verified, \u201cexpires soon\u201d; discount looks implausible, treat with caution",
      "soon": true
     }
    ]
   },
   {
    "id": "vs",
-   "name": "Victoria’s Secret USA",
+   "name": "Victoria\u2019s Secret USA",
    "url": "https://www.victoriassecret.com/us/",
    "hosts": [
     "victoriassecret.com"
    ],
-   "status": "going",
-   "change": "No change: homepage, DontPayFull, Coupert, Honey and Capital One Shopping show the same offers and dates as at 12:10. VSICON100, VSDUO150, PINKGIFT150 end Dec 20",
+   "status": "changed",
+   "change": "Coupert moved MEMBER25 to Dec 22, dropped BLING100\u2019s date and re-verifies CAVSBLANKET (30% off); other sources unchanged. VSICON100, VSDUO150, PINKGIFT150, COZY125 (Coupert) and the free tote offer end today; DELIVER150 Dec 21",
    "offers": [
     {
      "t": "Up to 40% off clothing and accessories",
@@ -604,11 +595,11 @@
     },
     {
      "t": "Other current deals",
-     "d": "5/$35 panties · 3/$39 Panty Boutique · panty packs from $30 · $45-and-under sleep · $29.95 sleepshirts · 2/$50 lace camis · 5/$35 mists & lotions · 60% off home fragrance · activewear from $25 · sale up to 50% off (Dec 19 copy)",
+     "d": "5/$35 panties \u00b7 3/$39 Panty Boutique \u00b7 panty packs from $30 \u00b7 $45-and-under sleep \u00b7 $29.95 sleepshirts \u00b7 2/$50 lace camis \u00b7 5/$35 mists & lotions \u00b7 60% off home fragrance \u00b7 activewear from $25 \u00b7 sale up to 50% off (Dec 19 copy)",
      "et": "Not published"
     },
     {
-     "t": "Buy 2 bras, get 1 free · buy 2 sports bras, get 1 free · BOGO 50% off all swim & beachwear · buy 2, get 2 free all beauty",
+     "t": "Buy 2 bras, get 1 free \u00b7 buy 2 sports bras, get 1 free \u00b7 BOGO 50% off all swim & beachwear \u00b7 buy 2, get 2 free all beauty",
      "d": "New homepage menu labels (Dec 19, 06:41 UTC copy); no dates or fine print",
      "et": "Not published"
     },
@@ -619,18 +610,18 @@
     },
     {
      "t": "40% off select PINK accessories",
-     "d": "Also $7 mists & lotions when you buy 5+, PINK sleep from $15, bags from $30, PINK seamless leggings $25; Capital One Shopping still says “expires in 7 days” and adds PINK by Frankie’s bikinis (“expires in 13 days”)",
+     "d": "Also $7 mists & lotions when you buy 5+, PINK sleep from $15, bags from $30, PINK seamless leggings $25; Capital One Shopping (Dec 20 check) says \u201cexpires in 6 days\u201d and PINK by Frankie\u2019s bikinis \u201cexpires in 12 days\u201d",
      "end": "2026-12-25",
      "et": "~Dec 25, 2026 (Capital One Shopping)"
     },
     {
-     "t": "Buy 2, get 2 free on all VS Beauty · 40% off everything at VS and at PINK · PINK $25 Wear Everywhere bras",
-     "d": "Honey deal listings, “limited time”, while supplies last; no dates; buy 2 get 2 free beauty is now also on the VS homepage",
+     "t": "Buy 2, get 2 free on all VS Beauty \u00b7 40% off everything at VS and at PINK \u00b7 PINK $25 Wear Everywhere bras",
+     "d": "Honey deal listings, \u201climited time\u201d, while supplies last; no dates; buy 2 get 2 free beauty is now also on the VS homepage",
      "et": "Not published"
     },
     {
-     "t": "Free tote with $100+ · tote + blanket with $150+",
-     "d": "DontPayFull staff-verified codes VSICON100 and VSDUO150; its Dec 19 copy says “ends tomorrow”; not seen on the VS site",
+     "t": "Free tote with $100+ \u00b7 tote + blanket with $150+",
+     "d": "DontPayFull staff-verified codes VSICON100 and VSDUO150; its Dec 19 copy says \u201cends tomorrow\u201d (today, Dec 20); not seen on the VS site",
      "end": "2026-12-20",
      "et": "Dec 20, 2026 (DontPayFull)",
      "code": "VSICON100"
@@ -640,101 +631,102 @@
     {
      "c": "SAVENOW",
      "d": "$20 off $125+, online only",
-     "n": "Coupert Top Pick, checkout-verified Dec 17, “expires soon”; DontPayFull (Dec 19 copy) community-verified (15 verifications), expires Dec 22",
+     "n": "Coupert Top Pick, checkout-verified Dec 17, \u201cexpires soon\u201d; DontPayFull (Dec 19 copy) community-verified (15 verifications), expires Dec 22",
      "end": "2026-12-22"
     },
     {
      "c": "VSBABESONTREND",
      "d": "20% off $25+ plus free shipping",
-     "n": "Coupert verified, used 17 h before (no longer “expires soon”); Honey Top Coupon, 5,175 uses, worked ~1 h before its copy; DontPayFull lists it as expired Dec 3 — test in cart",
+     "n": "Coupert verified, used 17 h before (no longer \u201cexpires soon\u201d); Honey Top Coupon, 5,175 uses, worked ~1 h before its copy; DontPayFull lists it as expired Dec 3 \u2014 test in cart",
      "soon": true
     },
     {
      "c": "MEMBER25",
      "d": "25% off, VS & PINK Rewards members (Coupert: in-app purchases)",
-     "n": "Coupert verified, used 12 h before, expires Dec 21, app only; Honey “today only”, 167 uses, worked 13 h before; DontPayFull lists it as expired Dec 17 — test in app",
-     "end": "2026-12-21"
+     "n": "Coupert verified, saved 1 day before, expiry now Dec 22 (was Dec 21), app only; Honey (Dec 19 copy) \u201ctoday only\u201d, 167 uses; DontPayFull lists it as expired Dec 17 \u2014 test in app",
+     "end": "2026-12-22"
     },
     {
      "c": "COZY125",
      "d": "Free cozy-fleece blanket / free gift with $125+",
-     "n": "Coupert checkout-verified Dec 16, used 1 day before, “expires soon”; DontPayFull through Jan 2 (14 verifications); DealNews: offer ended Dec 16 — test in cart",
-     "end": "2027-01-02"
+     "n": "Coupert checkout-verified, saved 3 days before, \u201cexpires soon\u201d, expires Dec 20; DontPayFull through Jan 2 (14 verifications); DealNews: offer ended Dec 16 \u2014 test in cart",
+     "end": "2026-12-20"
     },
     {
      "c": "SHOPNOW",
-     "d": "$25 off $125+ (DontPayFull: up to $50 off — $15/$75, $25/$100, $50/$150+)",
-     "n": "Coupert: not verified, “expires soon”; DontPayFull (Dec 19 copy): 24 verifications, last test applied Oct 5, expires Dec 26",
+     "d": "$25 off $125+ (DontPayFull: up to $50 off \u2014 $15/$75, $25/$100, $50/$150+)",
+     "n": "Coupert: not verified, \u201cexpires soon\u201d; DontPayFull (Dec 19 copy): 24 verifications, last test applied Oct 5, expires Dec 26",
      "end": "2026-12-26"
     },
     {
      "c": "VC40SAVE",
      "d": "40% off full-price items",
-     "n": "Coupert, not verified; “VC” suggests VS credit cardholders; DontPayFull lists it as expired Nov 25 — test in cart"
+     "n": "Coupert, not verified; \u201cVC\u201d suggests VS credit cardholders; DontPayFull lists it as expired Nov 25 \u2014 test in cart"
     },
     {
      "c": "SNUGGLE125",
      "d": "Free PINK fleece blanket with $125+",
-     "n": "Coupert, used 4 days before, “expires soon”; DontPayFull tested Dec 15 (applied), expires Jan 6, 2027",
+     "n": "Coupert, used 4 days before, \u201cexpires soon\u201d; DontPayFull tested Dec 15 (applied), expires Jan 6, 2027",
      "end": "2027-01-06"
     },
     {
      "c": "VSICON100",
      "d": "Free tote with $100+",
-     "n": "DontPayFull staff-verified (10 verifications), one per customer; Dec 19 copy: “ends tomorrow” (Dec 20)"
+     "n": "DontPayFull staff-verified (10 verifications), one per customer; Dec 19 copy: \u201cends tomorrow\u201d (Dec 20)"
     },
     {
      "c": "VSDUO150",
      "d": "Free tote + blanket on $150+",
-     "n": "DontPayFull staff-verified (9 verifications); Dec 19 copy: “ends tomorrow” (Dec 20); not on Coupert"
+     "n": "DontPayFull staff-verified (9 verifications); Dec 19 copy: \u201cends tomorrow\u201d (Dec 20); not on Coupert"
     },
     {
      "c": "PINKGIFT150",
      "d": "Free PINK XL tote + blanket on $150+",
-     "n": "DontPayFull, applied in a Nov 25 test, 1 report of not working; Dec 19 copy: “ends tomorrow” (Dec 20)"
+     "n": "DontPayFull, applied in a Nov 25 test, 1 report of not working; Dec 19 copy: \u201cends tomorrow\u201d (Dec 20)"
     },
     {
      "c": "TOTE100",
      "d": "Free tote with $100+ online",
-     "n": "Not verified on Coupert, “expires soon” (also VSGIFT100, not verified)",
+     "n": "Not verified on Coupert, \u201cexpires soon\u201d (also VSGIFT100, not verified)",
      "soon": true
     },
     {
      "c": "CAVSBLANKET",
-     "d": "Coupert: 40% off (likely a free blanket)",
-     "n": "Still not on Coupert’s latest copy (was verified, 265 users); “CA” prefix may mean Canada only, test in cart"
+     "d": "Coupert: 30% off (likely a free blanket)",
+     "n": "Back on Coupert\u2019s Dec 20 copy as a verified code, saved 2 h before, \u201cexpires soon\u201d; \u201cCA\u201d prefix may mean Canada only, test in cart",
+     "soon": true
     },
     {
      "c": "CAPINKBLANKET",
      "d": "Savings not stated (likely free PINK blanket), $125+",
-     "n": "Coupert: not verified, no date; “CA” prefix may mean Canada only"
+     "n": "Coupert: not verified, no date; \u201cCA\u201d prefix may mean Canada only"
     },
     {
      "c": "EUVSTOTE",
-     "d": "Free Shine Tote, €115+ (Coupert)",
-     "n": "Coupert checkout-verified Dec 16 but says EU (Romania) store only; likely won’t work in the US"
+     "d": "Free Shine Tote, \u20ac115+ (Coupert)",
+     "n": "Coupert checkout-verified Dec 16 but says EU (Romania) store only; likely won\u2019t work in the US"
     },
     {
      "c": "RWLACETOTE",
      "d": "Free gift with an online purchase",
-     "n": "Coupert verified, used 2 days before, “expires soon”",
+     "n": "Coupert verified, used 2 days before, \u201cexpires soon\u201d",
      "soon": true
     },
     {
      "c": "VCSHIP50",
      "d": "Free shipping $50+, VS credit cardholders",
-     "n": "Not on Coupert’s latest copy; card only"
+     "n": "Not on Coupert\u2019s latest copy; card only"
     },
     {
      "c": "PCSHIP50",
      "d": "Free shipping $50+, PINK credit card",
-     "n": "Coupert auto-tested, used 20 min before its copy, “expires soon”; DontPayFull test applied Dec 15; no date shown",
+     "n": "Coupert auto-tested, used 20 min before its copy, \u201cexpires soon\u201d; DontPayFull test applied Dec 15; no date shown",
      "soon": true
     },
     {
      "c": "DELIVER200",
      "d": "Free shipping on select items, $200 minimum",
-     "n": "Coupert, used 3 days before; no longer “expires soon”; SimplyCodes has a matching $200 free-shipping code at 46% health",
+     "n": "Coupert, used 3 days before; no longer \u201cexpires soon\u201d; SimplyCodes has a matching $200 free-shipping code at 46% health",
      "soon": true
     },
     {
@@ -746,7 +738,7 @@
     {
      "c": "SORELSHIP",
      "d": "$8 off storewide (likely shipping)",
-     "n": "Coupert, not verified, now “expires soon”; SimplyCodes has a $8-off-shipping code on $50+ at 100% (text hidden)",
+     "n": "Coupert, not verified, now \u201cexpires soon\u201d; SimplyCodes has a $8-off-shipping code on $50+ at 100% (text hidden)",
      "soon": true
     },
     {
@@ -757,19 +749,18 @@
     {
      "c": "GIFT100",
      "d": "Free select PINK items, $100+",
-     "n": "Not verified (also VSGIFT100, and BLING100, free gift $100+, which Coupert dates to Dec 21)",
-     "end": "2026-12-21"
+     "n": "Not verified (also VSGIFT100, and BLING100, free gift $100+, now undated on Coupert)"
     },
     {
      "c": "RUNWAY125",
      "d": "Free gift storewide at PINK",
-     "n": "Coupert, not verified; no longer “expires soon”",
+     "n": "Coupert, not verified; no longer \u201cexpires soon\u201d",
      "soon": true
     },
     {
      "c": "VSCYBER15",
      "d": "15% off",
-     "n": "Not verified; 43 users; not on Coupert’s latest copy"
+     "n": "Not verified; 43 users; not on Coupert\u2019s latest copy"
     },
     {
      "c": "MEMBER30",
@@ -779,12 +770,12 @@
     {
      "c": "DELIVER150",
      "d": "Free delivery on $150+",
-     "n": "Coupert “verified code”, used 18 h before; its expiry table says Dec 21; SimplyCodes has a matching $150 free-delivery code at only 2% health"
+     "n": "Coupert \u201cverified code\u201d, saved 1 day before; its expiry table says Dec 21; SimplyCodes has a matching $150 free-delivery code at only 2% health"
     },
     {
      "c": "VSTOTE100",
      "d": "Coupert: $25 off $125+ (likely tote gift)",
-     "n": "Not verified; not on Coupert’s latest copy"
+     "n": "Not verified; not on Coupert\u2019s latest copy"
     },
     {
      "c": "30VS150",
@@ -800,35 +791,36 @@
   },
   {
    "id": "macys",
-   "name": "Macy’s",
+   "name": "Macy\u2019s",
    "url": "https://www.macys.com/",
    "hosts": [
     "macys.com"
    ],
-   "status": "going",
-   "change": "No change: homepage (same Dec 19 copy), Capital One Shopping, Honey and DontPayFull show the same offers and dates; Coupert data carried. Today-only home deals, GREATSKIN, Clinique 15% + gift end today; Great Gift Sale, Contemporary Event, The North Face 40% end Dec 20",
+   "status": "changed",
+   "change": "Homepage widens the Great Gift Sale to 30\u201370% and adds EXTRA15 (extra 15% off fine jewelry); Dec 19 home deals, Clinique 15% + gift and GREATSKIN ended; DontPayFull adds HOME ($20 off $100+, to Dec 24) and ZDH922YXK7X3; EARLY and GOTIME removed. Great Gift Sale, Contemporary Event, EXTRA15 and The North Face 40% end today; free shipping $25+ and Christmas delivery cutoff Dec 21",
    "offers": [
     {
-     "t": "Great Gift Sale: 30–60% off select styles",
-     "d": "Homepage, “ends 12/20”; up to 60% off overall. Honey: The North Face up to 40% “ends 12/20”. Capital One Shopping lists gold jewelry 40–70%, watches 15–40%, cashmere from $59.99, sweaters $50 and under, towels & robes from $14.99, UGG throws, colognes and fragrance/makeup gift sets 20–40%, KitchenAid mixers $120–$150 off and The North Face up to 40%, now “expires in 2 days”",
+     "t": "Great Gift Sale: 30\u201370% off select styles",
+     "d": "Homepage (Dec 19, 20:02 UTC copy): now 30\u201370%, \u201cends tomorrow\u201d (Dec 20; earlier \u201cends 12/20\u201d). Honey: The North Face up to 40% \u201cends 12/20\u201d. Capital One Shopping lists gold jewelry 40\u201370%, watches 15\u201340%, cashmere from $59.99, sweaters $50 and under, towels & robes from $14.99, UGG throws, colognes and fragrance/makeup gift sets 20\u201340%, KitchenAid mixers $120\u2013$150 off and The North Face up to 40%, now \u201cexpires in 2 days\u201d",
      "end": "2026-12-20",
      "et": "Dec 20, 2026"
     },
     {
      "t": "Contemporary Event: daily deals on must-have trends",
-     "d": "“3 days only”, “ends Sunday”; still on the Dec 19, 08:43 UTC copy; cashmere from $59.99",
+     "d": "\u201c3 days only\u201d, \u201cends tomorrow\u201d on the Dec 19, 20:02 UTC copy; cashmere from $59.99",
      "end": "2026-12-20",
      "et": "Dec 20, 2026 (Sunday)"
     },
     {
-     "t": "Today only: 25–65% off home · 30–70% off · 70% off washable rugs · Flash Sale 25–65% off bedding, kitchen, luggage & more",
-     "d": "Back as “Today Only!” deals on the homepage’s Dec 19, 08:43 UTC copy (also ran as Dec 18-only deals); online flash countdown not readable; no end time shown",
-     "end": "2026-12-19",
-     "et": "Dec 19, 2026 (today only)"
+     "t": "Extra 15% off fine jewelry already 40\u201370% off",
+     "d": "New on the homepage (Dec 19, 20:02 UTC copy): EFFY, Le Vian and more, \u201cends tomorrow\u201d (Dec 20); DontPayFull (Dec 20 update) says it ends Dec 21",
+     "end": "2026-12-20",
+     "et": "Dec 20, 2026 (DontPayFull: Dec 21)",
+     "code": "EXTRA15"
     },
     {
-     "t": "Fine jewelry clearance up to 65% off · watches 15–40% off",
-     "d": "Homepage; gold jewelry 65–70% and EFFY / Le Vian jewelry gifts 40–70%; no dates",
+     "t": "Fine jewelry clearance up to 65% off \u00b7 watches 15\u201340% off",
+     "d": "Homepage; gold jewelry 65\u201370% (plus extra 15% with EXTRA15) and EFFY / Le Vian jewelry gifts 40\u201370%; also up to 70% off today\u2019s deals / holiday countdown; no dates",
      "et": "Not published"
     },
     {
@@ -838,18 +830,18 @@
      "et": "Dec 24, 2026"
     },
     {
-     "t": "Great Gifts up to 60% off · closeouts up to 70% off · fragrance & beauty 20–50%",
-     "d": "Also “Lowest Prices of the Season Pre-Sale”, buy more & save up to 30% on UGG, Estée Lauder set ($655 value) now $72, 20% off Tonies, women’s shoes up to 50%, handbag gifts up to 40%, coats 30–65%, men’s suits 50–70%, Clinique 25–40%",
+     "t": "Great Gifts up to 60% off \u00b7 closeouts up to 70% off \u00b7 fragrance & beauty 20\u201350%",
+     "d": "Also \u201cLowest Prices of the Season Pre-Sale\u201d, buy more & save up to 30% on UGG, Est\u00e9e Lauder set ($655 value) now $72, 20% off Tonies, women\u2019s shoes up to 50%, handbag gifts up to 40%, coats 30\u201365%, men\u2019s suits 50\u201370%, Clinique 25\u201340%",
      "et": "Not published"
     },
     {
-     "t": "Best deals: beauty gifts up to 40% · gifts under $25",
-     "d": "Handbags 30–40% · throws from $34.99 · Ninja appliances from $79.99 · PJ separates from $12.99 · women’s boots $49.99 and under · toys 20% off",
+     "t": "Best deals: beauty gifts up to 40% \u00b7 gifts under $25",
+     "d": "Handbags 30\u201340% \u00b7 throws from $34.99 \u00b7 Ninja appliances from $79.99 \u00b7 PJ separates from $12.99 \u00b7 women\u2019s boots $49.99 and under \u00b7 toys 20% off",
      "et": "Not published"
     },
     {
      "t": "Free shipping on $25+",
-     "d": "Homepage (Dec 19 copy): “Ends 12/21”; no minimum for Gold/Platinum Macy’s cardholders. Order by Dec 21, 5 pm ET for Christmas; $5 same-day delivery via DoorDash on $25+ (order by noon Dec 23); free returns to Jan 31",
+     "d": "Homepage (Dec 19 copy): \u201cEnds 12/21\u201d; no minimum for Gold/Platinum Macy\u2019s cardholders. Order by Dec 21, 5 pm ET for Christmas; $5 same-day delivery via DoorDash on $25+ (order by noon Dec 23); free returns to Jan 31",
      "end": "2026-12-21",
      "et": "Dec 21, 2026"
     },
@@ -860,31 +852,19 @@
     },
     {
      "t": "Beauty Haul-a-Days: daily gift-with-purchase",
-     "d": "New offer each day through Dec 25 (Dec 19 copy: free 5-piece Shiseido gift with any $75 Shiseido purchase); Glam Giveaways while supplies last; squishy toy daily drops online through Dec 24",
+     "d": "New offer each day through Dec 25 (Dec 19, 20:02 UTC copy: free 4-piece MAC gift with a $95 MAC purchase); Glam Giveaways while supplies last; squishy toy daily drops online through Dec 24",
      "end": "2026-12-25",
      "et": "Dec 25, 2026"
     },
     {
-     "t": "Clinique: 15% off + free gift with purchase",
-     "d": "Coupert still dates it Dec 19 (“expires soon”); Capital One Shopping still says “expires in 13 days”; homepage also shows 25–40% off Clinique (no date)",
-     "end": "2026-12-19",
-     "et": "Dec 19, 2026 (Coupert)"
-    },
-    {
-     "t": "Up to 60% off last-minute gifts",
-     "d": "Capital One Shopping: still “expires in 1 day” (no exact date)",
-     "end": "2026-12-19",
-     "et": "~Dec 19, 2026 (Capital One Shopping)"
-    },
-    {
-     "t": "25% off select Estée Lauder sets",
-     "d": "Capital One Shopping, “expires in 7 days”; the homepage shows a $655-value Estée Lauder set for $72",
+     "t": "25% off select Est\u00e9e Lauder sets",
+     "d": "Capital One Shopping, \u201cexpires in 7 days\u201d; the homepage shows a $655-value Est\u00e9e Lauder set for $72",
      "end": "2026-12-25",
      "et": "~Dec 25, 2026 (Capital One Shopping)"
     },
     {
      "t": "Up to 70% off Nutribullet & Ninja blenders",
-     "d": "Capital One Shopping, “expires in 12 days”",
+     "d": "Capital One Shopping, \u201cexpires in 12 days\u201d",
      "end": "2026-12-30",
      "et": "~Dec 30, 2026 (Capital One Shopping)"
     },
@@ -894,8 +874,8 @@
      "et": "Not published"
     },
     {
-     "t": "$20 off $100 in the Macy’s app",
-     "d": "Not on Coupert’s latest copy (was “expires soon”, last used Dec 17); DontPayFull lists APPFINDS as expired Nov 19, so test in the app",
+     "t": "$20 off $100 in the Macy\u2019s app",
+     "d": "Not on Coupert\u2019s latest copy (was \u201cexpires soon\u201d, last used Dec 17); DontPayFull lists APPFINDS as expired Nov 19, so test in the app",
      "et": "Not published",
      "code": "APPFINDS"
     },
@@ -906,23 +886,23 @@
      "et": "Dec 25, 2026 (Coupert)"
     },
     {
-     "t": "Sale & clearance up to 75% off · Today’s Deals up to 80% · party dresses up to 60% · formal dresses up to 55% · men’s cologne up to 40% · kitchen essentials up to 80% · gifts up to 60%",
-     "d": "DontPayFull deal listings (Dec 18 copy, carried): sale & clearance to Dec 22, party dresses Dec 27, formal dresses Dec 28, Today’s Deals and cologne Dec 30, kitchen Dec 31, gifts Jan 6; no code",
+     "t": "Sale & clearance up to 75% off \u00b7 Today\u2019s Deals up to 80% \u00b7 party dresses up to 60% \u00b7 formal dresses up to 55% \u00b7 men\u2019s cologne up to 40% \u00b7 dresses, pants & jeans up to 50% \u00b7 gifts up to 60%",
+     "d": "DontPayFull deal listings (Dec 20 update): sale & clearance to Dec 22, party dresses Dec 27, formal dresses Dec 28, Today\u2019s Deals, cologne and dresses/pants/jeans Dec 30, gifts Jan 6 (kitchen 80% no longer listed); no code",
      "end": "2026-12-22",
-     "et": "Dec 22, 2026 – Jan 6, 2027 (DontPayFull)"
+     "et": "Dec 22, 2026 \u2013 Jan 6, 2027 (DontPayFull)"
     }
    ],
    "codes": [
     {
      "c": "FRIEND",
      "d": "30% off, online, items labeled FRIEND",
-     "n": "Coupert Top Pick, checkout-verified, last saved Dec 18 (308 users), “expires soon”; Macy’s Friends & Family ended Dec 10, so test in cart; DontPayFull (Dec 18): 50% off women’s footwear (Friends & Family), 46 verifications, used Dec 17, ends Dec 28",
+     "n": "Coupert Top Pick, checkout-verified, last saved Dec 18 (308 users), \u201cexpires soon\u201d; Macy\u2019s Friends & Family ended Dec 10, so test in cart; DontPayFull (Dec 18): 50% off women\u2019s footwear (Friends & Family), 46 verifications, used Dec 17, ends Dec 28",
      "end": "2026-12-28"
     },
     {
      "c": "GOLD",
      "d": "Up to 20% off",
-     "n": "Coupert verified, used 2 days before, “expires soon”",
+     "n": "Coupert verified, used 2 days before, \u201cexpires soon\u201d",
      "soon": true
     },
     {
@@ -931,39 +911,40 @@
      "n": "Coupert auto-tested and verified, used 9 h before (16 users); no terms, test in cart"
     },
     {
-     "c": "HOME",
-     "d": "Up to 65% off Home Sale picks",
-     "n": "Coupert verified, used 20 h before, now “expires soon”",
-     "soon": true
+     "c": "EXTRA15",
+     "d": "Extra 15% off fine jewelry already 40\u201370% off",
+     "n": "Official code on the Macy\u2019s homepage, \u201cends tomorrow\u201d on its Dec 19 copy (Dec 20); DontPayFull (Dec 20 update): ends Dec 21, 1 verification",
+     "end": "2026-12-21"
     },
     {
-     "c": "GREATSKIN",
-     "d": "50% off select items + free shipping",
-     "n": "Not verified; Coupert: expires Dec 19",
-     "end": "2026-12-19"
+     "c": "HOME",
+     "d": "Up to 65% off Home Sale picks (DontPayFull: $20 off $100+ home items)",
+     "n": "Coupert (carried) verified, \u201cexpires soon\u201d; DontPayFull (Dec 20 update) staff-verified 1 day before, expires Dec 24",
+     "end": "2026-12-24"
     },
     {
      "c": "MERRIER35",
      "d": "35% off eligible orders",
-     "n": "Coupert, used 4 days before, now “expires soon”",
+     "n": "Coupert, used 4 days before, now \u201cexpires soon\u201d",
      "soon": true
     },
     {
      "c": "UVRXPXD",
      "d": "Discount not stated (earlier: $66.10 saved)",
-     "n": "Coupert, used 1 day before, “expires soon”; no terms, looks single-use, test in cart",
+     "n": "Coupert, used 1 day before, \u201cexpires soon\u201d; no terms, looks single-use, test in cart",
      "soon": true
     },
     {
      "c": "SGHHOLIDAY2026",
      "d": "$50 off Sunglass Hut sunglasses, $200 minimum",
-     "n": "Coupert checkout-verified Dec 17, “expires soon”; SimplyCodes $50 off $200 Sunglass Hut, health 40% (Dec 18 update); DontPayFull: $50 off, used Dec 4",
+     "n": "Coupert checkout-verified Dec 17, \u201cexpires soon\u201d; SimplyCodes $50 off $200 Sunglass Hut, health 40% (Dec 18 update); DontPayFull: $50 off, used Dec 4",
      "soon": true
     },
     {
      "c": "SGHFALL2026",
      "d": "$25 off $150+ (Sunglass Hut, by name)",
-     "n": "Coupert checkout-verified, used 3 days before; DontPayFull: $25 off $150+, 11 verifications, used Dec 17"
+     "n": "Coupert (carried) checkout-verified, \u201cexpires soon\u201d; DontPayFull\u2019s Dec 20 update lists it as expired Dec 19 \u2014 test in cart",
+     "soon": true
     },
     {
      "c": "MAGIC",
@@ -976,24 +957,19 @@
      "n": "Coupert, not verified, no expiry"
     },
     {
-     "c": "GOTIME",
-     "d": "15% off your order",
-     "n": "DontPayFull (Dec 18, carried): used Dec 18 (saved $5), 2 verifications; no expiry"
-    },
-    {
      "c": "AESOP15",
      "d": "15% off select items (Aesop, by name)",
-     "n": "DontPayFull (carried) community-verified (2), last used Nov 21; no expiry"
+     "n": "DontPayFull (Dec 20 update) 2 verifications, tested Nov 21; no expiry"
     },
     {
-     "c": "EARLY",
-     "d": "25% off select Michael Kors styles",
-     "n": "DontPayFull (carried) verified (9), last used Oct 25; no expiry; test in cart"
+     "c": "ZDH922YXK7X3",
+     "d": "25% off your order",
+     "n": "New on DontPayFull (Dec 20 update): 3 verifications, applied Nov 30 (saved $5); no expiry; likely single-use"
     },
     {
      "c": "ZCL62F8GYMB5",
      "d": "25% off",
-     "n": "DontPayFull (carried), full text from its activity log (listing masked), added Dec 17; no expiry or use data; likely single-use"
+     "n": "DontPayFull (Dec 20 update), full text from its activity log (listing masked), added Dec 17; no expiry or use data; likely single-use"
     }
    ]
   },
@@ -1004,30 +980,30 @@
    "hosts": [
     "nordstromrack.com"
    ],
-   "status": "going",
-   "change": "No change: homepage, flash page, Coupert, DontPayFull and Capital One Shopping show the same offers and dates; Clear the Rack runs to Jan 3. Christmas shipping cutoff today 11 am local; Coupert member clearance deal ends Dec 20",
+   "status": "changed",
+   "change": "Homepage adds up to an extra 30% off select beauty; Coupert moved COOL to Dec 22; Clear the Rack runs to Jan 3. Member extra 25% off clearance ends today; cold-weather accessories 20% and Cinq \u00e0 Sept, L\u2019AGENCE & Simkhai, UGG and MCM flash events end Dec 21",
    "offers": [
     {
      "t": "Clear the Rack: extra 25% off clearance",
-     "d": "Clearance banner (Dec 19 check): “Now thru January 3: EXTRA 25% OFF CLEARANCE”, total savings up to 75% off, online and in stores, all sales final (the homepage terms text still says “through July 12”, which looks stale)",
+     "d": "Clearance banner (Dec 19 check): \u201cNow thru January 3: EXTRA 25% OFF CLEARANCE\u201d, total savings up to 75% off, online and in stores, all sales final (the homepage terms text still says \u201cthrough July 12\u201d, which looks stale)",
      "end": "2027-01-03",
      "et": "Jan 3, 2027"
     },
     {
      "t": "Extra 20% off select cold-weather accessories",
-     "d": "New; homepage “ON NOW”, select full-price styles only",
+     "d": "Homepage \u201cthrough December 21\u201d, select full-price styles only",
      "end": "2026-12-21",
      "et": "Dec 21, 2026"
     },
     {
-     "t": "Cinq à Sept up to 60% off",
-     "d": "Flash event; “Event end December 21st”",
+     "t": "Cinq \u00e0 Sept up to 60% off",
+     "d": "Flash event; \u201cEvent end December 21st\u201d",
      "end": "2026-12-21",
      "et": "Dec 21, 2026"
     },
     {
-     "t": "Flash events: L’AGENCE & Simkhai up to 60% · cold-weather gear (UGG) up to 40% · Just Landed: MCM & more",
-     "d": "The flash page (Dec 18, 10:13 UTC copy) shows all of them ending Dec 21, no time given; MCM has no discount stated",
+     "t": "Flash events: L\u2019AGENCE & Simkhai up to 60% \u00b7 cold-weather gear (UGG) up to 40% \u00b7 Just Landed: MCM & more",
+     "d": "The flash page (Dec 19, 10:14 UTC copy) shows all of them ending Dec 21, no time given; MCM has no discount stated",
      "end": "2026-12-21",
      "et": "Dec 21, 2026"
     },
@@ -1039,7 +1015,7 @@
     },
     {
      "t": "Holiday markdowns",
-     "d": "Occasion and sleepwear up to 65% · cold weather up to 60% · New Year’s sparkle up to 60% · men’s New Year’s up to 55% · resort and cozy up to 60% · beauty up to 60% · cashmere from $40",
+     "d": "Occasion and sleepwear up to 65% \u00b7 cold weather up to 60% \u00b7 New Year\u2019s sparkle up to 60% \u00b7 men\u2019s New Year\u2019s up to 55% \u00b7 resort and cozy up to 60% \u00b7 beauty up to 60% \u00b7 cashmere from $40",
      "et": "Not published"
     },
     {
@@ -1048,34 +1024,34 @@
      "et": "Not published"
     },
     {
-     "t": "Women’s new markdowns up to 70% off",
+     "t": "Women\u2019s new markdowns up to 70% off",
      "d": "Vince, T Tahari, Zella; fragrance up to 50%",
      "et": "Not published"
     },
     {
-     "t": "Extra 25% off select jewelry and watches",
-     "d": "Clearance; Coupert also lists extra 25% off clearance mirrors and tech accessories",
+     "t": "Extra 25% off select jewelry and watches \u00b7 up to an extra 30% off select beauty",
+     "d": "Homepage (beauty offer new on the Dec 19, 13:35 UTC copy, no dates); Coupert also lists extra 25% off clearance mirrors and tech accessories",
      "et": "Not published"
     },
     {
      "t": "Free shipping on most orders $89+",
-     "d": "Per the homepage description. Christmas cutoff: order by 11 am local today, Dec 19. Holiday returns: items bought Oct 5–Dec 24 returnable until Jan 18",
+     "d": "Per the homepage description. Christmas cutoff: the Dec 19 copy shows both \u201corder by 11:59 pm PT 12/19\u201d (standard) and \u201corder by 11 a.m. on December 21\u201d. Holiday returns: items bought Oct 5\u2013Dec 24 returnable until Jan 18",
      "et": "Ongoing"
     },
     {
      "t": "Nordstrom credit card: 5% off every purchase + free shipping",
-     "d": "DontPayFull’s Dec 19 copy says its “$40 off + extra 5% for cardmembers” listing (new cardmembers) ends tomorrow (~Dec 20)",
+     "d": "DontPayFull\u2019s Dec 19 copy says its \u201c$40 off + extra 5% for cardmembers\u201d listing (new cardmembers) ends tomorrow (~Dec 20)",
      "et": "Ongoing"
     },
     {
      "t": "Extra 25% off clearance for members",
-     "d": "Coupert deal listing, “expires soon”; members (free to join)",
+     "d": "Coupert deal listing, \u201cexpires soon\u201d; members (free to join)",
      "end": "2026-12-20",
      "et": "Dec 20, 2026 (Coupert)"
     },
     {
      "t": "Up to 70% off Christmas gifts",
-     "d": "Capital One Shopping: “Holiday Campaign”, now “expires in 8 days”; Rakuten also lists up to 70% off gifts (no date)",
+     "d": "Capital One Shopping: \u201cHoliday Campaign\u201d, now \u201cexpires in 7 days\u201d; Rakuten also lists up to 70% off gifts (no date)",
      "end": "2026-12-27",
      "et": "~Dec 27, 2026 (Capital One Shopping, Who What Wear)"
     },
@@ -1085,24 +1061,24 @@
      "et": "Not published"
     },
     {
-     "t": "Clearance deals up to 85–90% off",
-     "d": "DontPayFull (Dec 18 copy): designer accessories and BP apparel up to 90% (to Dec 25); Madewell up to 80% and men’s up to 85% (to Dec 24); crossbody bags, footwear, clearance bags up to 85% and Timberland up to 80% (to Dec 22); women’s handbags up to 75% (now to Dec 27, was Dec 19)",
+     "t": "Clearance deals up to 85\u201390% off",
+     "d": "DontPayFull (Dec 18 copy): designer accessories and BP apparel up to 90% (to Dec 25); Madewell up to 80% and men\u2019s up to 85% (to Dec 24); crossbody bags, footwear, clearance bags up to 85% and Timberland up to 80% (to Dec 22); women\u2019s handbags up to 75% (now to Dec 27, was Dec 19)",
      "end": "2026-12-22",
-     "et": "Dec 22–27, 2026 (DontPayFull)"
+     "et": "Dec 22\u201327, 2026 (DontPayFull)"
     }
    ],
    "codes": [
     {
      "c": "EMPLOYEE",
      "d": "20% off",
-     "n": "Coupert: now “expires soon”, saved 1 day before its Dec 19 copy; Capital One Shopping 1,272 uses, avg $32.34 saved. DontPayFull lists it as expired Aug 2026; name suggests staff only",
+     "n": "Coupert Top Pick, \u201cexpires soon\u201d, saved 2 days before; Capital One Shopping 1,335 uses, avg $31.00 saved, last used 8 h before. DontPayFull lists it as expired Aug 2026; name suggests staff only",
      "soon": true
     },
     {
      "c": "COOL",
-     "d": "Free gift with $39.50 Lancôme purchase",
-     "n": "Not verified; Coupert expiry moved to Dec 21 (Lancôme only)",
-     "end": "2026-12-21"
+     "d": "Free gift with $39.50 Lanc\u00f4me purchase",
+     "n": "Not verified; Coupert expiry moved to Dec 22 (was Dec 21; Lanc\u00f4me only)",
+     "end": "2026-12-22"
     },
     {
      "c": "NATALIE20",
@@ -1112,7 +1088,7 @@
     {
      "c": "KR17",
      "d": "17% off some in-stock items",
-     "n": "Coupert, not verified, “expires soon”",
+     "n": "Coupert, not verified, \u201cexpires soon\u201d",
      "soon": true
     },
     {
@@ -1123,13 +1099,13 @@
     {
      "c": "NORDSTROM",
      "d": "$40 off with Nordstrom credit card",
-     "n": "Coupert “expires soon”; card only; the homepage offers new cardmembers $40 off",
+     "n": "Coupert \u201cexpires soon\u201d; card only; the homepage offers new cardmembers $40 off",
      "soon": true
     },
     {
      "c": "SCREEN15",
      "d": "15% off premium collections",
-     "n": "Not verified; DontPayFull’s Dec 19 activity log lists SCREEN15 as expired Nov 11, so test in cart"
+     "n": "Not verified; DontPayFull\u2019s Dec 19 activity log lists SCREEN15 as expired Nov 11, so test in cart"
     },
     {
      "c": "AMPYD",
@@ -1159,13 +1135,13 @@
     {
      "c": "FEB10OFF",
      "d": "$10 off",
-     "n": "Not verified, “expires soon” (February name, test in cart)",
+     "n": "Not verified, \u201cexpires soon\u201d (February name, test in cart)",
      "soon": true
     },
     {
      "c": "RZUGYMR",
      "d": "Discount not stated (shown at checkout)",
-     "n": "Capital One Shopping (Dec 19 copy): 2,680 uses, avg $22.18 saved"
+     "n": "Capital One Shopping (Dec 20 check): 2,633 uses, avg $22.34 saved, last used 8 h before"
     }
    ]
   },
@@ -1176,14 +1152,14 @@
    "hosts": [
     "uspoloassn.com"
    ],
-   "status": "going",
-   "change": "No change: homepage (clearance up to 75%, free shipping $100+), DontPayFull, Coupert, Rakuten (9%) and SimplyCodes show the same offers, codes and dates. Extra 25% off sitewide, clearance end date (DontPayFull) and 16DEAL end Dec 20",
+   "status": "changed",
+   "change": "DontPayFull moved clearance up to 75% to Dec 21 and undated the extra 25% sitewide; Coupert dropped A20-AHE9FK, A20-EKYXA3, FESTIVE15, BTS20 and WINTER25 and added FALL20 and bq3446. 16DEAL ends today; clearance up to 75% and 20% military/student offer end Dec 21",
    "offers": [
     {
      "t": "Clearance up to 75% off",
-     "d": "Men, women, kids and accessories; the site gives no end date. DontPayFull’s Dec 19 copy moves its “up to 75% off clearance” deal to Dec 20 (“ends tomorrow”)",
-     "end": "2026-12-20",
-     "et": "Dec 20, 2026 (DontPayFull; site gives none)"
+     "d": "Men, women, kids and accessories; the site gives no end date. DontPayFull\u2019s Dec 20 copy says its \u201cup to 75% off clearance\u201d deal \u201cends tomorrow\u201d (Dec 21)",
+     "end": "2026-12-21",
+     "et": "Dec 21, 2026 (DontPayFull; site gives none)"
     },
     {
      "t": "Free shipping on $100+",
@@ -1192,26 +1168,25 @@
     },
     {
      "t": "Holidays: extra 25% off sitewide + free ground shipping on $100+",
-     "d": "New DontPayFull deal listing (added Dec 19), discount applied at checkout; not seen on the USPA homepage copy (Dec 18, 22:09 UTC)",
-     "end": "2026-12-20",
-     "et": "Dec 20, 2026 (DontPayFull)"
+     "d": "DontPayFull deal listing (added Dec 19), staff-verified 2 h before its Dec 20 copy, which no longer gives an end date (was Dec 20); not seen on the USPA homepage",
+     "et": "Not published (DontPayFull)"
     },
     {
-     "t": "Extra 20% off $125+ · 25% off $175+ · 30% off $225+",
-     "d": "Holiday tiers (GIFT20 / GIFT25 / GIFT30), online only; no longer on the USPA homepage (Dec 18, 22:09 UTC copy), but the codes are still listed by Coupert (GIFT25 and GIFT30 as retailer codes, GIFT30 “expires soon”), Knoji and DontPayFull (staff-verified 14 h before its Dec 19 copy) — test in cart",
+     "t": "Extra 20% off $125+ \u00b7 25% off $175+ \u00b7 30% off $225+",
+     "d": "Holiday tiers (GIFT20 / GIFT25 / GIFT30), online only; no longer on the USPA homepage, but all three codes are listed by Coupert (GIFT30 verified, \u201cexpires soon\u201d), Knoji and DontPayFull (community-verified a day before its Dec 20 copy) \u2014 test in cart",
      "end": "2027-01-16",
      "et": "Jan 16, 2027 (DontPayFull)",
      "code": "GIFT20"
     },
     {
-     "t": "Up to 80% off sitewide · men’s polos up to 75% · dresses up to 75% · clearance up to 85% · women’s clearance up to 85% · accessories and men’s shorts up to 75% · women’s tees and new arrivals up to 70%",
-     "d": "DontPayFull deal listings (Dec 19 copy): up to 80% sitewide to Dec 22, clearance/accessories/shorts/women’s apparel to Dec 23, tees and new arrivals to Dec 24–25, polos to Dec 27, dresses to Dec 28; no code; not confirmed by the site",
+     "t": "Up to 80% off sitewide \u00b7 men\u2019s polos up to 75% \u00b7 dresses up to 75% \u00b7 clearance up to 85% \u00b7 women\u2019s clearance up to 85% \u00b7 accessories and men\u2019s shorts up to 75% \u00b7 women\u2019s tees and new arrivals up to 70%",
+     "d": "DontPayFull deal listings (Dec 20 copy, unchanged): up to 80% sitewide to Dec 22, clearance/accessories/shorts/women\u2019s apparel to Dec 23, tees and new arrivals to Dec 24\u201325, polos to Dec 27, dresses to Dec 28; no code; not confirmed by the site",
      "end": "2026-12-22",
-     "et": "Dec 22–28, 2026 (DontPayFull)"
+     "et": "Dec 22\u201328, 2026 (DontPayFull)"
     },
     {
      "t": "20% off for military, students and first responders",
-     "d": "New Coupert deal listing; ID verification; Coupert also lists 10% off for military, first responders and medical workers to Dec 20",
+     "d": "Coupert deal listing; ID verification; Coupert also lists 10% off for military, first responders and medical workers, and 10% student, both to Dec 20 (today)",
      "end": "2026-12-21",
      "et": "Dec 21, 2026 (Coupert)"
     }
@@ -1220,18 +1195,23 @@
     {
      "c": "A20-5EKLPC",
      "d": "20% off",
-     "n": "Coupert Top Pick, verified Dec 18, 153 users, avg $5.33 saved; DontPayFull community-verified, to Jan 9",
+     "n": "Dropped by Coupert at the 08:10 check (Dec 20); DontPayFull community-verified, 2 confirmations in 30 days, to Jan 9",
      "end": "2027-01-09"
-    },
-    {
-     "c": "A20-AHE9FK",
-     "d": "20% off, all shoppers",
-     "n": "Coupert verified Dec 18, 142 users, avg $5.87 saved"
     },
     {
      "c": "A20-6EATQG",
      "d": "Not stated (same A20- series as the 20% codes)",
-     "n": "Coupert new-codes feed: a shopper saved $54.69 with it a day before its copy; not verified"
+     "n": "Coupert \u201cNew & Working\u201d feed: a shopper saved $54.69 with it 2 days before its copy; not verified"
+    },
+    {
+     "c": "bq3446",
+     "d": "20% off sitewide + free shipping",
+     "n": "New on Coupert (Dec 20); not verified, no date"
+    },
+    {
+     "c": "FALL20",
+     "d": "20% off $125+, online only",
+     "n": "New on Coupert (Dec 20); not verified, no date; fall name, likely stale"
     },
     {
      "c": "A20-TJAQHI",
@@ -1240,38 +1220,21 @@
      "end": "2027-01-09"
     },
     {
-     "c": "FESTIVE15",
-     "d": "Extra 15% off select styles, “limited time”",
-     "n": "Not verified, “expires soon”",
-     "soon": true
-    },
-    {
-     "c": "A20-EKYXA3",
-     "d": "20% off, all shoppers",
-     "n": "Coupert, 154 users, avg $6.12 saved, saved 13 h before its copy; “expires soon”",
-     "soon": true
-    },
-    {
-     "c": "BTS20",
-     "d": "20% off, all shoppers",
-     "n": "Not verified; Coupert shows it used 2 days before its copy"
-    },
-    {
      "c": "uspa35",
      "d": "35% off $125+",
-     "n": "Coupert verified Dec 18–19 (as USPA35, $125 minimum, 8 users); Knoji 35% off $125+ at 100%, used 5 h before its copy; DontPayFull community-verified, to Jan 9",
+     "n": "Coupert Top Pick, verified, used Dec 19\u201320 (as USPA35, $125 minimum, 12 users); Knoji 35% off $125+ at 100%, used 4 h before its copy; DontPayFull 3 confirmed, 1 not working, to Jan 9",
      "end": "2027-01-09"
     },
     {
      "c": "BFCM30",
-     "d": "30% off, excludes doorbusters",
-     "n": "DontPayFull: community-verified Dec 19; expiry Jan 9; Black Friday name, so test in cart",
+     "d": "30% off sitewide, online only, excludes doorbusters",
+     "n": "DontPayFull: community-verified a day before its Dec 20 copy (31 verifications); expiry Jan 9; Black Friday name, so test in cart",
      "end": "2027-01-09"
     },
     {
      "c": "GIFT20",
      "d": "Extra 20% off $125+",
-     "n": "No longer on the USPA homepage or Coupert; Knoji 20% off $125+ at 100% (Dec 17 copy); DontPayFull staff-verified 14 h before its Dec 19 copy, expiry Jan 16, 2027",
+     "n": "No longer on the USPA homepage; back on Coupert (\u201cexpires soon\u201d, saved 3 days before its copy); Knoji 20% off $125+ at 100%; DontPayFull community-verified a day before its Dec 20 copy, expiry Jan 16, 2027",
      "end": "2027-01-16"
     },
     {
@@ -1283,13 +1246,13 @@
     {
      "c": "GIFT30",
      "d": "30% off orders $225+",
-     "n": "Coupert lists it as a retailer code (no longer marked verified), “expires soon”; no longer on the USPA homepage; Knoji community code (30% off $225+); DontPayFull expiry Jan 16, 2027",
+     "n": "Coupert verified again (Dec 20), \u201cexpires soon\u201d; no longer on the USPA homepage; Knoji community code (30% off $225+); DontPayFull expiry Jan 16, 2027",
      "end": "2027-01-16"
     },
     {
      "c": "PERK26",
      "d": "26% off storewide",
-     "n": "Coupert verified Dec 18 (132 users, avg $36.54); Knoji 26% storewide at 100%, used 1 h before its copy; DontPayFull expiry Jan 9",
+     "n": "Coupert verified, saved Dec 19 (16 users); Knoji 26% storewide at 100%, used 16 h before its copy; DontPayFull expiry Jan 9",
      "end": "2027-01-09"
     },
     {
@@ -1307,7 +1270,7 @@
     {
      "c": "16DEAL",
      "d": "16% off + free shipping over $75",
-     "n": "Coupert verified; expiry moved to Dec 20 (was Dec 18)",
+     "n": "Coupert \u201cexpires soon\u201d, table expiry Dec 20 (today); no longer marked verified",
      "end": "2026-12-20"
     },
     {
@@ -1316,14 +1279,9 @@
      "n": "Coupert, not verified, no details; looks like an influencer code, test in cart"
     },
     {
-     "c": "WINTER25",
-     "d": "25% off",
-     "n": "Not verified"
-    },
-    {
      "c": "83RGMB",
-     "d": "15% off sitewide, “today only”, no stacking",
-     "n": "Not on Coupert; DontPayFull (added Dec 9), can’t be combined, expiry Jan 16, 2027; not verified",
+     "d": "15% off sitewide, \u201ctoday only\u201d, no stacking",
+     "n": "Not on Coupert; DontPayFull (added Dec 9), can\u2019t be combined, expiry Jan 16, 2027; not verified",
      "end": "2027-01-16"
     },
     {
@@ -1335,19 +1293,19 @@
     {
      "c": "USPA15",
      "d": "15% off $100+",
-     "n": "Coupert verified Dec 18, 89 users, avg $10.41; Knoji 15% off $100+ at 100%, used 2 weeks before (matched by discount); DontPayFull community-verified, to Jan 16, 2027",
+     "n": "Coupert verified, saved Dec 18; Knoji 15% off $100+ at 100%, used 2 weeks before (matched by discount); DontPayFull community-verified, to Jan 16, 2027",
      "end": "2027-01-16"
     },
     {
      "c": "AH57KH",
      "d": "$15 off solid polo shirts + free shipping",
-     "n": "Not verified, “expires soon”",
+     "n": "Not verified, \u201cexpires soon\u201d",
      "soon": true
     },
     {
      "c": "FREESHIP",
      "d": "Free shipping on the order",
-     "n": "Not verified, “expires soon” (also REFUND and 6RT9J9)",
+     "n": "Not verified, \u201cexpires soon\u201d (also REFUND and 6RT9J9)",
      "soon": true
     }
    ]
@@ -1360,16 +1318,17 @@
     "dkny.com"
    ],
    "status": "changed",
-   "change": "Homepage now says today is the last day to choose Express 3 Day shipping for delivery by Dec 24; Holiday Sale 30–60% and codes unchanged. Express 3-day cutoff for Dec 24 delivery is today; Coupert’s TAKE50 “ends in 24 hours”",
+   "change": "Express 3-day Christmas cutoff passed; Coupert: TAKE50 no longer \u201cends in 24 hours\u201d, 5SM2 now 15% off, AA99 dropped, TAKE5O and MM36 added. Holiday Sale 30\u201360% unchanged.",
    "offers": [
     {
-     "t": "Holiday Sale: 30–60% off",
-     "d": "Sitewide markdowns; many items shown at 50–60% off. Capital One Shopping: “expires in 10 days” (14:10 check); DontPayFull (Dec 19): up to 60% off all styles to Dec 29, Holiday Sale bags, shoes and accessories to Jan 6",
+     "t": "Holiday Sale: 30\u201360% off",
+     "d": "Sitewide markdowns; many items shown at 50\u201360% off. Capital One Shopping: \u201cexpires in 10 days\u201d (14:10 check); DontPayFull (Dec 19): up to 60% off all styles to Dec 29, Holiday Sale bags, shoes and accessories to Jan 6",
+     "end": "2026-12-29",
      "et": "Not published (~Dec 29 per Capital One Shopping)"
     },
     {
      "t": "Free shipping on $75+",
-     "d": "Homepage (Dec 19 copy): today is the last day to select Express 3 Day shipping for delivery by 12/24",
+     "d": "The Express 3 Day cutoff for delivery by 12/24 was Dec 19 (homepage); Coupert now cites priority 2-day shipping for delivery by 12/24",
      "et": "Ongoing"
     },
     {
@@ -1378,35 +1337,35 @@
      "et": "Not published"
     },
     {
-     "t": "Women’s coats up to 70% · all styles up to 60% · select styles up to 70% · footwear up to 70% · discounted styles up to 70% · sale bags up to 65% · select pants up to 60% · sale outerwear and sweaters up to 60%",
-     "d": "DontPayFull deal listings (Dec 19 copy): select styles to Dec 22, discounted styles and pants to Dec 26, footwear and bags to Dec 27, coats to Dec 28 (was Dec 19), all styles to Dec 29, sale styles to Jan 8; Coupert also lists 70% off clearance and 35% off sale styles (“expires soon”); not confirmed by the site",
+     "t": "Women\u2019s coats up to 70% \u00b7 all styles up to 60% \u00b7 select styles up to 70% \u00b7 footwear up to 70% \u00b7 discounted styles up to 70% \u00b7 sale bags up to 65% \u00b7 select pants up to 60% \u00b7 sale outerwear and sweaters up to 60%",
+     "d": "DontPayFull deal listings (Dec 19 copy): select styles to Dec 22, discounted styles and pants to Dec 26, footwear and bags to Dec 27, coats to Dec 28 (was Dec 19), all styles to Dec 29, sale styles to Jan 8; Coupert also lists 70% off clearance and 35% off sale styles (\u201cexpires soon\u201d); not confirmed by the site",
      "end": "2026-12-22",
-     "et": "Dec 22, 2026 – Jan 8, 2027 (DontPayFull)"
+     "et": "Dec 22, 2026 \u2013 Jan 8, 2027 (DontPayFull)"
     }
    ],
    "codes": [
     {
      "c": "EXTRA10-DKNYBKATJH",
      "d": "Extra 10% off sitewide",
-     "n": "Top Pick; Coupert verified Dec 18 (88 users, avg $8.26); DontPayFull staff-verified 4 h before its Dec 17 copy, to Jan 9",
+     "n": "Top Pick; Coupert verified Dec 19 and minutes before its latest copy (117 users, avg $7.27); DontPayFull staff-verified 4 h before its Dec 17 copy, to Jan 9",
      "end": "2027-01-09"
     },
     {
      "c": "EMP40",
      "d": "40% off storewide",
-     "n": "Coupert verified Dec 18 (34 users), “expires soon”; DontPayFull community-verified 4 h before its Dec 17 copy (9 confirmations), no expiry",
+     "n": "Coupert saved Dec 19 (16 users, avg $33.94), \u201cexpires soon\u201d; DontPayFull community-verified 4 h before its Dec 17 copy (9 confirmations), no expiry",
      "soon": true
     },
     {
      "c": "GIFT30",
      "d": "30% off eligible orders",
-     "n": "Coupert verified Dec 18 (110 users, avg $33.34); on Honey (verified, worked 12 h before, 3 uses); DontPayFull (Dec 19) describes it as up to 60% + extra 30%, expiry Jan 16, 2027",
+     "n": "Coupert verified Dec 19 (125 users, avg $23.86); on Honey (verified, worked 12 h before, 3 uses); DontPayFull (Dec 19) describes it as up to 60% + extra 30%, expiry Jan 16, 2027",
      "end": "2027-01-16"
     },
     {
      "c": "PREVIEW20",
      "d": "20% off any order",
-     "n": "Coupert verified (126 users), “expires soon”; DontPayFull’s masked “…IEW20” used 20 h before, to Jan 9",
+     "n": "Coupert, saved 2 days before its copy, \u201cexpires soon\u201d; DontPayFull\u2019s masked \u201c\u2026IEW20\u201d used 20 h before, to Jan 9",
      "end": "2027-01-09"
     },
     {
@@ -1435,20 +1394,25 @@
     {
      "c": "FLASH",
      "d": "Extra 30% off all orders",
-     "n": "Not verified, used 8 h before DontPayFull’s Dec 17 copy; expiry Jan 14",
+     "n": "Not verified, used 8 h before DontPayFull\u2019s Dec 17 copy; expiry Jan 14",
      "end": "2027-01-14"
     },
     {
      "c": "TAKE50",
      "d": "50% off, $99 minimum",
-     "n": "Coupert verified (63 users), Best Verified box still says “ends in 24 hours” (no date); DontPayFull expiry now Jan 16; SimplyCodes 50% storewide at 100%, used 2 h before its latest copy (text hidden; matched by discount)",
+     "n": "Coupert verified retailer code (63 users, used 3 days before its copy), no longer says \u201cends in 24 hours\u201d; DontPayFull expiry now Jan 16; SimplyCodes 50% storewide at 100%, used 2 h before its latest copy (text hidden; matched by discount)",
      "end": "2027-01-16"
     },
     {
      "c": "5SM2",
-     "d": "5% off, all shoppers",
-     "n": "Coupert verified (14 users), “expires soon”",
+     "d": "15% off (was listed as 5%)",
+     "n": "Coupert, used 2 days before its copy, \u201cexpires soon\u201d",
      "soon": true
+    },
+    {
+     "c": "TAKE5O",
+     "d": "5% off",
+     "n": "New on Coupert (Dec 20), verified a day before its copy; ends in the letter O, not zero"
     },
     {
      "c": "OFF15053ZTDP5V",
@@ -1456,10 +1420,9 @@
      "n": "Not verified"
     },
     {
-     "c": "AA99",
+     "c": "MM36",
      "d": "Amount not stated",
-     "n": "Not verified, “expires soon”",
-     "soon": true
+     "n": "New on Coupert (Dec 20), found on social media 3 days before its copy; not verified"
     },
     {
      "c": "SPARK40",
@@ -1481,8 +1444,8 @@
     "karllagerfeld.com",
     "karllagerfeldparis.com"
    ],
-   "status": "changed",
-   "change": "Minor: DontPayFull now shows its men’s sale clothing deal undated and FALL30 with 27 verifications; SimplyCodes’ verified Paris codes used 14–15 h ago. Sites unchanged: US Flash Sale up to 50% + extra 15%, Paris Holiday Sale 30–60%",
+   "status": "going",
+   "change": "No change: US Flash Sale up to 50% + extra 15%, Paris Holiday Sale 30\u201360%; DontPayFull, Honey and Capital One Shopping unchanged; BFCM50 to Dec 24.",
    "offers": [
     {
      "t": "Flash Sale: up to 50% off + extra 15% off",
@@ -1490,15 +1453,15 @@
      "et": "Not published"
     },
     {
-     "t": "Karl Lagerfeld Paris: Holiday Sale 30–60% off",
+     "t": "Karl Lagerfeld Paris: Holiday Sale 30\u201360% off",
      "d": "Separate US brand site; free shipping $99+; the standard Dec 18 cutoff has passed, so choose express 3-day shipping for delivery by Dec 24. Reconfirmed Dec 19",
      "et": "Not published"
     },
     {
-     "t": "Karl Lagerfeld Paris: up to 60% off sale · bags up to 70% · shoes up to 50% · women’s outerwear up to 65–70% · men’s tops and women’s fashion up to 70% · satchels up to 60% · men’s sale clothing up to 65% · men’s sale shoes up to 55%",
-     "d": "DontPayFull deal listings (Dec 19, 08:13 UTC copy), staff-verified: men’s sale shoes and women’s outerwear to Dec 23, sale items, men’s tops and women’s fashion to Dec 24, satchels Dec 26, bags and shoes Dec 27; men’s sale clothing undated; no code; not confirmed by the site",
+     "t": "Karl Lagerfeld Paris: up to 60% off sale \u00b7 bags up to 70% \u00b7 shoes up to 50% \u00b7 women\u2019s outerwear up to 65\u201370% \u00b7 men\u2019s tops and women\u2019s fashion up to 70% \u00b7 satchels up to 60% \u00b7 men\u2019s sale clothing up to 65% \u00b7 men\u2019s sale shoes up to 55%",
+     "d": "DontPayFull deal listings (Dec 19, 08:13 UTC copy), staff-verified: men\u2019s sale shoes and women\u2019s outerwear to Dec 23, sale items, men\u2019s tops and women\u2019s fashion to Dec 24, satchels Dec 26, bags and shoes Dec 27; men\u2019s sale clothing undated; no code; not confirmed by the site",
      "end": "2026-12-23",
-     "et": "Dec 23–27, 2026 (DontPayFull)"
+     "et": "Dec 23\u201327, 2026 (DontPayFull)"
     }
    ],
    "codes": [
@@ -1511,12 +1474,12 @@
     {
      "c": "FRIEND40",
      "d": "Paris site: 40% off",
-     "n": "Capital One Shopping, no uses or expiry shown; DontPayFull staff-verified (34 verifications), proofs Oct–Nov"
+     "n": "Capital One Shopping, no uses or expiry shown; DontPayFull staff-verified (34 verifications), proofs Oct\u2013Nov"
     },
     {
      "c": "KARL30",
      "d": "Paris site: 30% off sitewide",
-     "n": "DontPayFull community-verified “today” (proof recorded Dec 19, “still live”); Honey’s only listed code (“recently” found active)"
+     "n": "DontPayFull community-verified \u201ctoday\u201d (proof recorded Dec 19, \u201cstill live\u201d); Honey\u2019s only listed code (\u201crecently\u201d found active)"
     },
     {
      "c": "EXTRA10-KLPKBKATJH",
@@ -1541,12 +1504,12 @@
     {
      "c": "CYBER",
      "d": "Paris site: 30% off sitewide + free shipping",
-     "n": "Used 3 h before DontPayFull’s Dec 19 copy; no verification label or expiry; Cyber name, test in cart"
+     "n": "Used 3 h before DontPayFull\u2019s Dec 19 copy; no verification label or expiry; Cyber name, test in cart"
     },
     {
      "c": "PGIFT",
      "d": "Paris site: 40% off (details say 25%)",
-     "n": "Used 8 h before DontPayFull’s Dec 19 copy; not verified, no expiry"
+     "n": "Used 8 h before DontPayFull\u2019s Dec 19 copy; not verified, no expiry"
     }
    ]
   },
@@ -1557,12 +1520,12 @@
    "hosts": [
     "columbia.com"
    ],
-   "status": "going",
-   "change": "No change: site still shows End of Season Sale up to 50% off and EXTRA20; DontPayFull deals to Dec 23–27 unchanged. THIRSTY15 ends today (activity log)",
+   "status": "changed",
+   "change": "THIRSTY15 removed (valid through Dec 19); End of Season Sale up to 50% off, EXTRA20 and DontPayFull deals to Dec 23\u201327 unchanged.",
    "offers": [
     {
      "t": "Holiday deals up to 50% off",
-     "d": "Site copy reads “End of Season Sale, up to 50% off essential gear”; DontPayFull lists up to 55% off clothing, shoes and gear to Dec 27 (staff-verified 19 h before its Dec 19 copy); DealNews dates the sale through Dec 25",
+     "d": "Site copy reads \u201cEnd of Season Sale, up to 50% off essential gear\u201d; DontPayFull lists up to 55% off clothing, shoes and gear to Dec 27 (staff-verified 19 h before its Dec 19 copy); DealNews dates the sale through Dec 25",
      "end": "2026-12-25",
      "et": "Dec 25, 2026 (DealNews); Dec 27 (DontPayFull)"
     },
@@ -1573,13 +1536,13 @@
     },
     {
      "t": "Extra 20% off sale styles",
-     "d": "Banner on an undated copy of the official sale page (may be stale); “terms apply”, terms not shown; served again at the 14:10 check",
+     "d": "Banner on an undated copy of the official sale page (may be stale); \u201cterms apply\u201d, terms not shown; served again at the 14:10 check",
      "et": "Not published",
      "code": "EXTRA20"
     },
     {
      "t": "Up to 40% off select styles",
-     "d": "Rakuten (holiday page at the 12:10 check) adds free shipping for members; no date; not shown on Rakuten’s 14:10 copy",
+     "d": "Rakuten (holiday page at the 12:10 check) adds free shipping for members; no date; not shown on Rakuten\u2019s 14:10 copy",
      "et": "Not published"
     },
     {
@@ -1588,8 +1551,8 @@
      "et": "Not published"
     },
     {
-     "t": "Up to 55% off women’s jackets · up to 40% off women’s clothing and gear",
-     "d": "DontPayFull deal listings (Dec 19 copy), staff-verified 18–19 h before; no code",
+     "t": "Up to 55% off women\u2019s jackets \u00b7 up to 40% off women\u2019s clothing and gear",
+     "d": "DontPayFull deal listings (Dec 19 copy), staff-verified 18\u201319 h before; no code",
      "end": "2026-12-27",
      "et": "Dec 27, 2026 (DontPayFull)"
     },
@@ -1600,8 +1563,8 @@
      "et": "Dec 27, 2026 (DontPayFull)"
     },
     {
-     "t": "Men’s apparel up to 55% · flannel up to 60% · women’s ski/snow and outdoor gear up to 55% · women’s jackets and apparel 22% off · kids’ sale up to 30%",
-     "d": "DontPayFull deal listings (Dec 19 copy), staff-verified 2–4 days before; no code; kids’ to Dec 25",
+     "t": "Men\u2019s apparel up to 55% \u00b7 flannel up to 60% \u00b7 women\u2019s ski/snow and outdoor gear up to 55% \u00b7 women\u2019s jackets and apparel 22% off \u00b7 kids\u2019 sale up to 30%",
+     "d": "DontPayFull deal listings (Dec 19 copy), staff-verified 2\u20134 days before; no code; kids\u2019 to Dec 25",
      "end": "2026-12-23",
      "et": "Dec 23, 2026 (DontPayFull)"
     }
@@ -1623,12 +1586,6 @@
      "d": "20% off",
      "n": "Not verified; DontPayFull (Dec 19 copy) activity log, used 4 h before; expires Jan 9, 2027",
      "end": "2027-01-09"
-    },
-    {
-     "c": "THIRSTY15",
-     "d": "15% off one full-price item",
-     "n": "DontPayFull’s Dec 19 copy (masked “…STY15”): card shows no expiry, but its activity log says valid through Dec 19, so it ends today; used 2 days before, one “not working” report in 30 days",
-     "end": "2026-12-19"
     }
    ]
   },
@@ -1640,39 +1597,39 @@
     "michaelkors.com"
    ],
    "status": "changed",
-   "change": "One-day free shipping ended Dec 19, 5:29 am ET (moved to ended); extra 40% to Jan 4 and outlet extra 20% to Dec 26 reconfirmed. DOUBLEDAY, GETREADY, KORSVIP and gift wrap end Dec 20; standard Christmas shipping order-by Dec 20, 11:59 pm ET",
+   "change": "Coupert added 20MORE (extra 20%) and dropped HAPPYFALL; extra 40% to Jan 4 and outlet extra 20% to Dec 26 unchanged. DOUBLEDAY, GETREADY, KORSVIP, gift wrap and the standard-shipping order-by for Dec 24 delivery (11:59 pm ET) end today",
    "offers": [
     {
      "t": "The Big Winter Sale: extra 40% off sale styles",
-     "d": "Items tagged “Extra 40% off, prices as marked”; not outlet, Collection or full price; can’t be combined",
+     "d": "Items tagged \u201cExtra 40% off, prices as marked\u201d; not outlet, Collection or full price; can\u2019t be combined",
      "end": "2027-01-04",
-     "et": "Jan 4, 2027 · 5:29 am ET"
+     "et": "Jan 4, 2027 \u00b7 5:29 am ET"
     },
     {
      "t": "Outlet: extra 20% off already-reduced styles",
-     "d": "Items labeled “Extra 20% off outlet, prices as marked”; outlet stores and outlet site, US and Canada. Outlet extra 20% (“Beat The Chill”) on the homepage and official terms at the 14:10 check",
+     "d": "Items labeled \u201cExtra 20% off outlet, prices as marked\u201d; outlet stores and outlet site, US and Canada. Outlet extra 20% on the homepage and official terms at the 08:10 check (Dec 20)",
      "end": "2026-12-26",
-     "et": "Dec 26 · 5:29 am ET"
+     "et": "Dec 26 \u00b7 5:29 am ET"
     },
     {
      "t": "10% off for students (UNiDAYS)",
-     "d": "One eligible purchase; US students; not Collection or fragrance; verification required. Official terms give no end date (Coupert’s table shows Dec 25)",
+     "d": "One eligible purchase; US students; not Collection or fragrance; verification required. Official terms give no end date (Coupert\u2019s table shows Dec 25)",
      "et": "Not published"
     },
     {
-     "t": "Up to 75% off handbags on sale · BOGO 50% off charm bracelets",
-     "d": "Coupert deal listings, not on the official terms; also up to 40% off select women’s apparel, up to 35% off heeled sandals, 30% off winter essentials and signature print scarves, 25% off select crossbodies, 20% off men’s polos (most “expires soon”)",
+     "t": "Up to 75% off handbags on sale \u00b7 BOGO 50% off charm bracelets",
+     "d": "Coupert deal listings, not on the official terms; also up to 40% off select women\u2019s apparel, up to 35% off heeled sandals, 30% off winter essentials and signature print scarves, 25% off select crossbodies, 20% off men\u2019s polos (most \u201cexpires soon\u201d)",
      "et": "Not published"
     },
     {
-     "t": "Crossbody handbags up to 77% · totes up to $200 off · final sale up to 85% · women’s sneakers up to 80% · sandals up to 75% · ballet flats/loafers up to 60% · men’s up to 50–55% · women’s styles and totes/crossbodies up to 65%",
-     "d": "DontPayFull deal listings (Dec 19 copy), staff-verified: final sale ends Dec 23; sneakers, sandals, ballet flats and men’s Dec 25; women’s styles and totes/crossbodies Dec 26; crossbodies 77% Dec 27; totes Dec 28",
+     "t": "Crossbody handbags up to 77% \u00b7 totes up to $200 off \u00b7 final sale up to 85% \u00b7 women\u2019s sneakers up to 80% \u00b7 sandals up to 75% \u00b7 ballet flats/loafers up to 60% \u00b7 men\u2019s up to 50\u201355% \u00b7 women\u2019s styles and totes/crossbodies up to 65%",
+     "d": "DontPayFull deal listings (Dec 19 copy), staff-verified: final sale ends Dec 23; sneakers, sandals, ballet flats and men\u2019s Dec 25; women\u2019s styles and totes/crossbodies Dec 26; crossbodies 77% Dec 27; totes Dec 28",
      "end": "2026-12-23",
-     "et": "Dec 23–28, 2026 (DontPayFull)"
+     "et": "Dec 23\u201328, 2026 (DontPayFull)"
     },
     {
      "t": "Free gift wrapping",
-     "d": "KORSVIP Backstage tier and above; Coupert deal listing, “expires soon”",
+     "d": "KORSVIP Backstage tier and above; Coupert deal listing, \u201cexpires soon\u201d",
      "end": "2026-12-20",
      "et": "Dec 20, 2026 (Coupert)"
     }
@@ -1681,31 +1638,31 @@
     {
      "c": "DOUBLESDAY",
      "d": "Extra 12% off tagged outlet items (online outlet), stacks with extra 20%",
-     "n": "Doubles Day officially closed Dec 14 · 5:29 am ET; DontPayFull community-verified 6 days before its Dec 19 copy, expires Jan 16 — test in cart",
+     "n": "Doubles Day officially closed Dec 14 \u00b7 5:29 am ET; DontPayFull community-verified 6 days before its Dec 19 copy, expires Jan 16 \u2014 test in cart",
      "end": "2027-01-16"
     },
     {
      "c": "STAYWARM",
      "d": "Free ground shipping on all orders",
-     "n": "Not verified, “expires soon”; the official one-day free shipping it matched ended Dec 19 · 5:29 am ET — test in cart",
+     "n": "Not verified, \u201cexpires soon\u201d; the official one-day free shipping it matched ended Dec 19 \u00b7 5:29 am ET \u2014 test in cart",
      "soon": true
     },
     {
      "c": "GETREADY",
      "d": "30% off select full price, KORSVIP members",
-     "n": "Not verified, “expires soon”; Coupert table expires Dec 20",
+     "n": "Not verified, \u201cexpires soon\u201d; Coupert table expires Dec 20 (today)",
      "end": "2026-12-20"
     },
     {
      "c": "TAKE15",
      "d": "Extra 15% off",
-     "n": "Coupert, no verification; “expires soon”",
+     "n": "Coupert, no verification; \u201cexpires soon\u201d",
      "soon": true
     },
     {
      "c": "DOUBLEDAY",
      "d": "Extra 20% + 12% (outlet)",
-     "n": "DontPayFull (Dec 19 copy): staff-verified, “ends tomorrow”, expires Dec 20; variant of DOUBLESDAY, which officially ended Dec 14 — test in cart",
+     "n": "DontPayFull (Dec 19 copy): staff-verified, expires Dec 20 (today); variant of DOUBLESDAY, which officially ended Dec 14 \u2014 test in cart",
      "end": "2026-12-20"
     },
     {
@@ -1717,13 +1674,13 @@
     {
      "c": "LOVEMOM",
      "d": "25% off the order",
-     "n": "DontPayFull: used 11 h before its Dec 19 copy, expires Dec 26; proofs are from Apr–May 2026; not confirmed by Michael Kors, likely stale",
+     "n": "DontPayFull: used 11 h before its Dec 19 copy, expires Dec 26; proofs are from Apr\u2013May 2026; not confirmed by Michael Kors, likely stale",
      "end": "2026-12-26"
     },
     {
      "c": "KORSVIP",
      "d": "Free shipping on sneakers",
-     "n": "Not verified, “expires soon”; Coupert expires Dec 20",
+     "n": "Not verified, \u201cexpires soon\u201d; Coupert expires Dec 20",
      "end": "2026-12-20"
     },
     {
@@ -1740,32 +1697,32 @@
     },
     {
      "c": "DAD25",
-     "d": "25% off men’s apparel",
-     "n": "Mixed reports (1 working, 1 not), last confirmed Jun 6, though used 8 h before DontPayFull’s Dec 19 copy; expires Jan 9, 2027; likely stale",
+     "d": "25% off men\u2019s apparel",
+     "n": "Mixed reports (1 working, 1 not), last confirmed Jun 6, though used 8 h before DontPayFull\u2019s Dec 19 copy; expires Jan 9, 2027; likely stale",
      "end": "2027-01-09"
     },
     {
-     "c": "HAPPYFALL",
-     "d": "20% off clearance items",
-     "n": "Not verified, “expires soon”, no date; fall name, likely stale",
-     "soon": true
+     "c": "20MORE",
+     "d": "Extra 20% off",
+     "n": "New on Coupert (Dec 20); not verified, no expiry; may mirror the outlet extra 20% (to Dec 26) \u2014 test in cart",
+     "end": "2026-12-26"
     },
     {
      "c": "MERRY",
      "d": "25% off full-price items",
-     "n": "Coupert Top Pick, no verification; “expires soon”, no date",
+     "n": "Coupert Top Pick, no verification; \u201cexpires soon\u201d, no date",
      "soon": true
     },
     {
      "c": "SCORE",
      "d": "10% off select outlet styles",
-     "n": "Not verified; Coupert “expires soon”, no date",
+     "n": "Not verified; Coupert \u201cexpires soon\u201d, no date",
      "soon": true
     },
     {
      "c": "MSM26",
      "d": "Coupert claims 72% off",
-     "n": "Not verified; Coupert’s own text says “holiday sheet sets” (a Macy’s bedding code), treat with caution"
+     "n": "Not verified; Coupert\u2019s own text says \u201choliday sheet sets\u201d (a Macy\u2019s bedding code), treat with caution"
     },
     {
      "c": "RINE6CAT",
@@ -1781,18 +1738,25 @@
    "hosts": [
     "gapfactory.com"
    ],
-   "status": "going",
-   "change": "No change: Winter Surprise Sale (60% off + extra 10%) and extra 65% off clearance still on the homepage, undated; codes unchanged. GGRBONUS ends today; LUXE, military 10% and DontPayFull’s holiday-apparel deals end Dec 20",
+   "status": "changed",
+   "change": "Homepage dropped the Winter Surprise Sale and extra 65% clearance (ended); now shows women\u2019s sale 50\u201370% + extra 15%, extra 60% off clearance and 70% off gift doorbusters. Coupert adds GFBIG and GFCHILLY, moves LUXE to Dec 22; GGRBONUS, GFBONUS, GFGREAT removed. DontPayFull\u2019s holiday apparel, women\u2019s, toddler girl and sweat-set deals end today; men\u2019s and boys\u2019 Dec 21",
    "offers": [
     {
-     "t": "Winter Surprise Sale: 60% off everything + extra 10% off",
-     "d": "Including new arrivals and clearance; applied at checkout; exclusions apply. Still on the homepage’s Dec 19, 03:54 UTC copy; Gap Factory gives no end date; DontPayFull’s new Dec 19 copy no longer dates it to today, and Rakuten dropped its “ends today” listing",
+     "t": "Women\u2019s sale 50\u201370% off + extra 15% off",
+     "d": "New on the homepage (08:10 check); discount applied at checkout; exclusions apply; no end date; DontPayFull dates its women\u2019s up to 60% listing to Dec 20",
      "et": "Not published"
     },
     {
-     "t": "Extra 65% off clearance",
-     "d": "Applied at checkout; exclusions apply. Still on the homepage’s Dec 19 copy; Gap Factory gives no end date; DontPayFull now lists extra 60% off clearance to Dec 23 instead of dating this to today",
-     "et": "Not published"
+     "t": "Extra 60% off clearance",
+     "d": "New on the homepage (replaces extra 65%); applied at checkout; exclusions apply; no end date on the site; DontPayFull dates it Dec 23",
+     "end": "2026-12-23",
+     "et": "Dec 23, 2026 (DontPayFull)"
+    },
+    {
+     "t": "70% off last-minute gifts (Doorbusters)",
+     "d": "New on the homepage; exclusions apply; no end date on the site; Honey lists it undated; DontPayFull dates it Dec 23",
+     "end": "2026-12-23",
+     "et": "Dec 23, 2026 (DontPayFull)"
     },
     {
      "t": "Bonus $10 eGift card with $100+ in eGift cards",
@@ -1802,56 +1766,55 @@
     },
     {
      "t": "Free shipping $50+ for members",
-     "d": "Encore members; “order today to get your gifts by 12/24”",
+     "d": "Encore members; \u201corder today to get your gifts by 12/24\u201d; Coupert dates its listing Dec 25",
      "et": "Ongoing"
     },
     {
      "t": "Extra 15% off",
-     "d": "Code ends in “QCQ” (full code hidden); carried from Dec 14 check. Rakuten’s holiday page no longer lists its extra 15% off (Get Code)",
+     "d": "Code ends in \u201cQCQ\u201d (full code hidden); carried from Dec 14 check. Rakuten\u2019s holiday page no longer lists its extra 15% off (Get Code)",
      "end": "2027-01-04",
      "et": "Jan 4, 2027 (everysaving)"
     },
     {
      "t": "10% off in store for military",
-     "d": "Coupert deal listing; in-store only; Coupert now dates it Dec 20",
-     "end": "2026-12-20",
-     "et": "Dec 20, 2026 (Coupert)"
+     "d": "Coupert deal listing; in-store only; Coupert re-dated it to Dec 22",
+     "end": "2026-12-22",
+     "et": "Dec 22, 2026 (Coupert)"
     },
     {
-     "t": "Up to 70% off + extra 15% off holiday apparel · extra 60% off clearance · women’s and men’s up to 60% · toddler girl and boys’ new styles up to 70% · men’s sweat sets up to 60% · clearance up to 60%",
-     "d": "DontPayFull deal listings (new Dec 19 copy): holiday apparel, women’s, toddler girl and men’s sweat sets to Dec 20; men’s and boys’ new styles to Dec 21; extra 60% off clearance to Dec 23; clearance up to 60% to Dec 25; no code",
+     "t": "Up to 70% off + extra 15% off holiday apparel \u00b7 extra 60% off clearance \u00b7 women\u2019s and men\u2019s up to 60% \u00b7 toddler girl and boys\u2019 new styles up to 70% \u00b7 men\u2019s sweat sets up to 60% \u00b7 clearance up to 60%",
+     "d": "DontPayFull deal listings (new Dec 19 copy): holiday apparel, women\u2019s, toddler girl and men\u2019s sweat sets to Dec 20; men\u2019s and boys\u2019 new styles to Dec 21; extra 60% off clearance to Dec 23; clearance up to 60% to Dec 25; no code",
      "end": "2026-12-20",
-     "et": "Dec 20–25, 2026 (DontPayFull)"
+     "et": "Dec 20\u201325, 2026 (DontPayFull)"
     },
     {
-     "t": "Almost everything 50–70% off · 70% off last-minute gifts",
-     "d": "Honey deal listings (Dec 19), no dates; DontPayFull added 70% off last-minute gifts today, to Dec 23; not on Gap Factory’s homepage copy (03:54 UTC), so possibly the promotion that follows the Winter Surprise Sale",
-     "end": "2026-12-23",
-     "et": "Dec 23, 2026 (DontPayFull, gifts)"
+     "t": "Almost everything 50\u201370% off",
+     "d": "Honey deal listing (Dec 19 copy, carried), no dates; matches the homepage\u2019s 50\u201370% women\u2019s sale",
+     "et": "Not published"
     }
    ],
    "codes": [
     {
      "c": "GFWINTER",
      "d": "Extra 15% off",
-     "n": "Coupert Top Pick, verified, used 2 min before its Dec 19 copy, “expires soon”; Honey top coupon, 1,656 uses, worked 16 min before its Dec 19 copy; DontPayFull (Dec 19): community-verified 7 h before, used Dec 19, expires Dec 22",
+     "n": "Coupert Top Pick, verified, used 2 min before its Dec 19 copy, \u201cexpires soon\u201d; Honey top coupon, 1,656 uses, worked 16 min before its Dec 19 copy; DontPayFull (Dec 19): community-verified 7 h before, used Dec 19, expires Dec 22",
      "end": "2026-12-22"
     },
     {
      "c": "GFCHILLY",
      "d": "Extra 10% off",
-     "n": "New on Honey (Dec 19): verified coupon, also listed as the deal “Extra 10% off purchase with code GFCHILLY”; no use count or date; not on Gap Factory’s site or Coupert"
+     "n": "Now on Coupert: verified, saved 1 h before its copy; Honey (Dec 19): verified, also listed as the deal \u201cExtra 10% off purchase with code GFCHILLY\u201d; not on Gap Factory\u2019s site"
     },
     {
      "c": "GFHEAT",
      "d": "Extra 10% off",
-     "n": "Staff-verified 8 h before DontPayFull’s Dec 19 copy (proof Dec 14); expiry Jan 14",
+     "n": "Staff-verified 8 h before DontPayFull\u2019s Dec 19 copy (proof Dec 14); expiry Jan 14",
      "end": "2027-01-14"
     },
     {
      "c": "MILITARY10",
      "d": "10% off, military",
-     "n": "DontPayFull staff-verified today (Dec 19); Coupert (military only, not gift cards) “expires soon”; no expiry date",
+     "n": "DontPayFull staff-verified today (Dec 19); Coupert (military only, not gift cards) \u201cexpires soon\u201d; no expiry date",
      "soon": true
     },
     {
@@ -1875,68 +1838,57 @@
     {
      "c": "ENCOREVIP",
      "d": "Extra 10% off, Encore members",
-     "n": "New on DontPayFull’s Dec 19 copy: staff-verified, last used Oct 26; expiry Jan 16; members only",
+     "n": "New on DontPayFull\u2019s Dec 19 copy: staff-verified, last used Oct 26; expiry Jan 16; members only",
      "end": "2027-01-16"
     },
     {
      "c": "GFSALE",
      "d": "15% off storewide",
-     "n": "Coupert verified, used 2 min before its Dec 19 copy, “expires soon”; Honey verified, 43 uses, worked 2 h before; DontPayFull: 15% + free shipping (details say 10%), community-verified 7 h before, expiry Jan 16",
+     "n": "Coupert verified, used 2 min before its Dec 19 copy, \u201cexpires soon\u201d; Honey verified, 43 uses, worked 2 h before; DontPayFull: 15% + free shipping (details say 10%), community-verified 7 h before, expiry Jan 16",
      "end": "2027-01-16"
     },
     {
      "c": "ALLFORYOU",
      "d": "15% off storewide",
-     "n": "Coupert verified, used Dec 18; Honey 4,807 uses, worked 7 h before; Knoji’s 15% storewide codes now at 46% health (Dec 16 copy), so no longer counted; DontPayFull community-verified, used Dec 17, expiry Jan 9",
+     "n": "Coupert verified, used Dec 18; Honey 4,807 uses, worked 7 h before; Knoji\u2019s 15% storewide codes now at 46% health (Dec 16 copy), so no longer counted; DontPayFull community-verified, used Dec 17, expiry Jan 9",
      "end": "2027-01-09"
     },
     {
      "c": "EXTRA10",
      "d": "10% off (Coupert)",
-     "n": "Coupert verified, used 1 h before its Dec 19 copy, “expires soon”; Honey 596 uses, worked 4 h before",
-     "soon": true
+     "n": "Coupert now only mentions it in its news feed (no listing); Honey 596 uses, worked 4 h before (Dec 19 copy); DontPayFull\u2019s feed adds a 10% code to Jan 2",
+     "end": "2027-01-02"
     },
     {
      "c": "SALEDAY15",
      "d": "Discount not stated (last saved $2.43)",
-     "n": "Honey: 6,668 uses, worked about 1 h before its copy; not marked verified; Coupert’s activity feed shows a shopper saving $3.24 with it a day before; DontPayFull marks it ended Dec 10"
+     "n": "Honey: 6,668 uses, worked about 1 h before its copy; not marked verified; Coupert\u2019s activity feed shows a shopper saving $3.24 with it a day before; DontPayFull marks it ended Dec 10"
     },
     {
      "c": "BRCARDVIP",
      "d": "25% off (name suggests cardholders)",
-     "n": "Coupert verified, used 1 day before its Dec 19 copy"
-    },
-    {
-     "c": "GGRBONUS",
-     "d": "10% off orders $75+, Gap Good Rewards members",
-     "n": "Not verified, used 2 days before; Coupert still dates it Dec 19 (today)"
+     "n": "Coupert verified, saved 2 days before its Dec 20 copy"
     },
     {
      "c": "GFMORE",
      "d": "Honey: 10% off + free shipping (Coupert says 60% off)",
-     "n": "Back on Coupert, verified, used 1 day before; Honey 794 uses"
+     "n": "Dropped by Coupert again (08:10); Honey verified, 794 uses (Dec 19 copy, carried)"
     },
     {
-     "c": "GFBONUS",
-     "d": "20% off $65+",
-     "n": "Not verified, used 2 days before, “expires soon”",
-     "soon": true
-    },
-    {
-     "c": "GFGREAT",
-     "d": "10% off almost everything",
-     "n": "Not verified, no use data"
+     "c": "GFBIG",
+     "d": "60% off",
+     "n": "New on Coupert (08:10): checkout-verified, saved 3 days before; no date; test in cart"
     },
     {
      "c": "ALLYOURS",
      "d": "20% off clearance",
-     "n": "No longer on Honey; Coupert verified, used 3 days before, “expires soon”; DontPayFull (20% off clearance) expires Dec 29; its site promo left the homepage Dec 13",
+     "n": "No longer on Honey; Coupert verified, used 3 days before, \u201cexpires soon\u201d; DontPayFull (20% off clearance) expires Dec 29; its site promo left the homepage Dec 13",
      "end": "2026-12-29"
     },
     {
      "c": "GF37TCH94",
-     "d": "GapCash: $20 off $50 · $40 off $100 · $60 off $150",
-     "n": "Coupert now unlabelled, “expires soon”; DontPayFull staff-verified 4 days before, expires Jan 16; Knoji $20 off $50 at 88% (carried); may be single-use",
+     "d": "GapCash: $20 off $50 \u00b7 $40 off $100 \u00b7 $60 off $150",
+     "n": "Coupert now unlabelled, \u201cexpires soon\u201d; DontPayFull staff-verified 4 days before, expires Jan 16; Knoji $20 off $50 at 88% (carried); may be single-use",
      "end": "2027-01-16"
     },
     {
@@ -1947,13 +1899,13 @@
     {
      "c": "LUXE",
      "d": "Free shipping, Banana Republic cardholders",
-     "n": "Not verified; Coupert: expires Dec 20",
-     "end": "2026-12-20"
+     "n": "Not verified; Coupert re-dated it to Dec 22",
+     "end": "2026-12-22"
     },
     {
      "c": "BIRTHDAY",
-     "d": "Up to 5% off, birthday only (Coupert)",
-     "n": "Coupert verified, used 13 h before, “expires soon”; Honey 2,157 uses, worked 35 min before; member birthday reward",
+     "d": "50% off, birthday only (Coupert)",
+     "n": "Coupert verified, saved 5 h before, \u201cexpires soon\u201d; Honey 2,157 uses, worked 35 min before; member birthday reward",
      "soon": true
     },
     {
@@ -1964,7 +1916,7 @@
     {
      "c": "GFGOOD",
      "d": "16% off $75+",
-     "n": "Not verified, used 2 days before Coupert’s Dec 19 copy, “expires soon” (Knoji’s 16% off $75 entry is at 42%)",
+     "n": "Not verified, used 2 days before Coupert\u2019s Dec 19 copy, \u201cexpires soon\u201d (Knoji\u2019s 16% off $75 entry is at 42%)",
      "soon": true
     },
     {
@@ -1980,7 +1932,7 @@
     {
      "c": "D7KY96TVXK7Q",
      "d": "20% off + free delivery",
-     "n": "New on Coupert’s Dec 19 copy; not verified, no use data; looks like a single-use code, test in cart"
+     "n": "New on Coupert\u2019s Dec 19 copy; not verified, no use data; looks like a single-use code, test in cart"
     }
    ]
   },
@@ -1991,24 +1943,24 @@
    "hosts": [
     "calvinklein.us"
    ],
-   "status": "going",
-   "change": "No change: 60% off Seasonal Favorites to Dec 23, extra 20% off $100+ to Dec 25; still no codes. 50% off select underwear ends today (Rakuten); standard shipping for Dec 23 delivery by Dec 20",
+   "status": "changed",
+   "change": "50% off select underwear ended; 60% off Seasonal Favorites (site: \u201cEnds Tomorrow\u201d, Dec 23 per coupon sites) and extra 20% off $100+ to Dec 25 continue; still no codes. $5 reward with 2nd-day shipping ends Dec 21",
    "offers": [
     {
-     "t": "60% off Seasonal Favorites (women’s and men’s flash deals)",
-     "d": "New on the homepage; excludes Calvin Klein Collection; calvinklein.us only; not on gift cards or previous purchases. The hero also reads “up to 50% off sitewide”",
+     "t": "60% off Seasonal Favorites (women\u2019s and men\u2019s flash deals)",
+     "d": "Excludes Calvin Klein Collection; calvinklein.us only; not on gift cards or previous purchases. The homepage card now shows an \u201cEnds Tomorrow\u201d label though the fine print says Dec 23; the hero also reads \u201cup to 50% off sitewide\u201d; Rakuten and Capital One Shopping (\u201cexpires in 4 days\u201d) list it",
      "end": "2026-12-23",
-     "et": "Dec 23 · 11:59 pm PT"
+     "et": "Dec 23 \u00b7 11:59 pm PT"
     },
     {
      "t": "Extra 20% off orders $100+",
-     "d": "Taken in cart; excludes Calvin Klein Collection, gift cards and previous purchases",
+     "d": "Taken in cart; can\u2019t be combined with other offers; excludes Calvin Klein Collection, gift cards and previous purchases; Capital One Shopping: \u201cexpires in 6 days\u201d",
      "end": "2026-12-25",
-     "et": "Dec 25 · 11:59 pm PT"
+     "et": "Dec 25 \u00b7 11:59 pm PT"
     },
     {
      "t": "Bonus $10 gift card with every $50 gift card",
-     "d": "Up to 4 bonus cards per order; bonus cards can be used Jan 1–31, 2027",
+     "d": "Up to 4 bonus cards per order; bonus cards can be used Jan 1\u201331, 2027",
      "end": "2026-12-25",
      "et": "Dec 25, 2026"
     },
@@ -2029,13 +1981,13 @@
      "et": "Not published"
     },
     {
-     "t": "Mix + Match underwear: 3 for $13 each (women’s), 3 for $18 each (men’s)",
-     "d": "Can’t be combined; men’s excludes sale",
+     "t": "Mix + Match underwear: 3 for $13 each (women\u2019s), 3 for $18 each (men\u2019s)",
+     "d": "Can\u2019t be combined; men\u2019s excludes sale",
      "et": "Not published"
     },
     {
      "t": "Free ground shipping on $75+",
-     "d": "$50+ for My Calvin Rewards members; returns through Jan 31. The site shows an “Ends Tomorrow” label beside the shipping messages. For delivery by Dec 23: standard by Dec 20 (11:59 pm ET), 2nd day by Dec 21 (10 am ET), overnight by Dec 22 (10 am ET)",
+     "d": "$50+ for My Calvin Rewards members; returns through Jan 31. For delivery by Dec 23: standard by tonight, Dec 20 (11:59 pm ET), 2nd day by Dec 21 (10 am ET), overnight by Dec 22 (10 am ET)",
      "et": "Ongoing"
     },
     {
@@ -2044,14 +1996,8 @@
      "et": "Ongoing"
     },
     {
-     "t": "50% off select underwear",
-     "d": "Rakuten now labels it “ends today”; Capital One Shopping says “expires in 1 day”; no code; not seen on Calvin Klein’s site",
-     "end": "2026-12-19",
-     "et": "Dec 19, 2026 (Rakuten, Capital One Shopping)"
-    },
-    {
      "t": "4% cash back (was 2%)",
-     "d": "Rakuten holiday store page (14:10 check); lists 50% off select underwear (“ends today”) and free shipping over $75",
+     "d": "Rakuten holiday store page (08:10 check); lists up to 50% off + extra 20% off $100, 60% off Seasonal Favorites and free shipping over $75, no end labels",
      "et": "Not published"
     }
    ],
@@ -2065,12 +2011,12 @@
     "shop.simon.com",
     "shopsimon.com"
    ],
-   "status": "going",
-   "change": "No change: no sitewide code on Shop Simon; Capital One Shopping, CouponFollow and RetailCoupons list the same brand codes and dates. BEBE25 ends today; LUXE30 and LEATHER5 ~Dec 20",
+   "status": "changed",
+   "change": "Capital One Shopping dropped BEBE25, CAMP15, LOUNGE25 and MKF25 (ended Dec 19) and adds GILT15 (15% off designer brands) and PLEIN20; still no sitewide code. GILT15, LEATHER5, BUGATTI25, DEAL5 and PLEIN20 end ~today",
    "offers": [
     {
-     "t": "Sale, Today’s Deals, Clearance and Final Sale sections",
-     "d": "Ongoing markdowns; no extra-off banner or code on the homepage (Dec 18, 16:04 UTC stored copy served on this check)",
+     "t": "Sale, Today\u2019s Deals, Clearance and Final Sale sections",
+     "d": "Ongoing markdowns; no extra-off banner or code on the homepage (Dec 19, 13:42 UTC copy)",
      "et": "Not published"
     },
     {
@@ -2080,16 +2026,16 @@
     },
     {
      "t": "Extra 50% off adidas",
-     "d": "RetailCoupons (Dec 19) lists ADIDAS50, Aug 2028; CouponFollow (Dec 19 copy) lists a verified adidas 50% to Jan 15 but its code label ends “C50”, so it may be a different code; Coupons.com no longer lists it — test in cart",
+     "d": "RetailCoupons (Dec 19) lists ADIDAS50, Aug 2028; CouponFollow (Dec 19 copy) lists a verified adidas 50% to Jan 15 but its code label ends \u201cC50\u201d, so it may be a different code; Coupons.com no longer lists it \u2014 test in cart",
      "end": "2027-01-15",
      "et": "Jan 15, 2027 (CouponFollow)",
      "code": "ADIDAS50"
     },
     {
      "t": "30% off Valentino",
-     "d": "Auto-applies when selected on the item page; Coupons.com (Dec 18, carried): worked 3 days ago, ends in 4 days (~Dec 22); Capital One Shopping lists code LUXE30 for Valentino 30% (23 uses, last used 21 h before, “expires in 2 days”, ~Dec 20)",
+     "d": "Auto-applies when selected on the item page; Coupons.com (Dec 18, carried): worked 3 days ago, ends in 4 days (~Dec 22); Capital One Shopping (Dec 20 check) lists code LUXE30 for Valentino Caged Rockstud booties 30% (27 uses, last used 21 h before, \u201cexpires in 1 day\u201d, ~Dec 20)",
      "end": "2026-12-20",
-     "et": "~Dec 20–22 (Capital One / Coupons.com)",
+     "et": "~Dec 20, 2026 (Capital One; Coupons.com ~Dec 22)",
      "code": "LUXE30"
     }
    ],
@@ -2097,12 +2043,12 @@
     {
      "c": "ADIDAS50",
      "d": "Extra 50% off adidas",
-     "n": "RetailCoupons (Dec 19): Aug 2028; CouponFollow’s verified adidas 50% (Jan 15) shows a label ending “C50”, not this code; dropped from Coupons.com — test in cart"
+     "n": "RetailCoupons (Dec 19): Aug 2028; CouponFollow\u2019s verified adidas 50% (Jan 15) shows a label ending \u201cC50\u201d, not this code; dropped from Coupons.com \u2014 test in cart"
     },
     {
      "c": "MCM40",
      "d": "Extra 40% off select MCM",
-     "n": "Coupons.com relisted it in its Dec 18 copy (worked 12 days ago, ends in 7 days, ~Dec 25); Capital One Shopping: 3 uses, ~Dec 31; RetailCoupons Jan 1 — test in cart"
+     "n": "Coupons.com relisted it in its Dec 18 copy (worked 12 days ago, ends in 7 days, ~Dec 25); Capital One Shopping: 3 uses, ~Dec 31; RetailCoupons Jan 1 \u2014 test in cart"
     },
     {
      "c": "MCM60",
@@ -2112,7 +2058,7 @@
     {
      "c": "MCM50",
      "d": "Extra 50% off MCM",
-     "n": "Capital One Shopping: last used 3 days before, expires in 13 days (~Dec 31); Coupons.com (code hidden): worked 2 days before its Dec 18 copy; RetailCoupons expires Jan 1",
+     "n": "Capital One Shopping: last used 4 days before, expires in 12 days (~Dec 31); Coupons.com (code hidden): worked 2 days before its Dec 18 copy; RetailCoupons expires Jan 1",
      "end": "2027-01-01"
     },
     {
@@ -2135,32 +2081,32 @@
     {
      "c": "ADOR20",
      "d": "Extra 20% off jewelry gifts",
-     "n": "Capital One Shopping: last used 2 days before (6 uses), expires in 15 days (~Jan 2); low success earlier"
+     "n": "Capital One Shopping: last used 11 h before (7 uses), expires in 14 days (~Jan 2); low success earlier"
     },
     {
-     "c": "BEBE25",
-     "d": "Extra 25% off everything at Bebe",
-     "n": "Capital One Shopping: expires in 1 day (~Dec 19, today); no use data"
+     "c": "GILT15",
+     "d": "15% off designer brands",
+     "n": "New: 52 uses, last used 12 h before; expires in 1 day (~Dec 20)"
     },
     {
      "c": "LEATHER5",
-     "d": "Extra 5% off leather",
-     "n": "Capital One Shopping: 1 use, expires in 2 days (~Dec 20); Coupons.com’s 5% leather-jackets code ends ~Dec 22"
+     "d": "Extra 5% off leather (already up to 80% off)",
+     "n": "Capital One Shopping: 1 use, expires in 1 day (~Dec 20); Coupons.com\u2019s 5% leather-jackets code ends ~Dec 22 (carried)"
     },
     {
      "c": "LUXE30",
-     "d": "30% off Valentino",
-     "n": "23 uses, last used 21 h before, expires in 2 days (~Dec 20); Coupons.com’s Valentino 30% ends ~Dec 22 (carried)"
+     "d": "30% off Valentino Caged Rockstud booties",
+     "n": "27 uses, last used 21 h before, expires in 1 day (~Dec 20); Coupons.com\u2019s Valentino 30% ends ~Dec 22 (carried)"
     },
     {
      "c": "SHOP40",
      "d": "40% off Ferragamo, Versace and more",
-     "n": "23 uses, last used 1 day before; expires in 16 days (~Jan 3)"
+     "n": "24 uses, last used 5 h before; expires in 15 days (~Jan 3)"
     },
     {
      "c": "LINZ20",
-     "d": "20% off select Nike",
-     "n": "38 uses, last used 2 days before; no expiry shown"
+     "d": "Up to 20% off Nike",
+     "n": "39 uses, last used 23 h before; no expiry shown"
     },
     {
      "c": "BLING30",
@@ -2177,12 +2123,12 @@
    "hosts": [
     "timberland.com"
    ],
-   "status": "going",
-   "change": "No change: 30% off sitewide in cart (576 sale products); DontPayFull deals to Dec 27–28 unchanged. Coupert’s free gift with $225+ ends Dec 20; hats 45% Dec 21",
+   "status": "changed",
+   "change": "Coupert now dates student 10% to Dec 21 and military 20% to Dec 22; 30% off sitewide in cart unchanged. Free gift with $225+ ends today; hats up to 45% and student 10% end Dec 21",
    "offers": [
     {
      "t": "30% off sitewide, taken in cart",
-     "d": "Homepage and Winter Sale page: “30% Off Sitewide*, *Exclusions apply”; product tiles say “Extra 30% Off In Cart!”; no minimum shown on the site (576 products; DontPayFull still mentions $200+)",
+     "d": "Homepage and Winter Sale page: \u201c30% Off Sitewide*, *Exclusions apply\u201d; product tiles say \u201cExtra 30% Off In Cart!\u201d; no minimum shown on the site (576 products; DontPayFull still mentions $200+)",
      "et": "Not published"
     },
     {
@@ -2192,23 +2138,23 @@
     },
     {
      "t": "Free standard shipping on $75+",
-     "d": "Timberland Community members (free); $5 under $75, $7 for non-members; 2-day $17.95, overnight $24.95 (order by 12 pm ET on weekdays). Homepage says “Last Chance for Holiday Delivery”; the standard order-by date for Dec 24 (Dec 15) has passed",
+     "d": "Timberland Community members (free); $5 under $75, $7 for non-members; 2-day $17.95, overnight $24.95 (order by 12 pm ET on weekdays). Homepage says \u201cLast Chance for Holiday Delivery\u201d; the standard order-by date for Dec 24 (Dec 15) has passed",
      "et": "Ongoing"
     },
     {
-     "t": "Up to 50% off classic footwear · up to 50% off bags",
-     "d": "Staff-verified 18–19 h before DontPayFull’s Dec 19 copy",
+     "t": "Up to 50% off classic footwear \u00b7 up to 50% off bags",
+     "d": "Staff-verified 18\u201319 h before DontPayFull\u2019s Dec 19 copy",
      "end": "2026-12-28",
      "et": "Dec 28, 2026 (DontPayFull)"
     },
     {
-     "t": "Up to 44% off logo apparel · up to 45% off select apparel & accessories",
+     "t": "Up to 44% off logo apparel \u00b7 up to 45% off select apparel & accessories",
      "d": "DontPayFull (Dec 19 copy), staff-verified: logo apparel to Dec 28, select apparel & accessories to Dec 27",
      "end": "2026-12-27",
-     "et": "Dec 27–28, 2026 (DontPayFull)"
+     "et": "Dec 27\u201328, 2026 (DontPayFull)"
     },
     {
-     "t": "Up to $80 off kids’ boots, sandals & shoes",
+     "t": "Up to $80 off kids\u2019 boots, sandals & shoes",
      "d": "DontPayFull (Dec 19 copy), staff-verified 17 h before",
      "end": "2026-12-28",
      "et": "Dec 28, 2026 (DontPayFull)"
@@ -2220,7 +2166,7 @@
      "et": "Dec 21, 2026 (DontPayFull)"
     },
     {
-     "t": "Up to 55% off women’s shoes, clothing & accessories",
+     "t": "Up to 55% off women\u2019s shoes, clothing & accessories",
      "d": "DontPayFull deal listing (Dec 19 copy), verified and tested 1 day before; no code",
      "end": "2026-12-27",
      "et": "Dec 27, 2026 (DontPayFull)"
@@ -2233,13 +2179,13 @@
     },
     {
      "t": "Free gift with $225+ purchase",
-     "d": "Coupert deal table only (“Free Gift on Any $225”, “expires soon”), not verified; not on Timberland’s site",
+     "d": "Coupert deal table only (\u201cFree Gift on Any $225\u201d, \u201cexpires soon\u201d, Dec 20 copy), not verified; not on Timberland\u2019s site",
      "end": "2026-12-20",
      "et": "Dec 20, 2026 (Coupert)"
     },
     {
-     "t": "10–20% off for students, teachers, first responders, health workers and military",
-     "d": "ID verification; DontPayFull lists 20% for students, teachers, first responders and healthcare workers (staff-verified 8 h before its Dec 19 copy)",
+     "t": "10\u201320% off for students, teachers, first responders, health workers and military",
+     "d": "ID verification; DontPayFull lists 20% for students, teachers, first responders and healthcare workers (staff-verified 8 h before its Dec 19 copy); Coupert (Dec 20) lists student 10% to Dec 21 and military/veterans 20% to Dec 22",
      "et": "Ongoing"
     }
    ],
@@ -2247,63 +2193,68 @@
     {
      "c": "EXTRA25",
      "d": "25% off",
-     "n": "Full code from DontPayFull’s proof text: a user says it applied on Dec 14; 2 verifications plus 1 community confirmation in 30 days, used 5 days before its Dec 19 copy; no expiry; not confirmed by Timberland"
+     "n": "Full code from DontPayFull\u2019s proof text: a user says it applied on Dec 14; 2 verifications plus 1 community confirmation in 30 days, used 5 days before its Dec 19 copy; no expiry; not confirmed by Timberland"
     },
     {
      "c": "FORTHEBOLD",
      "d": "20% off order",
-     "n": "Full code from DontPayFull’s activity log; used 4 h before its Dec 19 copy; official site only, not for past purchases or gift cards; not verified; no expiry"
+     "n": "Full code from DontPayFull\u2019s activity log; used 4 h before its Dec 19 copy; official site only, not for past purchases or gift cards; not verified; no expiry"
     },
     {
      "c": "GIFTS15",
      "d": "15% off",
-     "n": "Full code from DontPayFull’s activity log; used 13 h before its Dec 19 copy; not verified; no expiry"
+     "n": "Full code from DontPayFull\u2019s activity log; used 13 h before its Dec 19 copy; not verified; no expiry"
     },
     {
      "c": "TIMBSX10OFF",
      "d": "10% off",
-     "n": "Full code from DontPayFull’s activity log; used 15 h before its Dec 19 copy; not combinable; not verified; no expiry"
+     "n": "Full code from DontPayFull\u2019s activity log; used 15 h before its Dec 19 copy; not combinable; not verified; no expiry"
     }
    ]
   },
   {
    "id": "joes",
-   "name": "Joe’s New Balance Outlet",
+   "name": "Joe\u2019s New Balance Outlet",
    "url": "https://www.joesnewbalanceoutlet.com/",
    "hosts": [
     "joesnewbalanceoutlet.com"
    ],
-   "status": "going",
-   "change": "No change: in-bag extra 40% off select shoes and 50% off clothing & accessories (no code), free shipping; DontPayFull deals and codes unchanged. In-bag extras end Dec 19–20 per coupon sites (no date on site)",
+   "status": "changed",
+   "change": "Homepage now leads with Spend & Save: 30% off $75+ or 40% off $100+ in the bag (no code); extra 40% shoes / 50% clothing now only in the Deals menus. Extra 40% shoes and 50% clothing end today (DontPayFull); several DontPayFull markdowns end Dec 21",
    "offers": [
     {
+     "t": "Spend & Save: 30% off $75 \u00b7 40% off $100+",
+     "d": "Homepage banner (Dec 20 check): applied in bag to select styles; some exclusions apply; no code or end date. Not yet on deal sites (CouponFollow lists older Spend & Save offers as expired)",
+     "et": "Not published"
+    },
+    {
      "t": "Extra 40% off select shoes",
-     "d": "Applied in bag; online only; exclusions apply. Reconfirmed on the homepage at the 14:10 check; DontPayFull’s Dec 19 copy says “Ends tomorrow” (Dec 20); Capital One Shopping (December copy) says “expires in 1 day”; no date on the site",
-     "end": "2026-12-19",
-     "et": "Dec 19 (Capital One Shopping); Dec 20 (DontPayFull)"
+     "d": "Applied in bag; online only; exclusions apply. Now only in the homepage Deals menus (no longer the main banner); deal page blocked the fetch; DontPayFull\u2019s Dec 19 copy says \u201cEnds tomorrow\u201d (Dec 20); dropped from Capital One Shopping\u2019s Dec 20 copy",
+     "end": "2026-12-20",
+     "et": "Dec 20, 2026 (DontPayFull)"
     },
     {
      "t": "Extra 50% off clothing and accessories",
-     "d": "Applied in bag; online only; exclusions apply. Reconfirmed on the homepage at the 14:10 check; DontPayFull’s Dec 19 copy says “Ends tomorrow” (Dec 20); Capital One Shopping (December copy) says “expires in 1 day”; no date on the site",
-     "end": "2026-12-19",
-     "et": "Dec 19 (Capital One Shopping); Dec 20 (DontPayFull)"
+     "d": "Applied in bag; online only; exclusions apply. Now only in the homepage Deals menus; DontPayFull\u2019s Dec 19 copy says \u201cEnds tomorrow\u201d (Dec 20), not combinable; dropped from Capital One Shopping\u2019s Dec 20 copy",
+     "end": "2026-12-20",
+     "et": "Dec 20, 2026 (DontPayFull)"
     },
     {
      "t": "Free shipping on all orders",
-     "d": "UPS Ground / USPS; the standard (Dec 15) and UPS 2-Day (Dec 18 · 11:59 pm ET) Christmas cutoffs have passed; Capital One Shopping: free shipping sitewide for 13 more days",
+     "d": "UPS Ground / USPS; the standard (Dec 15) and UPS 2-Day (Dec 18 \u00b7 11:59 pm ET) Christmas cutoffs have passed; Capital One Shopping (Dec 20): free shipping sitewide for 12 more days",
      "et": "Not published"
     },
     {
      "t": "Extended holiday returns",
-     "d": "Purchases Nov 3–Dec 24 returnable within 60 days of shipment; Final Sale items excluded",
+     "d": "Purchases Nov 3\u2013Dec 24 returnable within 60 days of shipment; Final Sale items excluded",
      "end": "2026-12-24",
      "et": "Dec 24, 2026"
     },
     {
-     "t": "Up to 50–60% off men’s and women’s shoes and clothing · up to $85 off best-selling men’s shoes and clothing",
-     "d": "DontPayFull deal listings (Dec 19 copy), no code: latest men’s markdowns up to 55%, newly reduced women’s up to 50%, men’s and women’s clothing up to 60% to Dec 21; men’s shoes and clothing up to 50% to Dec 22; $85 off men’s best-sellers undated",
+     "t": "Up to 50\u201360% off men\u2019s and women\u2019s shoes and clothing \u00b7 up to $85 off best-selling men\u2019s shoes and clothing",
+     "d": "DontPayFull deal listings (Dec 19 copy), no code: latest men\u2019s markdowns up to 55%, newly reduced women\u2019s up to 50%, men\u2019s and women\u2019s clothing up to 60% to Dec 21; men\u2019s shoes and clothing up to 50% to Dec 22; $85 off men\u2019s best-sellers undated",
      "end": "2026-12-21",
-     "et": "Dec 21–22, 2026 (DontPayFull)"
+     "et": "Dec 21\u201322, 2026 (DontPayFull)"
     },
     {
      "t": "Up to 60% off clearance",
@@ -2312,14 +2263,14 @@
      "et": "Dec 23, 2026 (DontPayFull)"
     },
     {
-     "t": "Up to 60% off men’s Final Sale · up to 50% off kids’ shoes · up to 50% off select lacrosse cleats",
-     "d": "DontPayFull (Dec 19 copy), no code: Final Sale is new; kids’ shoes moved from Dec 21 to Dec 29 (staff-verified); lacrosse cleats new, staff-verified, undated",
+     "t": "Up to 60% off men\u2019s Final Sale \u00b7 up to 50% off kids\u2019 shoes \u00b7 up to 50% off select lacrosse cleats",
+     "d": "DontPayFull (Dec 19 copy), no code: Final Sale is new; kids\u2019 shoes moved from Dec 21 to Dec 29 (staff-verified); lacrosse cleats new, staff-verified, undated",
      "end": "2026-12-29",
      "et": "Dec 29, 2026 (DontPayFull)"
     },
     {
      "t": "10% off + free shipping for teachers, military, first responders, medical workers, government employees and 60+",
-     "d": "ID.me verification; DontPayFull’s store policies confirm military and teachers (one code per 30 days)",
+     "d": "ID.me verification; DontPayFull\u2019s store policies confirm military and teachers (one code per 30 days)",
      "et": "Ongoing"
     }
    ],
@@ -2332,53 +2283,53 @@
     {
      "c": "NEWYEAR",
      "d": "DontPayFull says 50% off $50+ (was extra 20% off + free shipping)",
-     "n": "Used 7 h before DontPayFull’s Dec 19 copy; not verified; one per person, not combinable; expires Jan 15",
+     "n": "Used 7 h before DontPayFull\u2019s Dec 19 copy; not verified; one per person, not combinable; expires Jan 15",
      "end": "2027-01-15"
     },
     {
      "c": "AFCJSAVINGSTAKE20",
      "d": "20% off order",
-     "n": "Used 11 h before DontPayFull’s Dec 19 copy; looks like a partner code; expires Jan 15",
+     "n": "Used 11 h before DontPayFull\u2019s Dec 19 copy; looks like a partner code; expires Jan 15",
      "end": "2027-01-15"
     },
     {
      "c": "NYPOSTSPRING",
      "d": "20% off orders",
-     "n": "Used 6 days before DontPayFull’s Dec 19 copy; not verified; expires Jan 15",
+     "n": "Used 6 days before DontPayFull\u2019s Dec 19 copy; not verified; expires Jan 15",
      "end": "2027-01-15"
     },
     {
      "c": "SAVE10",
      "d": "$10 off",
-     "n": "Used 10 h before DontPayFull’s Dec 19 copy; not verified; one per person"
+     "n": "Used 10 h before DontPayFull\u2019s Dec 19 copy; not verified; one per person"
     },
     {
      "c": "RC30SALE",
      "d": "$10 off shoes (DontPayFull earlier said 30% off)",
-     "n": "Used 9 h before DontPayFull’s Dec 19 copy; not verified; expires Jan 9",
+     "n": "Used 9 h before DontPayFull\u2019s Dec 19 copy; not verified; expires Jan 9",
      "end": "2027-01-09"
     },
     {
      "c": "SPRINGTIME",
      "d": "10% off $65+",
-     "n": "Used 10 h before DontPayFull’s Dec 19 copy; not verified; expires Jan 9",
+     "n": "Used 10 h before DontPayFull\u2019s Dec 19 copy; not verified; expires Jan 9",
      "end": "2027-01-09"
     },
     {
      "c": "AFFILIATEBUY3GET30OFF",
      "d": "30% off 3+ items",
-     "n": "Full code from DontPayFull’s activity log (added Dec 15); looks like a partner code; no use data or expiry; not verified"
+     "n": "Full code from DontPayFull\u2019s activity log (added Dec 15); looks like a partner code; no use data or expiry; not verified"
     },
     {
      "c": "EXTRA20",
      "d": "20% off select Warehouse Sale items",
-     "n": "Full code from DontPayFull’s activity log (added Oct 18); no recent use shown; expires Jan 9; not verified",
+     "n": "Full code from DontPayFull\u2019s activity log (added Oct 18); no recent use shown; expires Jan 9; not verified",
      "end": "2027-01-09"
     },
     {
      "c": "EXTRA25",
      "d": "25% off + free delivery",
-     "n": "Added in October; no recent use shown; DontPayFull’s activity log still says expired Oct 19, so it probably won’t work"
+     "n": "Added in October; no recent use shown; DontPayFull\u2019s activity log still says expired Oct 19, so it probably won\u2019t work"
     }
    ]
   },
@@ -2391,36 +2342,26 @@
     "shop.guess.com"
    ],
    "status": "changed",
-   "change": "Marie Claire now also shows a hidden 15% off $400+ code (to Dec 21); guess.com still shows the automatic 30% off (Marie Claire: “1 day left”, unconfirmed) and returns to Jan 10. GUESSELITE10 ends today; Marie Claire’s hidden 20% and 10% codes end Dec 20",
+   "change": "GUESSELITE10 (ended Dec 19) and GUESSEXCLUSIVE25 removed; automatic 30% off sitewide and returns to Jan 10 still live on guess.com. Marie Claire\u2019s hidden 20% and 10% codes end today; its 15% off $400+ Dec 21",
    "offers": [
     {
      "t": "30% off across the site",
-     "d": "Applied automatically, including sale prices. Reconfirmed on the guess.com homepage and sale page at the Dec 19 14:10 check. Marie Claire (Dec 19) labels the 30% holiday sale “1 day left” (no date, not confirmed by Guess)",
-     "et": "Not published (Marie Claire: “1 day left”)"
+     "d": "Applied automatically, including sale prices. Reconfirmed on the guess.com homepage and sale page at the Dec 20 08:10 check. Marie Claire\u2019s Dec 19 copy labelled the 30% holiday sale \u201c1 day left\u201d (i.e. Dec 20; not confirmed by Guess, and still live on the site)",
+     "end": "2026-12-20",
+     "et": "Not published (Marie Claire: Dec 20, unconfirmed)"
     },
     {
      "t": "Extended returns",
-     "d": "Banner on the site, reconfirmed Dec 19 14:10",
+     "d": "Banner on the site, reconfirmed Dec 20 08:10",
      "end": "2027-01-10",
      "et": "Jan 10, 2027"
     }
    ],
    "codes": [
     {
-     "c": "GUESSELITE10",
-     "d": "10% off",
-     "n": "From DontPayFull’s activity log (still “valid through Dec 19” on its Dec 19 copy); may be for members; no use data; expires Dec 19 (today)",
-     "end": "2026-12-19"
-    },
-    {
-     "c": "HEREFORYOU5",
-     "d": "5% off select styles",
-     "n": "New; DontPayFull (Dec 19 copy) proof text dated Dec 18, verified 1 day before; no expiry"
-    },
-    {
      "c": "GET20OFFG",
      "d": "20% off $175+",
-     "n": "New; DontPayFull proof text, last used 15 h before its Dec 19 copy, expires Jan 17; last confirmed working Nov 2025, low confidence",
+     "n": "New; DontPayFull proof text, last used 17 h before its Dec 19 copy, expires Jan 17; last confirmed working Nov 2025, low confidence",
      "end": "2027-01-17"
     },
     {
@@ -2432,7 +2373,7 @@
     {
      "c": "GTEE20OFF",
      "d": "20% off",
-     "n": "From DontPayFull’s activity log (added Dec 16); no use data; expires Jan 2",
+     "n": "From DontPayFull\u2019s activity log (added Dec 16); no use data; expires Jan 2",
      "end": "2027-01-02"
     },
     {
@@ -2456,7 +2397,7 @@
     {
      "c": "GET20OFF",
      "d": "20% off $200+",
-     "n": "Capital One Shopping (December copy, still listed Dec 19 14:10); no success data; low confidence"
+     "n": "Capital One Shopping (December copy, still listed Dec 20 08:10); no success data; low confidence"
     },
     {
      "c": "GET15OFF",
@@ -2476,7 +2417,7 @@
     {
      "c": "G20OFF",
      "d": "20% off orders",
-     "n": "In DontPayFull’s activity log and matches a masked entry; last used 11 h before its Dec 19 copy; expires Jan 5",
+     "n": "In DontPayFull\u2019s activity log and matches a masked entry; last used 11 h before its Dec 19 copy; expires Jan 5",
      "end": "2027-01-05"
     },
     {
@@ -2488,12 +2429,12 @@
     {
      "c": "GET20OFFCA",
      "d": "DontPayFull now says 10% off $125+ (was 20% off $200+)",
-     "n": "DontPayFull’s Dec 19 copy changed the discount and shows no expiry; “CA” may mean Canada"
+     "n": "DontPayFull\u2019s Dec 19 copy changed the discount and shows no expiry; \u201cCA\u201d may mean Canada"
     },
     {
      "c": "25OFF",
      "d": "25% off eligible orders, one per person",
-     "n": "Used 4 h before DontPayFull’s Dec 19 copy; likely overlaps the automatic 30%; expires Jan 9",
+     "n": "Used 4 h before DontPayFull\u2019s Dec 19 copy; likely overlaps the automatic 30%; expires Jan 9",
      "end": "2027-01-09"
     },
     {
@@ -2505,26 +2446,20 @@
     {
      "c": "WECARE10",
      "d": "10% off select items",
-     "n": "Verified 6 days before DontPayFull’s copy; expires Jan 2",
+     "n": "Verified 6 days before DontPayFull\u2019s copy; expires Jan 2",
      "end": "2027-01-02"
     },
     {
      "c": "HAPPY5",
      "d": "5% off select items",
-     "n": "Verified 6 days before DontPayFull’s Dec 19 copy; expires Jan 16",
+     "n": "Verified 6 days before DontPayFull\u2019s Dec 19 copy; expires Jan 16",
      "end": "2027-01-16"
     },
     {
      "c": "GUESSBACK5",
      "d": "5% off storewide",
-     "n": "Verified 3 days before DontPayFull’s Dec 19 copy; expires Jan 17",
+     "n": "Verified 3 days before DontPayFull\u2019s Dec 19 copy; expires Jan 17",
      "end": "2027-01-17"
-    },
-    {
-     "c": "GUESSEXCLUSIVE25",
-     "d": "5% off, members (DontPayFull details say 25%)",
-     "n": "DontPayFull community-verified, expires Jan 9, but not visible on its Dec 19 copy (may be gone); RetailMeNot (carried) said expires soon",
-     "end": "2027-01-09"
     }
    ]
   },
@@ -2536,11 +2471,11 @@
     "guessfactory.com"
    ],
    "status": "going",
-   "change": "No change: follows guess.com (automatic 30% off, returns to Jan 10); GF20US and FAC10OFF to Jan 9",
+   "change": "No change: follows guess.com (automatic 30% off, returns to Jan 10); GF20US and FAC10OFF to Jan 9.",
    "offers": [
     {
      "t": "30% off across the site (online, now at guess.com)",
-     "d": "guessfactory.com redirects to guess.com sale; applied automatically; reconfirmed on the guess.com homepage and sale page at the Dec 19 14:10 check; Marie Claire says “1 day left” (unconfirmed)",
+     "d": "guessfactory.com redirects to guess.com sale; applied automatically; reconfirmed on the guess.com homepage and sale page at the Dec 20 08:10 check; Marie Claire\u2019s Dec 19 copy said \u201c1 day left\u201d (unconfirmed)",
      "et": "Not published"
     },
     {
@@ -2554,7 +2489,7 @@
     {
      "c": "GF20US",
      "d": "20% off $200+",
-     "n": "Former Factory code; in DontPayFull’s activity log, no recent use shown; expires Jan 9; try at guess.com",
+     "n": "Former Factory code; in DontPayFull\u2019s activity log, no recent use shown; expires Jan 9; try at guess.com",
      "end": "2027-01-09"
     },
     {
@@ -2582,14 +2517,14 @@
    "hosts": [
     "nike.com"
    ],
-   "status": "changed",
-   "change": "Nike unchanged (FINISH extra 25% to Dec 26, 9 pm PT; extra 40% off select Jordan styles); DontPayFull’s new copy re-lists women’s clothing up to 40% off (to Dec 22) and re-verifies FINISH, FLASH, STRONG and BFRIDAY.",
+   "status": "going",
+   "change": "No change: FINISH extra 25% to Dec 26, 9 pm PT; extra 40% off select Jordan styles; Rakuten (2%) dropped its conflicting \u201cends today\u201d label.",
    "offers": [
     {
      "t": "Finish Strong: extra 25% off select styles",
      "d": "Nike.com and Nike App, US; first $5,000; excludes Nike By You, gift cards, select launches, Apple products",
      "end": "2026-12-26",
-     "et": "Dec 26 · 9 pm PT",
+     "et": "Dec 26 \u00b7 9 pm PT",
      "code": "FINISH"
     },
     {
@@ -2603,29 +2538,29 @@
      "et": "Ongoing"
     },
     {
-     "t": "Up to 45% off men’s shoes, select men’s shoes and women’s sale shoes · up to 35% off men’s clothing · up to 40% off women’s clothing",
-     "d": "DontPayFull deal listings (Dec 19 copy), staff-verified: men’s shoes to Dec 26, select men’s shoes Dec 25, the rest Dec 22; women’s clothing 40% is listed again; no code",
+     "t": "Up to 45% off men\u2019s shoes, select men\u2019s shoes and women\u2019s sale shoes \u00b7 up to 35% off men\u2019s clothing \u00b7 up to 40% off women\u2019s clothing",
+     "d": "DontPayFull deal listings (Dec 19 copy), staff-verified: men\u2019s shoes to Dec 26, select men\u2019s shoes Dec 25, the rest Dec 22; women\u2019s clothing 40% is listed again; no code",
      "end": "2026-12-22",
-     "et": "Dec 22–26, 2026 (DontPayFull)"
+     "et": "Dec 22\u201326, 2026 (DontPayFull)"
     }
    ],
    "codes": [
     {
      "c": "FINISH",
      "d": "Extra 25% off select styles",
-     "n": "Official; Honey: 2,206 uses, worked 9 min before its Dec 19 copy; DontPayFull (Dec 19 copy): community-verified 6 h before, expires Dec 26; Rakuten’s “ends today” label conflicts with Nike; Nike’s own end: Dec 26 · 9 pm PT",
+     "n": "Official; Honey: 2,206 uses, worked 9 min before its Dec 19 copy; DontPayFull (Dec 19 copy): community-verified 6 h before, expires Dec 26; Nike\u2019s own end: Dec 26 \u00b7 9 pm PT",
      "end": "2026-12-26"
     },
     {
      "c": "FLASH",
      "d": "30% off",
-     "n": "DontPayFull (Dec 19 copy): used 12 h before; not confirmed by Nike; one per person; won’t stack; expires Jan 14",
+     "n": "DontPayFull (Dec 19 copy): used 12 h before; not confirmed by Nike; one per person; won\u2019t stack; expires Jan 14",
      "end": "2027-01-14"
     },
     {
      "c": "STRONG",
      "d": "25% off order",
-     "n": "Staff-verified 19 h before DontPayFull’s Dec 19 copy (15 verifications; newest proof Dec 2025); not confirmed by Nike; expires Jan 9",
+     "n": "Staff-verified 19 h before DontPayFull\u2019s Dec 19 copy (15 verifications; newest proof Dec 2025); not confirmed by Nike; expires Jan 9",
      "end": "2027-01-09"
     },
     {
@@ -2644,18 +2579,18 @@
     "puma.com"
    ],
    "status": "changed",
-   "change": "DEAL40 and EXTRA5 dropped (no longer on DontPayFull); Coupert now checkout-verifies THANKS; JOLLY and site offers unchanged. 726_MINIBALL free gift ends Dec 20; DontPayFull’s women’s 70% and men’s footwear $20 off end Dec 21",
+   "change": "Coupert adds UGROUP20 (20%) and PU55 (55%), drops CHEER; JOLLY checkout-verified Dec 19; Honey 2%. 726_MINIBALL ends today; women\u2019s 70%, men\u2019s footwear $20 off and student/military deals Dec 21; JOLLY Dec 21 midnight PT",
    "offers": [
     {
-     "t": "Extra 30% off sale (“end-of-year savings”)",
-     "d": "Homepage banner; Puma’s promotion terms: no minimum, PUMA.com US only (not stores or outlets), can’t be combined; standard exclusions (new releases, NITRO, select sport products, clearance). Honey and Coupert list JOLLY as verified",
+     "t": "Extra 30% off sale (\u201cend-of-year savings\u201d)",
+     "d": "Homepage banner; Puma\u2019s promotion terms: no minimum, PUMA.com US only (not stores or outlets), can\u2019t be combined; standard exclusions (new releases, NITRO, select sport products, clearance). Honey and Coupert list JOLLY as verified",
      "end": "2026-12-22",
-     "et": "Dec 22 · 3 am ET",
+     "et": "Dec 22 \u00b7 3 am ET",
      "code": "JOLLY"
     },
     {
      "t": "Sale section",
-     "d": "New to Sale, Winter Essentials, Tee Deals, Final Sale (carried; Winter Shop boots from $39.99); price-tier gift edits (under $60–$100); “30% Off Sale” menu category",
+     "d": "New to Sale, Winter Essentials, Tee Deals, Final Sale (carried; Winter Shop boots from $39.99); price-tier gift edits (under $60\u2013$100); \u201c30% Off Sale\u201d menu category",
      "et": "Not published"
     },
     {
@@ -2674,51 +2609,54 @@
      "et": "Ongoing"
     },
     {
-     "t": "Up to 15% off outlet styles (“Winter Holiday Deals”)",
+     "t": "Up to 15% off outlet styles (\u201cWinter Holiday Deals\u201d)",
      "d": "Rakuten banner, 3% cash back; no end date (carried)",
      "et": "Not published"
     },
     {
      "t": "20% off for doctors, nurses, first responders, military and other heroes",
-     "d": "Verification required; Coupert also lists 20% for teachers (“expires soon”) and 10% for military and educators (table: Dec 21)",
+     "d": "Verification required; Coupert also lists 20% for teachers (\u201cexpires soon\u201d) and 10% for military and educators (table: Dec 21)",
      "et": "Ongoing"
     },
     {
-     "t": "Up to 60% off sale styles · up to 50% off Speedcat sneakers",
+     "t": "Up to 60% off sale styles \u00b7 up to 50% off Speedcat sneakers",
      "d": "DontPayFull deal listings, staff-verified; no end date; not confirmed by Puma; no code (carried)",
      "et": "Not published (DontPayFull)"
     },
     {
-     "t": "Up to 70% off women’s leggings, best-selling women’s, women’s, men’s and final sale styles · up to 25% off men’s best-sellers · up to $20–$30 off men’s shoes, apparel and new arrivals · up to $25 off women’s tops/bottoms",
-     "d": "DontPayFull deal listings (Dec 19 copy): women’s 70% and men’s footwear $20 off end Dec 21; men’s best-sellers 25% Dec 23; men’s apparel $20, women’s $25 off, women’s best-sellers 70%, men’s 70% and final sale 70% Dec 27; women’s leggings 70% and men’s new arrivals $30 off Dec 28; not confirmed by Puma; no code",
+     "t": "Up to 70% off women\u2019s leggings, best-selling women\u2019s, women\u2019s, men\u2019s and final sale styles \u00b7 up to 25% off men\u2019s best-sellers \u00b7 up to $20\u2013$30 off men\u2019s shoes, apparel and new arrivals \u00b7 up to $25 off women\u2019s tops/bottoms",
+     "d": "DontPayFull deal listings (Dec 19 copy): women\u2019s 70% and men\u2019s footwear $20 off end Dec 21; men\u2019s best-sellers 25% Dec 23; men\u2019s apparel $20, women\u2019s $25 off, women\u2019s best-sellers 70%, men\u2019s 70% and final sale 70% Dec 27; women\u2019s leggings 70% and men\u2019s new arrivals $30 off Dec 28; not confirmed by Puma; no code",
      "end": "2026-12-21",
-     "et": "Dec 21–28, 2026 (DontPayFull)"
+     "et": "Dec 21\u201328, 2026 (DontPayFull)"
     }
    ],
    "codes": [
     {
      "c": "JOLLY",
      "d": "Extra 30% off sale",
-     "n": "Official: valid through Dec 22, 3:00 am ET (started Dec 18, 3:00 am ET); Coupert Top Pick, verified, 20 users, checkout screenshot Dec 18; Honey 18 uses, worked an hour before its copy; DontPayFull says Dec 25 (conflicts with Puma)",
+     "n": "Official: valid through Dec 22, 3:00 am ET (started Dec 18, 3:00 am ET); Coupert verified, 29 users, checkout screenshot Dec 19; Honey 30 uses, worked 2 h before its copy; DontPayFull says Dec 25 (conflicts with Puma)",
      "end": "2026-12-22"
     },
     {
-     "c": "CHEER",
-     "d": "60% off PUMA RED-eligible products",
-     "n": "Coupert: checkout-verified Dec 16, “expires soon”; not confirmed by Puma",
-     "soon": true
+     "c": "UGROUP20",
+     "d": "20% off",
+     "n": "New; Coupert auto-tested and verified, 10 users; no expiry; not confirmed by Puma"
+    },
+    {
+     "c": "PU55",
+     "d": "55% off",
+     "n": "New; Coupert auto-tested and verified, 6 users (avg. $20 saved); no expiry; large discount not confirmed by Puma, test in cart"
     },
     {
      "c": "THANKS",
      "d": "20% off select models, $150 minimum",
-     "n": "Coupert: now checkout-verified (saved 3 days before its copy), “expires soon”; not confirmed by Puma",
-     "soon": true
+     "n": "Coupert: checkout verification shown, no date or expiry; not confirmed by Puma"
     },
     {
      "c": "726_MINIBALL",
      "d": "Free gift",
-     "n": "Coupert: storewide free gift, expires soon (its table says Dec 20); no use data; not confirmed by Puma",
-     "soon": true
+     "n": "Coupert: expires Dec 20; storewide free gift, no use data; not confirmed by Puma",
+     "end": "2026-12-20"
     },
     {
      "c": "THABANG25",
@@ -2767,7 +2705,7 @@
     {
      "c": "EXTRA",
      "d": "Extra 20% off sale (30% for PUMA RED members)",
-     "n": "Carried; seen only on Puma’s Canada page, undated; probably not valid in the US; test in cart"
+     "n": "Carried; seen only on Puma\u2019s Canada page, undated; probably not valid in the US; test in cart"
     }
    ]
   },
@@ -2779,11 +2717,11 @@
     "converse.com"
    ],
    "status": "changed",
-   "change": "Sale page loaded again: 753 styles up to 75% off (was 745); DontPayFull also lists up to 75% off sale styles. Codes and shipping offers unchanged. DEAL50 ends today per DontPayFull; free gifts end Dec 20; expedited-shipping cutoff Dec 21, 2 pm ET",
+   "change": "Sale page 751 styles up to 75% off (was 753); DEAL50 past DontPayFull\u2019s Dec 19 date but still on Coupert (test in cart). Free gifts end today; expedited-shipping cutoff Dec 21, 2 pm ET",
    "offers": [
     {
      "t": "Sale: up to 75% off",
-     "d": "753 styles at the 14:10 check (561 footwear, 147 clothing; was 745); “on clearance for a limited time”; DontPayFull also lists up to 75% off sale styles, no date",
+     "d": "751 results at the 08:10 check (559 footwear; was 753); \u201con clearance for a limited time\u201d; DontPayFull also lists up to 75% off sale styles, no date",
      "et": "Not published"
     },
     {
@@ -2795,11 +2733,11 @@
      "t": "Holiday shipping cutoff: order by Dec 21, 2 pm ET for expedited shipping",
      "d": "Homepage notice; delivery date not stated",
      "end": "2026-12-21",
-     "et": "Dec 21 · 2 pm ET"
+     "et": "Dec 21 \u00b7 2 pm ET"
     },
     {
      "t": "Free expedited shipping on orders $100+",
-     "d": "Unconfirmed: not on the homepage or the promotional terms page (14:10 check); Coupert still lists it. Earlier terms: choose “Expedited” at checkout; continental U.S. only; no Custom styles; “redeem by January 19, 2026”, probably a typo for 2027",
+     "d": "Unconfirmed: not on the homepage or the promotional terms page (14:10 check); Coupert still lists it. Earlier terms: choose \u201cExpedited\u201d at checkout; continental U.S. only; no Custom styles; \u201credeem by January 19, 2026\u201d, probably a typo for 2027",
      "end": "2027-01-19",
      "et": "Jan 19 (per earlier terms)"
     },
@@ -2815,13 +2753,13 @@
     },
     {
      "t": "Free gifts on eligible purchases",
-     "d": "Coupert deal listing with no terms, “expires soon”; its table dates it Dec 20",
+     "d": "Coupert deal listing with no terms, \u201cexpires soon\u201d; its table dates it Dec 20",
      "end": "2026-12-20",
      "et": "Dec 20, 2026 (Coupert)"
     },
     {
-     "t": "Up to $40 off men’s sale footwear and clothing · up to 30% off classic women’s shoes, men’s bottoms and kids’ shoes",
-     "d": "DontPayFull deal listings (Dec 19 copy), staff-verified (men’s and kids’ tested Dec 19); some descriptions don’t match their titles; not confirmed by Converse; no code",
+     "t": "Up to $40 off men\u2019s sale footwear and clothing \u00b7 up to 30% off classic women\u2019s shoes, men\u2019s bottoms and kids\u2019 shoes",
+     "d": "DontPayFull deal listings (Dec 19 copy), staff-verified (men\u2019s and kids\u2019 tested Dec 19); some descriptions don\u2019t match their titles; not confirmed by Converse; no code",
      "end": "2026-12-28",
      "et": "Dec 28, 2026 (DontPayFull)"
     }
@@ -2830,31 +2768,30 @@
     {
      "c": "DEAL50",
      "d": "50% off select sale styles",
-     "n": "DontPayFull: expires Dec 19 (today); used 10 h before its Dec 19 copy. Coupert: saved 4 days before, “expires soon”. Not confirmed by Converse",
-     "end": "2026-12-19"
+     "n": "DontPayFull dated it Dec 19 (passed); Coupert still lists it (from social media, \u201cexpires soon\u201d), so test in cart. Not confirmed by Converse",
+     "soon": true
     },
     {
      "c": "LOVE",
      "d": "Up to 50% off orders",
-     "n": "Coupert: added 10 h before its copy, “expires soon”; no use data; not confirmed by Converse",
+     "n": "Coupert: added 10 h before its copy, \u201cexpires soon\u201d; no use data; not confirmed by Converse",
      "soon": true
     },
     {
      "c": "SALE40",
      "d": "40% off select styles",
-     "n": "Coupert, no use data, “expires soon”; not confirmed by Converse",
+     "n": "Coupert, no use data, \u201cexpires soon\u201d; not confirmed by Converse",
      "soon": true
     },
     {
      "c": "NYLIVE25",
      "d": "25% off (stackable per Coupert)",
-     "n": "Coupert: saved 3 days before its copy, “expires soon”; not confirmed by Converse",
-     "soon": true
+     "n": "Coupert: saved 4 days before its copy; not confirmed by Converse"
     },
     {
      "c": "CON10-RPB",
      "d": "10% off",
-     "n": "Coupert: “found on social media”, listed next to a 10% card, no uses or expiry shown; not confirmed by Converse"
+     "n": "Coupert: \u201cfound on social media\u201d, added 13 h before its copy, no uses or expiry shown; not confirmed by Converse"
     },
     {
      "c": "EXTRA30",
@@ -2882,22 +2819,24 @@
    "hosts": [
     "jcrew.com"
    ],
-   "status": "going",
-   "change": "No change: same homepage offers; DontPayFull, Marie Claire and Capital One Shopping unchanged. Up to 40% off everyday styles and Marie Claire’s hidden sitewide/sale codes end Dec 20",
+   "status": "changed",
+   "change": "Marie Claire\u2019s Dec 20 copy: hidden extra 30% off sale code expires today, sitewide and sale codes Dec 21; jcrew.com rows carried (site served old copies). Up to 40% off everyday styles and extra 30% sale code end today; winter favorites 40% and other Marie Claire codes Dec 21",
    "offers": [
     {
-     "t": "Up to 40% off winter favorites and select cashmere · up to 50% off winter accessories",
-     "d": "Homepage banners, reconfirmed Dec 19 14:10; no code, dates or fine print. The cashmere banner may be left over from the ended offer, so check prices",
+     "t": "Up to 40% off winter favorites and select cashmere \u00b7 up to 50% off winter accessories",
+     "d": "Homepage banners, last confirmed Dec 19 14:10 (Dec 20 fetch got an old copy); no code, dates or fine print. The cashmere banner may be left over from the ended offer, so check prices",
+     "end": "2026-12-21",
      "et": "Not published (DontPayFull and Capital One Shopping: winter favorites to Dec 21)"
     },
     {
      "t": "Extra 60% off sale styles",
-     "d": "Women’s sale and swim sale styles; on the homepage, reconfirmed Dec 19 14:10 (offer-details page carried); no dates",
+     "d": "Women\u2019s sale and swim sale styles; on the homepage, last confirmed Dec 19 14:10 (carried); no dates",
      "et": "Not published"
     },
     {
      "t": "Up to 40% off everyday styles",
-     "d": "Homepage, reconfirmed Dec 19 14:10; prices as marked; no date on the site. DontPayFull’s Dec 19 copy says “ends tomorrow” (Dec 20; unconfirmed)",
+     "d": "Homepage, last confirmed Dec 19 14:10; prices as marked; no date on the site. DontPayFull\u2019s Dec 19 copy says \u201cends tomorrow\u201d (Dec 20, today; unconfirmed)",
+     "end": "2026-12-20",
      "et": "Not published (DontPayFull: Dec 20)"
     },
     {
@@ -2911,8 +2850,8 @@
      "et": "Not published"
     },
     {
-     "t": "Kids’ trade-in: get 20% off",
-     "d": "Through J.Crew’s resale program",
+     "t": "Kids\u2019 trade-in: get 20% off",
+     "d": "Through J.Crew\u2019s resale program",
      "et": "Not published"
     }
    ],
@@ -2920,13 +2859,13 @@
     {
      "c": "CARDLOVE",
      "d": "20% off with a J.Crew credit card",
-     "n": "DontPayFull (Dec 19 copy) names it in proof posts for the “20% off with credit card” listing (38 verifications; applied Dec 11), to Jan 16. Capital One Shopping does not list it. For cardholders only; not confirmed by J.Crew; expires Jan 16",
+     "n": "DontPayFull (Dec 19 copy) names it in proof posts for the \u201c20% off with credit card\u201d listing (38 verifications; applied Dec 11), to Jan 16. Capital One Shopping does not list it. For cardholders only; not confirmed by J.Crew; expires Jan 16",
      "end": "2027-01-16"
     },
     {
      "c": "ALMCDT26",
      "d": "20% off",
-     "n": "DontPayFull’s Dec 19 copy names it in proof text for its masked “***CDT26” listing (5 community verifications); may be a partner or affiliation code; not confirmed by J.Crew; expires Jan 16",
+     "n": "DontPayFull\u2019s Dec 19 copy names it in proof text for its masked \u201c***CDT26\u201d listing (5 community verifications); may be a partner or affiliation code; not confirmed by J.Crew; expires Jan 16",
      "end": "2027-01-16"
     }
    ]
@@ -2938,42 +2877,44 @@
    "hosts": [
     "factory.jcrew.com"
    ],
-   "status": "going",
-   "change": "No change: homepage still shows NEW4YOU (DontPayFull: to Dec 26); DontPayFull and Coupert unchanged. 20MORE (cardmembers) ends Dec 20",
+   "status": "changed",
+   "change": "Coupert no longer marks HOLIDAY20 \u201cexpires soon\u201d, new stats for NEW4YOU and TOASTY60; site rows carried. 20MORE (cardmembers) ends today, 11:59 pm ET",
    "offers": [
     {
      "t": "Extra 15% off $100+ or extra 20% off $125+",
-     "d": "In stores and online; use the code or ask a store associate. The homepage’s main banner again shows both tiers (Dec 19 14:10 check). Fine print not loaded",
+     "d": "In stores and online; use the code or ask a store associate. Homepage banner showed both tiers at the Dec 19 14:10 check (Dec 20 fetch got an old copy, carried). DontPayFull\u2019s J.Crew page dates it Dec 21; its Factory page Dec 26",
+     "end": "2026-12-26",
      "et": "Not published (DontPayFull: Dec 26, 2026)",
      "code": "NEW4YOU"
     },
     {
      "t": "The Real Deal from $19.95",
-     "d": "“Must-have styles at limited-time prices”: Teddie sweaters $39.95, cloudspun quarter-zips $49.95, men’s sweater-tees $39.95, long-sleeve tees $19.95; prices as marked",
+     "d": "\u201cMust-have styles at limited-time prices\u201d: Teddie sweaters $39.95, cloudspun quarter-zips $49.95, men\u2019s sweater-tees $39.95, long-sleeve tees $19.95; prices as marked",
      "et": "Not published"
     },
     {
-     "t": "Extra 60% off clearance · New Arrivals 50% off everything",
-     "d": "Homepage and sale page banners (girls’ clearance extra 70%), confirmed Dec 18; no dates on the site. DontPayFull (Dec 17 copy) dates 50% off everything and 50% off new arrivals to Dec 22 (unconfirmed)",
+     "t": "Extra 60% off clearance \u00b7 New Arrivals 50% off everything",
+     "d": "Homepage and sale page banners (girls\u2019 clearance extra 70%), confirmed Dec 18; no dates on the site. DontPayFull (Dec 17 copy) dates 50% off everything and 50% off new arrivals to Dec 22 (unconfirmed)",
+     "end": "2026-12-22",
      "et": "Not published (DontPayFull: 50% off to Dec 22)"
     },
     {
-     "t": "50%–60% off 100s of styles · 100s of styles under $30",
-     "d": "Women’s deals menu (first noted 08:10), now also long-sleeve tees from $9.95; kids’ “60% off our best styles”, $16.95 graphic tees; prices as marked, no dates",
+     "t": "50%\u201360% off 100s of styles \u00b7 100s of styles under $30",
+     "d": "Women\u2019s deals menu (first noted 08:10), now also long-sleeve tees from $9.95; kids\u2019 \u201c60% off our best styles\u201d, $16.95 graphic tees; prices as marked, no dates",
      "et": "Not published"
     },
     {
      "t": "Extra 20% off one item",
      "d": "Existing J.Crew credit cardmembers; the card must be the only payment; applies to the highest-priced item. End date from the earlier fine print (carried)",
      "end": "2026-12-20",
-     "et": "Dec 20 · 11:59 pm ET",
+     "et": "Dec 20 \u00b7 11:59 pm ET",
      "code": "20MORE"
     },
     {
      "t": "Extra 20% off for publishing 3+ reviews",
      "d": "J.Crew Passport members (free); choose it at checkout; fine print carried",
      "end": "2026-12-31",
-     "et": "Dec 31 · 11:59 pm ET"
+     "et": "Dec 31 \u00b7 11:59 pm ET"
     },
     {
      "t": "Free shipping on $99+",
@@ -2985,25 +2926,25 @@
     {
      "c": "20MORE",
      "d": "Extra 20% off one item, J.Crew credit cardmembers",
-     "n": "Official: ends Dec 20 · 11:59 pm ET (carried), card only. DontPayFull (masked “0MORE”) verified it 2 days before its Dec 19 copy and lists it to Jan 16",
+     "n": "Official: ends Dec 20 (today) \u00b7 11:59 pm ET (carried), card only. DontPayFull (masked \u201c0MORE\u201d) verified it 2 days before its Dec 19 copy and lists it to Jan 16",
      "end": "2026-12-20"
     },
     {
      "c": "NEW4YOU",
      "d": "Extra 15% off $100+ / extra 20% off $125+",
-     "n": "Official homepage banner, still shown on the 14:10 check (“extra 20% off $125+”). DontPayFull (Dec 19 copy): verified 4 h before, expires Dec 26 (was Dec 24). Coupert: “Top Pick”, verified, saved 4 h before its Dec 19 copy (15 users, average $40.79)",
+     "n": "Official homepage banner at the Dec 19 14:10 check (carried). DontPayFull (Dec 19 copy): verified 4 h before, expires Dec 26 (was Dec 24). Coupert (Dec 20): \u201cTop Pick\u201d, verified, saved 1 min before (8 users, average $37.20)",
      "end": "2026-12-26"
     },
     {
      "c": "TOASTY60",
      "d": "60% off clearance",
-     "n": "Coupert: auto-tested, saved 1 h before its Dec 19 copy (20 users, average $66.98). DontPayFull (Dec 19 copy): verified 1 day before, expires Dec 25 (was Dec 24). Not confirmed by J.Crew; the official banner shows no code",
+     "n": "Coupert (Dec 20): verified, saved 5 h before (12 users, average $64.53). DontPayFull (Dec 19 copy): verified 1 day before, expires Dec 25 (was Dec 24). Not confirmed by J.Crew; the official banner shows no code",
      "end": "2026-12-25"
     },
     {
      "c": "FROSTY70",
      "d": "Extra 70% off clearance",
-     "n": "Coupert: saved 2 days before, “expires soon”. DontPayFull: expires Dec 23. The official FROSTY70 event ended Dec 15, so test it in your cart",
+     "n": "Coupert: saved 3 days before, still \u201cexpires soon\u201d. DontPayFull: expires Dec 23. The official FROSTY70 event ended Dec 15, so test it in your cart",
      "end": "2026-12-23"
     },
     {
@@ -3015,19 +2956,19 @@
     {
      "c": "FESTIVE",
      "d": "DontPayFull now says 60% off $100+ (was 20% off 3+ styles)",
-     "n": "DontPayFull (masked “***STIVE”, Dec 19 copy) lists it to Jan 16; not on Coupert; not confirmed by J.Crew",
+     "n": "DontPayFull (masked \u201c***STIVE\u201d, Dec 19 copy) lists it to Jan 16; not on Coupert; not confirmed by J.Crew",
      "end": "2027-01-16"
     },
     {
      "c": "GIFTMORE",
      "d": "20% off $125+",
-     "n": "New here; full text from DontPayFull proof posts (Dec 4–7) for its masked “TMORE” card, staff-verified 1 week before its Dec 19 copy; expires Jan 16; overlaps NEW4YOU; not confirmed by J.Crew",
+     "n": "New here; full text from DontPayFull proof posts (Dec 4\u20137) for its masked \u201cTMORE\u201d card, staff-verified 1 week before its Dec 19 copy; expires Jan 16; overlaps NEW4YOU; not confirmed by J.Crew",
      "end": "2027-01-16"
     },
     {
      "c": "HOLIDAY20",
      "d": "Extra 20% off $100+",
-     "n": "Back on Coupert (auto-tested, saved 2 days before, “expires soon”). DontPayFull (masked “DAY20”) lists it to Jan 9. Not confirmed by J.Crew",
+     "n": "Coupert (Dec 20): auto-tested, saved 17 h before, no longer \u201cexpires soon\u201d. DontPayFull (masked \u201cDAY20\u201d) lists it to Jan 9. Not confirmed by J.Crew",
      "end": "2027-01-09"
     },
     {
